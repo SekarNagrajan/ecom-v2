@@ -128,7 +128,8 @@
     "thinking": "Berfikir…",
     "preparing": "Menyediakan…",
     "working": "Sedang diproses…",
-    "wakingUp": "Membangunkan pembantu… boleh mengambil kira-kira satu minit."
+    "wakingUp": "Membangunkan pembantu",
+    "wakingUpHint": "Boleh mengambil kira-kira satu minit."
   },
   "lookingUp": "Sedang mencari…",
   "lookingUpDone": "Carian selesai",

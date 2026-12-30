@@ -1,4 +1,4 @@
-// Modified by Sekar Nagarajan (2026-10-20 18:10)
+// Modified by Sekar Nagarajan (2026-12-30 21:34)
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -36,18 +36,44 @@ export function AssistantStatusChip({ waitingSince }: AssistantStatusChipProps) 
     return () => window.clearTimeout(id);
   }, [waitingSince]);
 
-  const label = coldStart
-    ? t("status.wakingUp", {
-        defaultValue: "Waking up the assistant… this can take about a minute.",
-      })
-    : t(STATUS_KEYS[statusIndex], {
-        defaultValue:
-          statusIndex === 0
-            ? "Thinking…"
-            : statusIndex === 1
-              ? "Preparing…"
-              : "Working on it…",
-      });
+  const thinkingLabel = t(STATUS_KEYS[statusIndex], {
+    defaultValue:
+      statusIndex === 0
+        ? "Thinking…"
+        : statusIndex === 1
+          ? "Preparing…"
+          : "Working on it…",
+  });
+
+  if (coldStart) {
+    return (
+      <div
+        className="assistant-status-chip assistant-status-chip--cold"
+        role="status"
+        aria-live="polite"
+        aria-label={t("status.wakingUp", {
+          defaultValue: "Waking up the assistant",
+        })}
+      >
+        <span className="assistant-status-chip__spinner" aria-hidden />
+        <span className="assistant-status-chip__stack">
+          <span className="assistant-status-chip__title">
+            {t("status.wakingUp", {
+              defaultValue: "Waking up the assistant",
+            })}
+          </span>
+          <span className="assistant-status-chip__hint">
+            {t("status.wakingUpHint", {
+              defaultValue: "This can take about a minute.",
+            })}
+          </span>
+        </span>
+        <span className="assistant-status-chip__bar" aria-hidden>
+          <span className="assistant-status-chip__bar-fill" />
+        </span>
+      </div>
+    );
+  }
 
   return (
     <div
@@ -56,10 +82,9 @@ export function AssistantStatusChip({ waitingSince }: AssistantStatusChipProps) 
       aria-live="polite"
       aria-label={t("a11y.typing")}
     >
-      <span className="assistant-status-chip__pulse" aria-hidden />
       <span className="assistant-status-chip__copy">
-        <span className="assistant-status-chip__label" key={coldStart ? "cold" : statusIndex}>
-          {label}
+        <span className="assistant-status-chip__label" key={statusIndex}>
+          {thinkingLabel}
         </span>
         <span className="assistant-status-chip__dots" aria-hidden>
           <span />

@@ -1,3 +1,4 @@
+// Modified by Sekar Nagarajan (2026-12-30 21:34)
 // Modified by Sekar Nagarajan (2026-12-30 12:25)
 // Modified by Sekar Nagarajan (2026-10-20 20:25)
 // Modified by Sekar Nagarajan (2026-10-20 18:07)
@@ -322,6 +323,10 @@ export function AssistantModuleStyles() {
         align-items: flex-start;
         width: 100%;
         max-width: 100%;
+      }
+      /* Status / typing row: vertically center avatar with the chip. */
+      .assistant-row--status {
+        align-items: center;
       }
       .assistant-row--user {
         display: flex;
@@ -1057,27 +1062,75 @@ export function AssistantModuleStyles() {
       .assistant-status-chip {
         display: inline-flex;
         align-items: center;
-        gap: ${token.marginSM}px;
-        max-width: 92%;
-        min-width: 148px;
-        min-height: ${token.controlHeightLG}px;
-        padding: ${token.paddingSM}px ${token.padding}px
-          ${token.paddingSM}px ${token.paddingSM}px;
-        border-radius: ${token.borderRadiusLG + 4}px;
+        gap: ${token.marginXS}px;
+        max-width: min(100%, 280px);
+        min-height: ${token.controlHeight}px;
+        padding: ${token.paddingXXS + 2}px ${token.paddingSM}px;
+        border-radius: ${token.borderRadiusLG}px;
         border: 1px solid ${primaryTint22};
         background: ${primaryTint8};
-        box-shadow: ${token.boxShadowTertiary};
         color: ${token.colorText};
         animation: assistant-status-in 0.22s ease-out;
       }
-      .assistant-status-chip__pulse {
+      .assistant-status-chip--cold {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        align-items: center;
+        column-gap: ${token.marginSM}px;
+        row-gap: ${token.marginXS}px;
+        max-width: min(100%, 320px);
+        padding: ${token.paddingSM}px ${token.padding}px;
+        border-radius: ${token.borderRadiusLG}px;
+        box-shadow: ${token.boxShadowTertiary};
+      }
+      .assistant-status-chip__spinner {
+        grid-row: 1;
+        grid-column: 1;
         flex: none;
-        width: 8px;
-        height: 8px;
+        width: 16px;
+        height: 16px;
         border-radius: 50%;
+        border: 2px solid ${primaryTint22};
+        border-top-color: ${token.colorPrimary};
+        animation: assistant-spin 0.8s linear infinite;
+      }
+      .assistant-status-chip__stack {
+        grid-row: 1;
+        grid-column: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+      }
+      .assistant-status-chip__title {
+        font-size: ${token.fontSize}px;
+        font-weight: ${token.fontWeightStrong};
+        color: ${token.colorPrimary};
+        letter-spacing: var(--app-letter-spacing, 0em);
+        line-height: ${token.lineHeight};
+      }
+      .assistant-status-chip__hint {
+        font-size: ${token.fontSizeSM}px;
+        color: ${token.colorTextSecondary};
+        line-height: ${token.lineHeightSM};
+      }
+      .assistant-status-chip__bar {
+        grid-row: 2;
+        grid-column: 1 / -1;
+        position: relative;
+        height: 3px;
+        border-radius: ${token.borderRadiusSM}px;
+        background: ${primaryTint12};
+        overflow: hidden;
+      }
+      .assistant-status-chip__bar-fill {
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 42%;
+        border-radius: inherit;
         background: ${token.colorPrimary};
-        box-shadow: 0 0 0 0 ${primaryTint22};
-        animation: assistant-pulse 1.6s ease-out infinite;
+        animation: assistant-indeterminate 1.4s ease-in-out infinite;
       }
       .assistant-status-chip__copy {
         display: inline-flex;
@@ -1086,7 +1139,7 @@ export function AssistantModuleStyles() {
         min-width: 0;
       }
       .assistant-status-chip__label {
-        font-size: ${token.fontSize}px;
+        font-size: ${token.fontSizeSM}px;
         font-weight: ${token.fontWeightStrong};
         color: ${token.colorPrimary};
         letter-spacing: var(--app-letter-spacing, 0em);
@@ -1096,11 +1149,11 @@ export function AssistantModuleStyles() {
       .assistant-status-chip__dots {
         display: inline-flex;
         align-items: center;
-        gap: 4px;
+        gap: 3px;
       }
       .assistant-status-chip__dots span {
-        width: 5px;
-        height: 5px;
+        width: 4px;
+        height: 4px;
         border-radius: 50%;
         background: ${token.colorPrimary};
         opacity: 0.45;
@@ -1612,7 +1665,8 @@ export function AssistantModuleStyles() {
       @media (prefers-reduced-motion: reduce) {
         .assistant-caret::after,
         .assistant-status-chip__dots span,
-        .assistant-status-chip__pulse,
+        .assistant-status-chip__spinner,
+        .assistant-status-chip__bar-fill,
         .assistant-status-chip__label,
         .assistant-tool-row__spinner,
         .assistant-tool-row__bar,
@@ -1673,6 +1727,13 @@ export function AssistantModuleStyles() {
         }
         .assistant-row:not(.assistant-row--user) {
           display: flex;
+        }
+        .assistant-row--status {
+          align-items: center;
+        }
+        .assistant-status-chip,
+        .assistant-status-chip--cold {
+          max-width: 100%;
         }
         .assistant-bubble { max-width: 96%; }
         .assistant-bubble-stack,

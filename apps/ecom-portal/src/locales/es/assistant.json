@@ -128,7 +128,8 @@
     "thinking": "Pensando…",
     "preparing": "Preparando…",
     "working": "Trabajando en ello…",
-    "wakingUp": "Despertando el asistente… puede tardar aproximadamente un minuto."
+    "wakingUp": "Despertando el asistente",
+    "wakingUpHint": "Puede tardar aproximadamente un minuto."
   },
   "lookingUp": "Consultando…",
   "lookingUpDone": "Consulta completa",

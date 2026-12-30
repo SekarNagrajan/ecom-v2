@@ -1,4 +1,4 @@
-// Modified by Sekar Nagarajan (2026-12-30 16:15)
+// Modified by Sekar Nagarajan (2026-12-30 21:34)
 import { AppButton, AppTextarea } from "@solverminds/shared-ui";
 import { Tooltip } from "antd";
 import { useState } from "react";
@@ -226,7 +226,7 @@ export function MessageBubble({
   // Empty streaming placeholder — show status chip instead of a blank bubble.
   if (isWaitingForContent(m) && m.status === "streaming") {
     return (
-      <div className="assistant-row">
+      <div className="assistant-row assistant-row--status">
         <AssistantAvatar />
         <AssistantStatusChip waitingSince={m.createdAt} />
       </div>

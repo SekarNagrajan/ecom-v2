@@ -128,7 +128,8 @@
     "thinking": "思考中…",
     "preparing": "准备中…",
     "working": "处理中…",
-    "wakingUp": "正在唤醒助手…大约需要一分钟。"
+    "wakingUp": "正在唤醒助手",
+    "wakingUpHint": "大约需要一分钟。"
   },
   "lookingUp": "正在查询…",
   "lookingUpDone": "查询完成",

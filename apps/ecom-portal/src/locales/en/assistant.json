@@ -128,7 +128,8 @@
     "thinking": "Thinking…",
     "preparing": "Preparing…",
     "working": "Working on it…",
-    "wakingUp": "Waking up the assistant… this can take about a minute."
+    "wakingUp": "Waking up the assistant",
+    "wakingUpHint": "This can take about a minute."
   },
   "lookingUp": "Looking up…",
   "lookingUpDone": "Lookup complete",

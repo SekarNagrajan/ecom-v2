@@ -340,8 +340,14 @@
     "empty": "No previous conversations in this session.",
     "messages_one": "{{count}} message",
     "messages_other": "{{count}} messages",
-    "searchPlaceholder": "Search chats…",
+    "searchPlaceholder": "Search conversations…",
     "noMatches": "No chats match \"{{query}}\".",
+    "filters": {
+      "all": "All",
+      "pinned": "Pinned",
+      "emptyPinned": "No pinned conversations."
+    },
+    "moreActions": "More actions",
     "rename": "Rename",
     "renameLabel": "Chat name",
     "renamed": "Chat renamed",

@@ -340,8 +340,14 @@
     "empty": "No hay conversaciones anteriores en esta sesión.",
     "messages_one": "{{count}} mensaje",
     "messages_other": "{{count}} mensajes",
-    "searchPlaceholder": "Buscar chats…",
+    "searchPlaceholder": "Buscar conversaciones…",
     "noMatches": "Ningún chat coincide con \"{{query}}\".",
+    "filters": {
+      "all": "Todas",
+      "pinned": "Fijadas",
+      "emptyPinned": "No hay conversaciones fijadas."
+    },
+    "moreActions": "Más acciones",
     "rename": "Renombrar",
     "renameLabel": "Nombre del chat",
     "renamed": "Chat renombrado",

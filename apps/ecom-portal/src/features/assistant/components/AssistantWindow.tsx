@@ -2,15 +2,13 @@
 import { useAuthStore } from "@solverminds/auth";
 import { AppButton } from "@solverminds/shared-ui";
 import { useAntdBreakpoint } from "@solverminds/shared-ui/hooks";
-import { Select, Tooltip } from "antd";
+import { Tooltip } from "antd";
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 
 import { AppIcon, Icons } from "../../../components/icons";
 import { useAssistantController } from "../hooks/use-assistant-controller";
-import { ASSISTANT_MODES } from "../modes/assistant-modes";
-import type { AssistantMode } from "../modes/assistant-modes";
 import { useAssistantStore } from "../store/assistant.store";
 import { AssistantDisplayModeMenu } from "./AssistantDisplayModeMenu";
 import { AssistantFab } from "./AssistantFab";
@@ -97,19 +95,6 @@ export function AssistantWindow() {
           actingAs={actingAs}
           extra={
             <>
-              <Select
-                size="small"
-                className="assistant-mode-select"
-                value={c.mode}
-                disabled={c.streaming}
-                aria-label={t("modes.label", { defaultValue: "Assistant mode" })}
-                popupMatchSelectWidth={false}
-                options={ASSISTANT_MODES.map((mode) => ({
-                  value: mode,
-                  label: t(`modes.${mode}.label`),
-                }))}
-                onChange={(value: AssistantMode) => c.setMode(value)}
-              />
               <Tooltip title={t("actions.history")}>
                 <AppButton
                   type="text"

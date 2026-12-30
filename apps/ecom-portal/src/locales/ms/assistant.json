@@ -339,8 +339,14 @@
     "title": "Sejarah Perbualan",
     "empty": "Tiada perbualan terdahulu dalam sesi ini.",
     "messages_other": "{{count}} mesej",
-    "searchPlaceholder": "Cari sembang…",
+    "searchPlaceholder": "Cari perbualan…",
     "noMatches": "Tiada sembang sepadan \"{{query}}\".",
+    "filters": {
+      "all": "Semua",
+      "pinned": "Disemat",
+      "emptyPinned": "Tiada perbualan disemat."
+    },
+    "moreActions": "Lagi tindakan",
     "rename": "Namakan Semula",
     "renameLabel": "Nama sembang",
     "renamed": "Sembang dinamakan semula",

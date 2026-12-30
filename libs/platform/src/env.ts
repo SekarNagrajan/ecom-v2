@@ -24,6 +24,8 @@ const EnvSchema = z.object({
   VITE_AIS_PROXY_URL: z.string().optional(),
   /** Conversational assistant launcher (roadmap F11); off unless explicitly "true". */
   VITE_ASSISTANT_ENABLED: booleanFlag,
+  /** When true, MSW stubs /api/assistant/* instead of passthrough to the AI service. */
+  VITE_AI_ASSISTANT_USE_MSW_STUB: booleanFlag,
   /** Idle timeout before the session ends (ms). Legacy parity: 30 min. */
   VITE_SESSION_IDLE_MS: z.coerce.number().int().positive().default(30 * 60_000),
   /** How long before the idle deadline the expiry warning shows (ms). Legacy parity: 5 min. */
@@ -41,6 +43,7 @@ const FALLBACK: EnvConfig = {
   VITE_AG_GRID_LICENSE_KEY: undefined,
   VITE_AIS_PROXY_URL: undefined,
   VITE_ASSISTANT_ENABLED: false,
+  VITE_AI_ASSISTANT_USE_MSW_STUB: false,
   VITE_SESSION_IDLE_MS: 30 * 60_000,
   VITE_SESSION_WARN_MS: 5 * 60_000,
   VITE_MOCK_TOKEN_TTL_MS: 15 * 60_000,

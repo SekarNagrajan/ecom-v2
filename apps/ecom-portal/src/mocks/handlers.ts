@@ -9,6 +9,7 @@ import { accessibilityHandlers } from './accessibility.handlers';
 import { adminHandlers } from './admin.handlers';
 import { aiAssistHandlers } from './ai-assist.handlers';
 import { arrivalNoticeHandlers } from './arrival-notice.handlers';
+import { assistantHandlers } from './assistant.handlers';
 import { authAdminHandlers } from './auth-admin.handlers';
 import { authSessionHandlers } from './auth-session.handlers';
 import { authHandlers } from './auth.handlers';
@@ -46,6 +47,7 @@ export const handlers = [
   ...contactUsHandlers,
   ...hotlineHandlers,
   ...aiAssistHandlers,
+  ...assistantHandlers,
   ...adminHandlers,
   ...userCreationHandlers,
   ...userModulesHandlers,

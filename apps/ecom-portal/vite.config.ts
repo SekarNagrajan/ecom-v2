@@ -6,6 +6,7 @@ import { visualizer } from "rollup-plugin-visualizer";
 import { defineConfig, loadEnv, type Plugin } from "vite";
 
 import { ecomAiN8nProxyPlugin } from "./vite-ai-n8n-proxy";
+import { ecomAssistantProxyPlugin } from "./vite-assistant-proxy";
 
 /**
  * Last-resort /api/* handler: never fall through to the SPA HTML shell.
@@ -474,10 +475,12 @@ export default defineConfig(({ mode }) => {
     env.VITE_AG_GRID_LICENSE_KEY ?? process.env.VITE_AG_GRID_LICENSE_KEY ?? "";
 
   return {
+    envDir: path.resolve(__dirname),
     plugins: [
       react(),
       bookingMockApiPlugin(),
       ecomAiN8nProxyPlugin(),
+      ecomAssistantProxyPlugin(),
       // After booking + AI proxies so only truly unmatched /api/* become JSON 404.
       ecomApiJson404FallbackPlugin(),
       // `ANALYZE=1 pnpm build` writes an interactive treemap to dist/stats.html.

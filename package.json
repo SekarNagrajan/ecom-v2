@@ -23,6 +23,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
+    "e2e": "playwright test -c apps/ecom-portal/playwright.config.ts",
     "storybook": "pnpm --filter @solverminds/shared-ui storybook",
     "storybook:build": "pnpm --filter @solverminds/shared-ui storybook:build",
     "prepare": "husky"

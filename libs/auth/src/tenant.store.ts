@@ -15,6 +15,8 @@ export interface TenantConfig {
     defaultLandingRoute: string; // '/app/dashboard' or '/app/booking'
     enableInsurance: boolean;
     enableProductDashboard: boolean;
+    /** Per-tenant plugin switch for the AI assistant FAB/window. */
+    enableAssistant: boolean;
     customerStatementEngine: "INVOICE" | "SP" | "STANDARD";
     allowedModules: string[]; // e.g. ['dashboard', 'schedules', 'tracking', 'rates', 'booking', 'si', 'vgm', 'bl', 'do', 'arrival-notice', 'cro', 'payments', 'customer-stmt', 'carbon', 'contact-us']
   };
@@ -32,6 +34,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: true,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "INVOICE",
       allowedModules: [
         "dashboard",
@@ -62,6 +65,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/booking",
       enableInsurance: false,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "SP",
       allowedModules: [
         "dashboard",
@@ -88,6 +92,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: true,
       enableProductDashboard: false,
+      enableAssistant: true,
       customerStatementEngine: "STANDARD",
       allowedModules: ["dashboard", "schedules", "tracking", "booking", "si", "bl", "payments"],
     },
@@ -102,6 +107,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: false,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "INVOICE",
       allowedModules: ["dashboard", "schedules", "tracking", "rates", "booking", "vgm", "bl", "do"],
     },
@@ -116,6 +122,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/booking",
       enableInsurance: true,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "SP",
       allowedModules: [
         "dashboard",
@@ -146,6 +153,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: false,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "STANDARD",
       allowedModules: ["dashboard", "schedules", "tracking", "booking", "si", "vgm", "bl", "do"],
     },
@@ -160,6 +168,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: true,
       enableProductDashboard: false,
+      enableAssistant: true,
       customerStatementEngine: "INVOICE",
       allowedModules: [
         "dashboard",
@@ -183,6 +192,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/booking",
       enableInsurance: false,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "SP",
       allowedModules: [
         "dashboard",
@@ -208,6 +218,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: true,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "INVOICE",
       allowedModules: [
         "dashboard",
@@ -234,6 +245,7 @@ export const PRECONFIGURED_TENANTS: Record<string, TenantConfig> = {
       defaultLandingRoute: "/app/dashboard",
       enableInsurance: true,
       enableProductDashboard: true,
+      enableAssistant: true,
       customerStatementEngine: "SP",
       allowedModules: [
         "dashboard",

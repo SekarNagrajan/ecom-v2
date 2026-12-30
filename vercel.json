@@ -6,6 +6,10 @@
   "outputDirectory": "apps/ecom-portal/dist",
   "rewrites": [
     {
+      "source": "/api/assistant/:path*",
+      "destination": "https://AI_SERVICE_HOST/:path*"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }

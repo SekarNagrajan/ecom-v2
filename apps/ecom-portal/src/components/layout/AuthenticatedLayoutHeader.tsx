@@ -24,6 +24,8 @@ import {
 } from "antd";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { AssistantWindow } from "../../features/assistant/components/AssistantWindow";
+import { useAssistantEnabled } from "../../features/assistant/hooks/use-assistant-enabled";
 import { CustomerPickerModal } from "../../features/auth/components/customer-picker-modal";
 import { useImpersonationController } from "../../features/auth/hooks/use-impersonation-controller";
 import { ContactUsDrawer } from "../../features/contact-us/components/ContactUsDrawer";
@@ -74,6 +76,7 @@ export function AuthenticatedLayoutHeader({
   const setActiveSubCustomer = useAuthStore((state) => state.setActiveSubCustomer);
 
   const { activeTenant, setTenant } = useTenantStore();
+  const assistantEnabled = useAssistantEnabled();
 
   const impersonation = useImpersonationController();
 
@@ -459,6 +462,7 @@ export function AuthenticatedLayoutHeader({
             <AppButton
               type="text"
               shape="circle"
+              className="app-header-action"
               icon={
                 isFullscreen ? (
                   <AppIcon icon={Icons.minimize} size={16} />
@@ -527,6 +531,8 @@ export function AuthenticatedLayoutHeader({
 
         {/* Global Contact Us Drawer */}
         <ContactUsDrawer open={contactUsDrawerOpen} onClose={() => setContactUsDrawerOpen(false)} />
+
+        {assistantEnabled ? <AssistantWindow /> : null}
 
         {/* Theme & Appearance Customization Panel */}
         <AccountPreferencesDrawer

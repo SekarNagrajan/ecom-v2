@@ -352,12 +352,19 @@ export function AssistantModuleStyles() {
         border-radius: ${token.borderRadiusLG}px;
         padding: ${token.paddingSM}px ${token.padding}px;
       }
-      /* One meta line (time + actions) under the content, matching the user side. */
+      /* Time + action cluster under content; wraps cleanly in floating/sidebar. */
       .assistant-meta {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
-        gap: ${token.marginXXS}px;
+        gap: ${token.marginXXS}px ${token.marginSM}px;
         margin-top: ${token.marginXS}px;
+        width: 100%;
+        min-width: 0;
+      }
+      .assistant-meta > .assistant-time {
+        flex: none;
+        align-self: center;
       }
       .assistant-avatar {
         flex: none;
@@ -382,9 +389,13 @@ export function AssistantModuleStyles() {
         flex-direction: column;
         gap: ${token.marginXXS}px;
         max-width: min(92%, 420px);
+        width: auto;
         min-width: 0;
       }
-      .assistant-bubble-stack--user { align-items: flex-end; }
+      .assistant-bubble-stack--user {
+        align-items: flex-end;
+        max-width: min(100%, 420px);
+      }
       .assistant-bubble-stack .assistant-bubble { max-width: 100%; }
       .assistant-time {
         color: ${token.colorTextQuaternary};
@@ -439,8 +450,10 @@ export function AssistantModuleStyles() {
       }
       .assistant-meta--user {
         justify-content: flex-end;
+        width: 100%;
       }
       .assistant-user-edit-btn.ant-btn {
+        flex: none;
         color: ${token.colorTextTertiary};
       }
       .assistant-bubble--error {
@@ -561,19 +574,27 @@ export function AssistantModuleStyles() {
         flex-direction: column;
         align-items: flex-start;
         gap: ${token.marginXS}px;
+        flex: 1 1 12rem;
         min-width: 0;
-        width: 100%;
+        max-width: 100%;
       }
       .assistant-actions {
         display: flex;
-        gap: ${token.marginXXS}px;
+        flex-wrap: wrap;
+        gap: 2px;
         align-items: center;
         opacity: 0.85;
+        max-width: 100%;
       }
       .assistant-actions--user {
+        flex: none;
+        justify-content: flex-end;
         opacity: 1;
       }
-      .assistant-actions .ant-btn { color: ${token.colorTextSecondary}; }
+      .assistant-actions .ant-btn {
+        flex: none;
+        color: ${token.colorTextSecondary};
+      }
       .assistant-actions .assistant-actions__on .app-icon {
         color: ${token.colorPrimary};
       }
@@ -593,8 +614,9 @@ export function AssistantModuleStyles() {
         transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
       }
       .assistant-feedback-inline {
+        box-sizing: border-box;
         width: 100%;
-        max-width: 360px;
+        max-width: 100%;
         padding: ${token.paddingSM}px;
         border: 1px solid ${token.colorBorderSecondary};
         border-radius: ${token.borderRadiusLG}px;
@@ -610,6 +632,7 @@ export function AssistantModuleStyles() {
       }
       .assistant-feedback-inline__actions {
         display: flex;
+        flex-wrap: wrap;
         justify-content: flex-end;
         gap: ${token.marginXXS}px;
       }
@@ -1104,9 +1127,48 @@ export function AssistantModuleStyles() {
         font-variant-numeric: tabular-nums;
       }
 
-      /* ---------- Sidebar: modestly larger action hit targets ---------- */
-      .assistant-window--sidebar .assistant-composer__actions {
+      /* ---------- Floating / sidebar action alignment ---------- */
+      .assistant-window--floating .assistant-feedback-inline {
+        max-width: min(360px, 100%);
+      }
+      .assistant-window--sidebar .assistant-messages {
+        padding: ${token.paddingSM}px;
+        gap: ${token.marginSM}px;
+      }
+      .assistant-window--sidebar .assistant-bubble-stack,
+      .assistant-window--sidebar .assistant-bubble-stack--user {
+        max-width: 100%;
+      }
+      .assistant-window--sidebar .assistant-content {
+        padding: ${token.paddingSM}px;
+      }
+      .assistant-window--sidebar .assistant-panel-header__extra {
+        gap: 0;
+        max-width: min(52%, 220px);
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+      }
+      .assistant-window--sidebar .assistant-panel-header__extra .ant-btn {
+        width: ${token.controlHeightSM + 4}px;
+        height: ${token.controlHeightSM + 4}px;
+        min-width: ${token.controlHeightSM + 4}px;
+        padding: 0;
+      }
+      .assistant-window--sidebar .assistant-welcome__prompts,
+      .assistant-window--sidebar .assistant-feedback-inline {
+        max-width: 100%;
+      }
+      .assistant-window--sidebar .assistant-history-search-row:has(.assistant-history-toolbar__actions) {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+      .assistant-window--sidebar .assistant-composer__footer {
+        flex-wrap: wrap;
         gap: ${token.marginXS}px;
+      }
+      .assistant-window--sidebar .assistant-composer__actions {
+        gap: ${token.marginXXS}px;
       }
       .assistant-window--sidebar .assistant-composer__actions .ant-btn {
         width: ${token.controlHeight}px;
@@ -1117,6 +1179,9 @@ export function AssistantModuleStyles() {
         width: ${token.controlHeight + 4}px;
         height: ${token.controlHeight + 4}px;
         min-width: ${token.controlHeight + 4}px;
+      }
+      .assistant-window--floating .assistant-panel-header__extra {
+        flex-wrap: nowrap;
       }
 
       /* ---------- History view (reference-aligned session list) ---------- */
@@ -1490,7 +1555,11 @@ export function AssistantModuleStyles() {
           padding-left: ${token.paddingSM}px;
           padding-right: ${token.paddingSM}px;
         }
-        .assistant-panel-header__extra { gap: 0; }
+        .assistant-panel-header__extra {
+          gap: 0;
+          max-width: min(48%, 180px);
+          overflow-x: auto;
+        }
         .assistant-messages {
           padding: ${token.paddingSM}px;
           gap: ${token.marginSM}px;
@@ -1499,15 +1568,33 @@ export function AssistantModuleStyles() {
           display: flex;
           gap: ${token.marginXS}px;
         }
+        .assistant-row:not(.assistant-row--user) {
+          display: flex;
+        }
         .assistant-bubble { max-width: 96%; }
-        .assistant-bubble-stack { max-width: 96%; }
+        .assistant-bubble-stack,
+        .assistant-bubble-stack--user { max-width: 100%; }
         .assistant-avatar { display: none; }
+        .assistant-meta,
+        .assistant-actions-wrap,
+        .assistant-feedback-inline {
+          max-width: 100%;
+        }
+        .assistant-actions {
+          gap: 0;
+        }
         .assistant-welcome {
           padding: ${token.paddingMD}px ${token.paddingSM}px;
           justify-content: flex-start;
         }
         .assistant-welcome__chip {
           max-width: 160px;
+        }
+        .assistant-welcome__prompts {
+          padding-right: ${token.paddingLG}px;
+        }
+        .assistant-history-search-row:has(.assistant-history-toolbar__actions) {
+          grid-template-columns: minmax(0, 1fr) auto;
         }
         .assistant-card__footer .ant-btn,
         .assistant-card__actions .ant-btn { flex: 1; }

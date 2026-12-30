@@ -103,12 +103,19 @@
     "regenerate": "Jana Semula",
     "history": "Sejarah",
     "cancel": "Batal",
+    "editMessage": "Edit mesej",
     "displayMode": "Mod paparan",
     "switchTo": "Tukar kepada"
   },
+  "feedback": {
+    "titleUp": "Membantu",
+    "titleDown": "Tidak membantu",
+    "commentPlaceholder": "Komen pilihan…",
+    "submit": "Hantar"
+  },
   "stopped": "Respons dihentikan.",
   "toasts": {
-    "copied": "Disalin ke papan keratan"
+    "copied": "Disalin"
   },
   "a11y": {
     "conversation": "Perbualan pembantu",

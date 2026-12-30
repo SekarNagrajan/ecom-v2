@@ -87,6 +87,8 @@ export function MessageList({ controller: c }: { controller: Controller }) {
                 ? c.retry
                 : undefined
             }
+            onEditResend={c.editAndResend}
+            editDisabled={c.streaming}
           />
         ))}
         {showTyping ? <TypingIndicator /> : null}

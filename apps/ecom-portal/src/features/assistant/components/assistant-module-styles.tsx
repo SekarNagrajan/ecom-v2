@@ -215,6 +215,16 @@ export function AssistantModuleStyles() {
         color: inherit;
         display: inline-flex;
       }
+      .assistant-panel-header__dot {
+        position: absolute;
+        right: -1px;
+        bottom: -1px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: ${token.colorSuccess};
+        border: 2px solid ${token.colorBgContainer};
+      }
       .assistant-panel-header__status.ant-typography {
         display: inline-flex;
         align-items: center;
@@ -399,6 +409,40 @@ export function AssistantModuleStyles() {
         border-bottom-right-radius: ${token.borderRadiusXS}px;
         white-space: pre-wrap;
       }
+      .assistant-bubble--user-edit {
+        display: flex;
+        flex-direction: column;
+        gap: ${token.marginXS}px;
+        width: 100%;
+        min-width: min(280px, 100%);
+        padding: ${token.paddingSM}px;
+        background: ${token.colorBgContainer};
+        border: 1px solid ${token.colorBorderSecondary};
+        border-radius: ${token.borderRadiusLG}px;
+        border-bottom-right-radius: ${token.borderRadiusXS}px;
+        color: ${token.colorText};
+      }
+      .assistant-user-edit__input,
+      .assistant-user-edit__input.ant-input,
+      .assistant-bubble--user-edit textarea.ant-input {
+        width: 100%;
+        resize: none;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+      .assistant-user-edit__actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: ${token.marginXXS}px;
+      }
+      .assistant-meta--user {
+        justify-content: flex-end;
+      }
+      .assistant-user-edit-btn.ant-btn {
+        color: ${token.colorTextTertiary};
+      }
       .assistant-bubble--error {
         border-color: ${token.colorErrorBorder};
         background: ${token.colorErrorBg};
@@ -512,15 +556,62 @@ export function AssistantModuleStyles() {
       }
 
       /* ---------- Actions, tools, citations ---------- */
+      .assistant-actions-wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: ${token.marginXS}px;
+        min-width: 0;
+        width: 100%;
+      }
       .assistant-actions {
         display: flex;
         gap: ${token.marginXXS}px;
         align-items: center;
         opacity: 0.85;
       }
+      .assistant-actions--user {
+        opacity: 1;
+      }
       .assistant-actions .ant-btn { color: ${token.colorTextSecondary}; }
       .assistant-actions .assistant-actions__on .app-icon {
         color: ${token.colorPrimary};
+      }
+      .assistant-actions .assistant-actions__filled .app-icon {
+        color: ${token.colorPrimary};
+      }
+      .assistant-actions .assistant-actions__filled .app-icon svg {
+        fill: ${token.colorPrimary};
+        stroke: ${token.colorPrimary};
+      }
+      .assistant-actions .assistant-actions__copied .app-icon {
+        color: ${token.colorSuccess};
+        transition: color 0.2s ease, transform 0.2s ease;
+        transform: scale(1.08);
+      }
+      .assistant-actions .ant-btn .app-icon {
+        transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+      }
+      .assistant-feedback-inline {
+        width: 100%;
+        max-width: 360px;
+        padding: ${token.paddingSM}px;
+        border: 1px solid ${token.colorBorderSecondary};
+        border-radius: ${token.borderRadiusLG}px;
+        background: ${token.colorBgContainer};
+        display: flex;
+        flex-direction: column;
+        gap: ${token.marginXS}px;
+      }
+      .assistant-feedback-inline__title {
+        font-size: ${token.fontSizeSM}px;
+        font-weight: ${token.fontWeightStrong};
+        color: ${token.colorText};
+      }
+      .assistant-feedback-inline__actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: ${token.marginXXS}px;
       }
       .assistant-tool-row {
         display: flex;

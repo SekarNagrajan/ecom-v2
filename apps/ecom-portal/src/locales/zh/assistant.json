@@ -103,12 +103,19 @@
     "regenerate": "重新生成",
     "history": "历史记录",
     "cancel": "取消",
+    "editMessage": "编辑消息",
     "displayMode": "显示模式",
     "switchTo": "切换至"
   },
+  "feedback": {
+    "titleUp": "有帮助",
+    "titleDown": "没帮助",
+    "commentPlaceholder": "可选备注…",
+    "submit": "提交"
+  },
   "stopped": "已停止回复。",
   "toasts": {
-    "copied": "已复制到剪贴板"
+    "copied": "已复制"
   },
   "a11y": {
     "conversation": "助手对话",

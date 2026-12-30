@@ -362,6 +362,17 @@ export function useAssistantController() {
     await send(last);
   }
 
+  /** Truncate from a user message, then resend edited text through the same send path. */
+  async function editAndResend(messageId: string, text: string) {
+    const trimmed = text.trim();
+    if (!trimmed || useAssistantStore.getState().streaming) return;
+    const messages = useAssistantStore.getState().messages;
+    const target = messages.find((m) => m.id === messageId);
+    if (!target || target.role !== "user") return;
+    useAssistantStore.getState().truncateFromMessage(messageId);
+    await send(trimmed);
+  }
+
   function newChat() {
     abortRef.current?.abort();
     useAssistantStore.getState().newChat();
@@ -378,6 +389,7 @@ export function useAssistantController() {
     send,
     stop,
     retry,
+    editAndResend,
     newChat,
     setMode,
     mode: store.mode,

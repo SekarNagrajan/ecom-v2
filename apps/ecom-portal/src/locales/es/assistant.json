@@ -103,12 +103,19 @@
     "regenerate": "Regenerar",
     "history": "Historial",
     "cancel": "Cancelar",
+    "editMessage": "Editar mensaje",
     "displayMode": "Modo de visualización",
     "switchTo": "Cambiar a"
   },
+  "feedback": {
+    "titleUp": "Útil",
+    "titleDown": "No útil",
+    "commentPlaceholder": "Comentario opcional…",
+    "submit": "Enviar"
+  },
   "stopped": "Respuesta detenida.",
   "toasts": {
-    "copied": "Copiado al portapapeles"
+    "copied": "Copiado"
   },
   "a11y": {
     "conversation": "Conversación del asistente",

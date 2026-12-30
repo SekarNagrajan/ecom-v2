@@ -180,6 +180,8 @@ interface AssistantState {
   setError: (error: AssistantErrorState | null) => void;
   setLastUserText: (text: string | null) => void;
   addMessage: (message: ChatMessage) => void;
+  /** Drop the message with `id` and every message after it. */
+  truncateFromMessage: (id: string) => void;
   patchMessage: (
     id: string,
     patch: (message: ChatMessage) => ChatMessage,
@@ -371,6 +373,12 @@ export const useAssistantStore = create<AssistantState>()(
   setLastUserText: (lastUserText) => set({ lastUserText }),
   addMessage: (message) =>
     set((state) => ({ messages: [...state.messages, message] })),
+  truncateFromMessage: (id) =>
+    set((state) => {
+      const index = state.messages.findIndex((m) => m.id === id);
+      if (index < 0) return state;
+      return { messages: state.messages.slice(0, index) };
+    }),
   patchMessage: (id, patch) =>
     set((state) => ({
       messages: state.messages.map((m) => (m.id === id ? patch(m) : m)),

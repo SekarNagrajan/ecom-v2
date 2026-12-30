@@ -1,5 +1,7 @@
-// Modified by Sekar Nagarajan (2026-12-30 12:25)
-import { AppButton } from "@solverminds/shared-ui";
+// Modified by Sekar Nagarajan (2026-12-30 16:15)
+import { AppButton, AppTextarea } from "@solverminds/shared-ui";
+import { Tooltip } from "antd";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { AppIcon, Icons } from "../../../components/icons";
@@ -27,25 +29,157 @@ export function MessageBubble({
   message: m,
   onRetry,
   onRegenerate,
+  onEditResend,
+  editDisabled = false,
 }: {
   message: ChatMessage;
   onRetry: () => void;
   onRegenerate?: () => void;
+  onEditResend?: (messageId: string, text: string) => void;
+  editDisabled?: boolean;
 }) {
   const { t, i18n } = useTranslation("assistant");
+  const [editing, setEditing] = useState(false);
+  const [editDraft, setEditDraft] = useState(m.text);
+  const [copied, setCopied] = useState(false);
   const time = new Intl.DateTimeFormat(i18n.language, {
     hour: "2-digit",
     minute: "2-digit",
   }).format(m.createdAt);
 
   if (m.role === "user") {
+    const canAct = Boolean(onEditResend) && !editDisabled;
+
+    function startEdit() {
+      setEditDraft(m.text);
+      setEditing(true);
+    }
+
+    function cancelEdit() {
+      setEditing(false);
+      setEditDraft(m.text);
+    }
+
+    function submitEdit() {
+      const next = editDraft.trim();
+      if (!next || !onEditResend) return;
+      setEditing(false);
+      onEditResend(m.id, next);
+    }
+
+    async function copyUser() {
+      try {
+        await navigator.clipboard.writeText(m.text);
+        setCopied(true);
+        window.setTimeout(() => setCopied(false), 2000);
+      } catch {
+        // Silent failure — keep copy icon.
+      }
+    }
+
+    function retryUser() {
+      if (!onEditResend || !m.text.trim()) return;
+      onEditResend(m.id, m.text);
+    }
+
     return (
       <div className="assistant-row assistant-row--user">
         <div className="assistant-bubble-stack assistant-bubble-stack--user">
-          <div className="assistant-bubble assistant-bubble--user">
-            {m.text}
+          {editing ? (
+            <div className="assistant-bubble assistant-bubble--user-edit">
+              <AppTextarea
+                className="assistant-user-edit__input"
+                value={editDraft}
+                onChange={(e) => setEditDraft(e.target.value)}
+                autoSize={{ minRows: 2, maxRows: 8 }}
+                autoFocus
+                aria-label={t("actions.editMessage", {
+                  defaultValue: "Edit message",
+                })}
+              />
+              <div className="assistant-user-edit__actions">
+                <AppButton size="small" type="text" onClick={cancelEdit}>
+                  {t("actions.cancel", { defaultValue: "Cancel" })}
+                </AppButton>
+                <AppButton
+                  size="small"
+                  type="primary"
+                  disabled={!editDraft.trim()}
+                  onClick={submitEdit}
+                >
+                  {t("actions.send", { defaultValue: "Send" })}
+                </AppButton>
+              </div>
+            </div>
+          ) : (
+            <div className="assistant-bubble assistant-bubble--user">{m.text}</div>
+          )}
+          <div className="assistant-meta assistant-meta--user">
+            <span className="assistant-time">{time}</span>
+            {canAct && !editing ? (
+              <div className="assistant-actions assistant-actions--user">
+                <Tooltip
+                  title={
+                    copied
+                      ? t("toasts.copied", { defaultValue: "Copied" })
+                      : t("actions.copy")
+                  }
+                >
+                  <AppButton
+                    type="text"
+                    size="small"
+                    shape="circle"
+                    className={[
+                      "assistant-user-edit-btn",
+                      copied ? "assistant-actions__copied" : undefined,
+                    ]
+                      .filter(Boolean)
+                      .join(" ")}
+                    icon={
+                      <AppIcon
+                        icon={copied ? Icons.check : Icons.copy}
+                        size={14}
+                      />
+                    }
+                    onClick={() => void copyUser()}
+                    aria-label={
+                      copied
+                        ? t("toasts.copied", { defaultValue: "Copied" })
+                        : t("actions.copy")
+                    }
+                  />
+                </Tooltip>
+                <Tooltip
+                  title={t("actions.editMessage", {
+                    defaultValue: "Edit message",
+                  })}
+                >
+                  <AppButton
+                    type="text"
+                    size="small"
+                    shape="circle"
+                    className="assistant-user-edit-btn"
+                    icon={<AppIcon icon={Icons.pencil} size={14} />}
+                    onClick={startEdit}
+                    aria-label={t("actions.editMessage", {
+                      defaultValue: "Edit message",
+                    })}
+                  />
+                </Tooltip>
+                <Tooltip title={t("actions.retry")}>
+                  <AppButton
+                    type="text"
+                    size="small"
+                    shape="circle"
+                    className="assistant-user-edit-btn"
+                    icon={<AppIcon icon={Icons.refreshCw} size={14} />}
+                    onClick={retryUser}
+                    aria-label={t("actions.retry")}
+                  />
+                </Tooltip>
+              </div>
+            ) : null}
           </div>
-          <span className="assistant-time">{time}</span>
         </div>
       </div>
     );

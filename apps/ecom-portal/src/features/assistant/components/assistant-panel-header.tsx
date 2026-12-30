@@ -26,6 +26,7 @@ export function AssistantPanelHeader({
     <div className="assistant-panel-header">
       <span className="assistant-panel-header__icon" aria-hidden>
         <AppIcon icon={AssistantBotAvatarIcon} size={26} />
+        <span className="assistant-panel-header__dot" />
       </span>
       <div className="assistant-panel-header__copy">
         <Title level={5} className="assistant-panel-header__title">

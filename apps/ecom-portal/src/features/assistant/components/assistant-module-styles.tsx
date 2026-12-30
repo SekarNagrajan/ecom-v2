@@ -183,7 +183,13 @@ export function AssistantModuleStyles() {
         display: flex;
         flex-direction: column;
         min-height: 0;
-        background: ${token.colorBgLayout};
+        background:
+          linear-gradient(
+            180deg,
+            ${primaryTint12} 0%,
+            ${primaryTint8} 42%,
+            ${token.colorBgContainer} 100%
+          );
       }
       .assistant-window__footer {
         flex: none;
@@ -282,6 +288,7 @@ export function AssistantModuleStyles() {
         flex-direction: column;
         flex: 1;
         min-height: 0;
+        background: transparent;
       }
       .assistant-scroll-bottom.ant-btn {
         position: absolute;
@@ -841,6 +848,7 @@ export function AssistantModuleStyles() {
         padding: ${token.paddingLG}px ${token.paddingMD}px;
         min-height: 100%;
         overflow-y: auto;
+        background: transparent;
       }
       .assistant-welcome__hero {
         display: flex;
@@ -1190,6 +1198,7 @@ export function AssistantModuleStyles() {
         min-height: 0;
         display: flex;
         flex-direction: column;
+        background: transparent;
       }
       .assistant-history-toolbar {
         flex: none;

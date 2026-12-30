@@ -26,7 +26,6 @@ import {
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { AssistantWindow } from "../../features/assistant/components/AssistantWindow";
-import { AssistantLauncher } from "../../features/assistant/components/AssistantLauncher";
 import { CustomerPickerModal } from "../../features/auth/components/customer-picker-modal";
 import { useImpersonationController } from "../../features/auth/hooks/use-impersonation-controller";
 import { ContactUsDrawer } from "../../features/contact-us/components/ContactUsDrawer";
@@ -486,9 +485,6 @@ export function AuthenticatedLayoutHeader({
           {/* <HeaderThemeToggle /> */}
 
           <HeaderLanguageSelect buttonClassName="app-header-action" />
-
-          {/* AI Assistant — header icon only (opens right drawer; no floating FAB) */}
-          {assistantEnabled ? <AssistantLauncher /> : null}
 
           <Tooltip
             title={

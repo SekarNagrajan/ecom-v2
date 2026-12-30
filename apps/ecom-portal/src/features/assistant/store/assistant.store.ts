@@ -125,10 +125,13 @@ export interface AssistantErrorState {
   retryable: boolean;
 }
 
+/** Presentation shell for the assistant window (layout only). */
+export type AssistantDisplayMode = "floating" | "sidebar";
+
 interface AssistantState {
   open: boolean;
-  /** Wide desktop drawer (md) vs compact (xs). Persists across chats. */
-  wide: boolean;
+  /** Floating card or right sidebar (below topbar). */
+  displayMode: AssistantDisplayMode;
   /** Active drawer view: the chat itself or the session history list. */
   view: "chat" | "history";
   /** Active assistant mode (Phase 1 shell). */
@@ -149,7 +152,7 @@ interface AssistantState {
   lastUserText: string | null;
 
   setOpen: (open: boolean) => void;
-  toggleWide: () => void;
+  setDisplayMode: (mode: AssistantDisplayMode) => void;
   setView: (view: "chat" | "history") => void;
   setMode: (mode: AssistantMode) => void;
   togglePageContext: () => void;
@@ -195,7 +198,7 @@ interface AssistantState {
 
 const emptyState = {
   open: false,
-  wide: false,
+  displayMode: "floating" as AssistantDisplayMode,
   view: "chat" as const,
   mode: "assistant" as AssistantMode,
   parkedByMode: {} as Partial<Record<AssistantMode, ParkedModeThread>>,
@@ -216,7 +219,7 @@ export const useAssistantStore = create<AssistantState>()(
   ...emptyState,
 
   setOpen: (open) => set({ open }),
-  toggleWide: () => set((state) => ({ wide: !state.wide })),
+  setDisplayMode: (displayMode) => set({ displayMode }),
   setView: (view) => set({ view }),
   setMode: (nextMode) =>
     set((state) => {

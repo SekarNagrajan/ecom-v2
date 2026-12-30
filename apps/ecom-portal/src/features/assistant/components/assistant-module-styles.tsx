@@ -1,8 +1,10 @@
+// Modified by Sekar Nagarajan (2026-12-30 12:25)
 // Modified by Sekar Nagarajan (2026-10-20 20:25)
 // Modified by Sekar Nagarajan (2026-10-20 18:07)
 import { theme } from "antd";
 
 import { tokenMix } from "../../theme/utils/token-mix";
+import { AssistantIconStyles } from "./assistant-icons";
 
 export function AssistantModuleStyles() {
   const { token } = theme.useToken();
@@ -12,58 +14,168 @@ export function AssistantModuleStyles() {
   const infoTint12 = tokenMix(token.colorInfo, 12);
 
   return (
+    <>
+    <AssistantIconStyles />
     <style>{`
-      /* ---------- Header launcher ----------
-         Sizing, color and hover come from .app-header-action so it is
-         pixel-identical to the fullscreen action; only the open state
-         adds a primary tint. */
+      /* ---------- Header launcher (legacy; unused when FAB is primary) ----------
+         Primary color is the default icon tone; open state adds a primary tint
+         background so the toggle still reads as active. */
+      .assistant-launcher.ant-btn .app-icon {
+        color: ${token.colorPrimary};
+      }
       .assistant-launcher--active.ant-btn {
         background: ${primaryTint12};
       }
-      .assistant-launcher--active.ant-btn .app-icon {
-        color: ${token.colorPrimary};
+
+      /* ---------- Permanent floating launcher (FAB) ---------- */
+      .assistant-fab {
+        position: fixed;
+        right: ${token.marginMD}px;
+        
+        bottom: calc(${token.marginXXL}px + env(safe-area-inset-bottom, 0px));
+        z-index: ${token.zIndexPopupBase + 9};
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 46px;
+        height: 46px;
+        padding: 0;
+        border: 0;
+        border-radius: 30%;
+        cursor: pointer;
+        color: ${token.colorTextLightSolid};
+        background: linear-gradient(145deg, ${token.colorPrimary} 0%, ${token.colorPrimaryActive} 100%);
+        box-shadow: 0 8px 20px ${primaryTint22}, ${token.boxShadow};
+        -webkit-tap-highlight-color: transparent;
+        animation: assistant-fab-in 0.55s 0.15s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+        transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.2s ease;
+      }
+      .assistant-fab:hover { transform: translateY(-2px) scale(1.06); }
+      .assistant-fab:active { transform: scale(0.94); }
+      .assistant-fab:focus-visible {
+        outline: 1.5px solid ${token.colorPrimary};
+        outline-offset: 2px;
+      }
+      .assistant-fab .app-icon { color: inherit; }
+      .assistant-fab__icon {
+        position: absolute;
+        inset: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: opacity 0.2s ease,
+          transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .assistant-fab__icon--chat { opacity: 1; transform: rotate(0deg) scale(1); }
+      .assistant-fab__icon--close { opacity: 0; transform: rotate(-90deg) scale(0.6); }
+      .assistant-fab--open .assistant-fab__icon--chat {
+        opacity: 0;
+        transform: rotate(90deg) scale(0.6);
+      }
+      .assistant-fab--open .assistant-fab__icon--close {
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+      }
+      /* Attention ring: three soft pulses after mount, never while open. */
+      .assistant-fab__ring {
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        pointer-events: none;
+        animation: assistant-fab-ring 2.2s 1.2s ease-out 3 both;
+      }
+      .assistant-fab--open .assistant-fab__ring { animation: none; opacity: 0; }
+      @keyframes assistant-fab-in {
+        from { opacity: 0; transform: translateY(16px) scale(0.4); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+      }
+      @keyframes assistant-fab-ring {
+        0% { box-shadow: 0 0 0 0 ${primaryTint22}; opacity: 1; }
+        70% { box-shadow: 0 0 0 8px transparent; opacity: 1; }
+        100% { box-shadow: 0 0 0 0 transparent; opacity: 0; }
       }
 
-      /* ---------- Floating window (bottom-right corner, no mask) ---------- */
+      /* Header clearance for sidebar dock (matches .app-layout-header). */
+      :root {
+        --app-header-offset: 64px;
+      }
+
+      /* ---------- Assistant window shells (floating / sidebar) ---------- */
       .assistant-window {
         position: fixed;
-        right: ${token.marginLG}px;
-        bottom: ${token.marginLG}px;
         z-index: ${token.zIndexPopupBase + 10};
-        width: min(520px, calc(100vw - ${token.marginLG * 2}px));
-        height: min(720px, calc(100vh - 96px));
-        height: min(720px, calc(100dvh - 96px));
         display: flex;
         flex-direction: column;
         min-height: 0;
         overflow: hidden;
         background: ${token.colorBgContainer};
         border: 1px solid ${token.colorBorderSecondary};
-        border-radius: ${token.borderRadiusLG + 4}px;
         box-shadow: ${token.boxShadow};
         letter-spacing: var(--app-letter-spacing, 0em);
-        transform-origin: bottom right;
-        animation: assistant-window-in 0.18s ease-out;
-        transition: width 0.2s ease, height 0.2s ease,
-          right 0.2s ease, bottom 0.2s ease, top 0.2s ease, left 0.2s ease;
+        animation: assistant-window-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+        transition:
+          top 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          right 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          bottom 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          left 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+          border-radius 0.28s ease;
       }
-      .assistant-window--expanded {
-        /* Stay bottom-right; only grow modestly vs the default card */
+
+      /* Floating card — above FAB, bottom-right */
+      .assistant-window--floating {
         top: auto;
         left: auto;
-        width: min(720px, calc(100vw - ${token.marginLG * 2}px));
-        height: min(780px, calc(100vh - 96px));
-        height: min(780px, calc(100dvh - 96px));
+        right: ${token.marginLG}px;
+        bottom: calc(${token.marginLG + 56 + token.marginSM}px + env(safe-area-inset-bottom, 0px));
+        width: min(520px, calc(100vw - ${token.marginLG * 2}px));
+        height: min(720px, calc(100vh - 164px));
+        height: min(720px, calc(100dvh - 164px));
+        border-radius: ${token.borderRadiusLG + 4}px;
+        transform-origin: bottom right;
+      }
+
+      /* Sidebar — docks below topbar, not full-bleed over header */
+      .assistant-window--sidebar {
+        top: var(--app-header-offset, 64px);
+        right: 0;
+        bottom: 0;
+        left: auto;
+        width: min(440px, 100vw);
+        height: auto;
+        border-radius: 0;
+        border-top: none;
+        border-right: none;
+        border-bottom: none;
+        transform-origin: top right;
+        z-index: ${token.zIndexPopupBase + 10};
+      }
+
+      .assistant-fab--hidden {
+        opacity: 0;
+        pointer-events: none;
+        transform: scale(0.6);
+      }
+
+      .assistant-display-mode-menu__row {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: ${token.marginMD}px;
+        width: 100%;
+        min-width: 140px;
       }
       .assistant-window__header {
         flex: none;
         display: flex;
         align-items: center;
-        padding: ${token.paddingSM}px ${token.padding}px;
+        padding: ${token.paddingSM}px ${token.paddingMD}px;
         border-bottom: 1px solid ${token.colorBorderSecondary};
         background: ${token.colorBgContainer};
       }
-      .assistant-window__header .assistant-panel-header { flex: 1; }
+      .assistant-window__header .assistant-panel-header { flex: 1; min-width: 0; }
       .assistant-window__body {
         flex: 1;
         display: flex;
@@ -73,7 +185,7 @@ export function AssistantModuleStyles() {
       }
       .assistant-window__footer {
         flex: none;
-        padding: ${token.paddingSM}px ${token.padding}px ${token.padding}px;
+        padding: ${token.paddingSM}px ${token.paddingMD}px ${token.paddingMD}px;
         border-top: 1px solid ${token.colorBorderSecondary};
         background: ${token.colorBgContainer};
       }
@@ -82,6 +194,7 @@ export function AssistantModuleStyles() {
         align-items: center;
         gap: ${token.marginSM}px;
         min-width: 0;
+        width: 100%;
       }
       .assistant-panel-header__icon {
         flex: none;
@@ -91,15 +204,19 @@ export function AssistantModuleStyles() {
         justify-content: center;
         width: ${token.controlHeightLG}px;
         height: ${token.controlHeightLG}px;
-        border-radius: ${token.borderRadiusLG}px;
+        border-radius: 50%;
         background: ${primaryTint12};
         border: 1px solid ${primaryTint22};
         color: ${token.colorPrimary};
       }
+      .assistant-panel-header__icon .app-icon {
+        color: inherit;
+        display: inline-flex;
+      }
       .assistant-panel-header__dot {
         position: absolute;
-        right: -2px;
-        bottom: -2px;
+        right: -1px;
+        bottom: -1px;
         width: 10px;
         height: 10px;
         border-radius: 50%;
@@ -111,6 +228,7 @@ export function AssistantModuleStyles() {
         align-items: center;
         gap: ${token.marginXXS}px;
         font-size: ${token.fontSizeSM}px;
+        line-height: 1.2;
       }
       .assistant-panel-header__status-dot {
         width: 6px;
@@ -118,23 +236,37 @@ export function AssistantModuleStyles() {
         border-radius: 50%;
         background: ${token.colorSuccess};
       }
-      .assistant-panel-header__copy { min-width: 0; flex: 1; }
-      .assistant-panel-header__title.ant-typography { margin: 0 !important; }
+      .assistant-panel-header__copy {
+        min-width: 0;
+        flex: 1 1 auto;
+        overflow: hidden;
+      }
+      .assistant-panel-header__title.ant-typography {
+        margin: 0 !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
       .assistant-panel-header__acting {
         display: block;
         color: ${token.colorWarning};
         font-size: ${token.fontSizeSM}px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
       .assistant-panel-header__extra {
         display: flex;
         align-items: center;
         gap: ${token.marginXXS}px;
-        flex-wrap: wrap;
+        flex: none;
+        flex-wrap: nowrap;
         justify-content: flex-end;
       }
       .assistant-mode-select.ant-select {
-        min-width: 148px;
-        max-width: 200px;
+        min-width: 112px;
+        max-width: 148px;
+        width: 132px;
       }
       .assistant-mode-select .ant-select-selector {
         border-radius: ${token.borderRadiusLG}px !important;
@@ -190,18 +322,25 @@ export function AssistantModuleStyles() {
         scroll-behavior: smooth;
       }
       .assistant-row {
-        display: flex;
-        gap: ${token.marginXS}px;
+        display: grid;
+        grid-template-columns: ${token.controlHeightSM}px minmax(0, 1fr);
+        gap: ${token.marginSM}px;
         align-items: flex-start;
+        width: 100%;
         max-width: 100%;
       }
-      .assistant-row--user { justify-content: flex-end; align-items: flex-end; }
+      .assistant-row--user {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        grid-template-columns: none;
+      }
       /* Assistant content is a full-width column beside the avatar, boxed with
          a border + tinted background so each response reads as one unit. */
       .assistant-content {
         flex: 1;
         min-width: 0;
-        max-width: none;
+        max-width: 100%;
         display: flex;
         flex-direction: column;
         color: ${token.colorText};
@@ -244,12 +383,18 @@ export function AssistantModuleStyles() {
         background: ${primaryTint12};
         border: 1px solid ${primaryTint22};
         color: ${token.colorPrimary};
+        /* Keep overflow visible so the antenna/twinkle is not clipped. */
+        overflow: visible;
+      }
+      .assistant-avatar .app-icon {
+        color: inherit;
+        display: inline-flex;
       }
       .assistant-bubble-stack {
         display: flex;
         flex-direction: column;
-        gap: 2px;
-        max-width: 92%;
+        gap: ${token.marginXXS}px;
+        max-width: min(92%, 420px);
         min-width: 0;
       }
       .assistant-bubble-stack--user { align-items: flex-end; }
@@ -260,9 +405,9 @@ export function AssistantModuleStyles() {
         padding: 0 ${token.paddingXXS}px;
       }
 
-      /* ---------- Bubbles ---------- */
+      /* ---------- Bubbles (user messages; assistant uses .assistant-content) ---------- */
       .assistant-bubble {
-        max-width: 92%;
+        max-width: 100%;
         min-width: 0;
         padding: ${token.paddingSM}px ${token.padding}px;
         border-radius: ${token.borderRadiusLG}px;
@@ -276,13 +421,6 @@ export function AssistantModuleStyles() {
         color: ${token.colorTextLightSolid};
         border-bottom-right-radius: ${token.borderRadiusXS}px;
         white-space: pre-wrap;
-      }
-      .assistant-bubble--assistant {
-        background: ${token.colorBgContainer};
-        color: ${token.colorText};
-        border: 1px solid ${token.colorBorderSecondary};
-        border-bottom-left-radius: ${token.borderRadiusXS}px;
-        box-shadow: ${token.boxShadowTertiary};
       }
       .assistant-bubble--error {
         border-color: ${token.colorErrorBorder};
@@ -413,7 +551,7 @@ export function AssistantModuleStyles() {
         align-items: center;
         gap: ${token.marginXS}px;
         width: 100%;
-        max-width: 280px;
+        max-width: 100%;
         padding: ${token.paddingXS}px ${token.paddingSM}px;
         border-radius: ${token.borderRadiusLG}px;
         border: 1px solid ${token.colorBorderSecondary};
@@ -602,13 +740,13 @@ export function AssistantModuleStyles() {
       }
       .assistant-card__sailing-row:last-child { border-bottom: none; }
 
-      /* ---------- Welcome: centered hero + suggestion rows ---------- */
+      /* ---------- Welcome: hero + shipping actions + suggestion rows ---------- */
       .assistant-welcome {
         display: flex;
         flex-direction: column;
         justify-content: center;
         flex: 1;
-        gap: ${token.marginLG}px;
+        gap: ${token.marginMD}px;
         padding: ${token.paddingLG}px ${token.paddingMD}px;
         min-height: 100%;
         overflow-y: auto;
@@ -617,27 +755,98 @@ export function AssistantModuleStyles() {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: ${token.marginXS}px;
+        gap: ${token.marginSM}px;
         text-align: center;
+        animation: assistant-welcome-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
       .assistant-welcome__avatar {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        width: 56px;
-        height: 56px;
+        width: ${token.controlHeightLG + 16}px;
+        height: ${token.controlHeightLG + 16}px;
         border-radius: 50%;
         background: ${primaryTint12};
         border: 1px solid ${primaryTint22};
         color: ${token.colorPrimary};
+        overflow: visible;
+        animation: assistant-avatar-pulse 2.8s ease-in-out infinite;
+      }
+      .assistant-welcome__avatar .app-icon {
+        color: inherit;
+        display: inline-flex;
       }
       .assistant-welcome__title.ant-typography { margin: 0 !important; }
       .assistant-welcome__body {
         margin: 0;
-        color: ${token.colorTextTertiary};
+        color: ${token.colorTextSecondary};
         font-size: ${token.fontSizeSM}px;
+        line-height: ${token.lineHeight};
         text-align: center;
-        max-width: 320px;
+        max-width: 340px;
+      }
+      .assistant-welcome__actions {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: ${token.marginXS}px;
+        width: 100%;
+      }
+      .assistant-welcome__action {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: ${token.marginXXS}px;
+        min-width: 0;
+        padding: ${token.paddingSM}px ${token.paddingXXS}px;
+        border: 1px solid ${token.colorBorderSecondary};
+        border-radius: ${token.borderRadiusLG}px;
+        background: ${token.colorBgContainer};
+        color: ${token.colorText};
+        cursor: pointer;
+        font: inherit;
+        letter-spacing: var(--app-letter-spacing, 0em);
+        animation: assistant-welcome-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .assistant-welcome__action:nth-child(1) { animation-delay: 0.06s; }
+      .assistant-welcome__action:nth-child(2) { animation-delay: 0.12s; }
+      .assistant-welcome__action:nth-child(3) { animation-delay: 0.18s; }
+      .assistant-welcome__action:nth-child(4) { animation-delay: 0.24s; }
+      .assistant-welcome__action:hover,
+      .assistant-welcome__action:focus-visible {
+        border-color: ${token.colorPrimary};
+        background: ${primaryTint8};
+        outline: none;
+      }
+      .assistant-welcome__action-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: ${token.controlHeightSM}px;
+        height: ${token.controlHeightSM}px;
+        border-radius: 50%;
+        background: ${primaryTint12};
+        color: ${token.colorPrimary};
+        animation: assistant-action-float 2.6s ease-in-out infinite;
+      }
+      .assistant-welcome__action:nth-child(2) .assistant-welcome__action-icon {
+        animation-delay: 0.2s;
+      }
+      .assistant-welcome__action:nth-child(3) .assistant-welcome__action-icon {
+        animation-delay: 0.4s;
+      }
+      .assistant-welcome__action:nth-child(4) .assistant-welcome__action-icon {
+        animation-delay: 0.6s;
+      }
+      .assistant-welcome__action-label {
+        font-size: ${token.fontSizeSM}px;
+        font-weight: ${token.fontWeightStrong};
+        line-height: 1.2;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
       }
       .assistant-suggestions {
         display: flex;
@@ -659,7 +868,12 @@ export function AssistantModuleStyles() {
         cursor: pointer;
         font: inherit;
         letter-spacing: var(--app-letter-spacing, 0em);
+        animation: assistant-welcome-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
+      .assistant-suggestion:nth-child(1) { animation-delay: 0.28s; }
+      .assistant-suggestion:nth-child(2) { animation-delay: 0.34s; }
+      .assistant-suggestion:nth-child(3) { animation-delay: 0.4s; }
+      .assistant-suggestion:nth-child(4) { animation-delay: 0.46s; }
       .assistant-suggestion:hover,
       .assistant-suggestion:focus-visible {
         border-color: ${token.colorPrimary};
@@ -682,12 +896,14 @@ export function AssistantModuleStyles() {
         display: inline-flex;
         color: ${token.colorTextQuaternary};
         opacity: 0;
-        transition: opacity 0.15s ease;
+        transition: opacity 0.15s ease, transform 0.15s ease;
+        transform: translateX(-2px);
       }
       .assistant-suggestion:hover .assistant-suggestion__go,
       .assistant-suggestion:focus-visible .assistant-suggestion__go {
         opacity: 1;
         color: ${token.colorPrimary};
+        transform: translateX(0);
       }
       .assistant-suggestion__label {
         flex: 1;
@@ -761,9 +977,9 @@ export function AssistantModuleStyles() {
         display: flex;
         flex-direction: column;
         gap: ${token.marginXS}px;
-        padding: ${token.paddingSM}px;
-        border: 1px solid ${token.colorBorder};
-        border-radius: ${token.borderRadiusLG + 6}px;
+        padding: ${token.paddingSM}px ${token.padding}px;
+        border: 1px solid ${token.colorBorderSecondary};
+        border-radius: ${token.borderRadiusLG}px;
         background: ${token.colorBgContainer};
       }
       .assistant-composer:focus-within {
@@ -842,16 +1058,16 @@ export function AssistantModuleStyles() {
         font-variant-numeric: tabular-nums;
       }
 
-      /* ---------- Expanded window: modestly larger action hit targets ---------- */
-      .assistant-window--expanded .assistant-composer__actions {
+      /* ---------- Sidebar: modestly larger action hit targets ---------- */
+      .assistant-window--sidebar .assistant-composer__actions {
         gap: ${token.marginXS}px;
       }
-      .assistant-window--expanded .assistant-composer__actions .ant-btn {
+      .assistant-window--sidebar .assistant-composer__actions .ant-btn {
         width: ${token.controlHeight}px;
         height: ${token.controlHeight}px;
         min-width: ${token.controlHeight}px;
       }
-      .assistant-window--expanded .assistant-composer__send.ant-btn {
+      .assistant-window--sidebar .assistant-composer__send.ant-btn {
         width: ${token.controlHeight + 4}px;
         height: ${token.controlHeight + 4}px;
         min-width: ${token.controlHeight + 4}px;
@@ -1031,7 +1247,9 @@ export function AssistantModuleStyles() {
       html[data-contrast="high"] .assistant-card,
       html[data-contrast="high"] .assistant-tool-row,
       html[data-contrast="high"] .assistant-window,
-      html[data-contrast="high"] .assistant-composer {
+      html[data-contrast="high"] .assistant-composer,
+      html[data-contrast="high"] .assistant-welcome__action,
+      html[data-contrast="high"] .assistant-suggestion {
         border-color: ${token.colorText};
       }
       html[data-contrast="high"] .assistant-composer:focus-within {
@@ -1049,8 +1267,20 @@ export function AssistantModuleStyles() {
       }
 
       @keyframes assistant-window-in {
-        from { opacity: 0; transform: translateY(12px) scale(0.96); }
+        from { opacity: 0; transform: translateY(16px) scale(0.97); }
         to { opacity: 1; transform: translateY(0) scale(1); }
+      }
+      @keyframes assistant-welcome-in {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes assistant-avatar-pulse {
+        0%, 100% { box-shadow: 0 0 0 0 ${primaryTint22}; }
+        50% { box-shadow: 0 0 0 6px transparent; }
+      }
+      @keyframes assistant-action-float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-2px); }
       }
       @keyframes assistant-status-in {
         from { opacity: 0; transform: translateY(6px); }
@@ -1083,29 +1313,69 @@ export function AssistantModuleStyles() {
         .assistant-status-chip__pulse,
         .assistant-status-chip__label,
         .assistant-tool-row__spinner,
-        .assistant-tool-row__bar { animation: none; }
+        .assistant-tool-row__bar,
+        .assistant-welcome__avatar,
+        .assistant-welcome__action-icon { animation: none; }
         .assistant-window,
-        .assistant-status-chip { animation: none; transition: none; }
+        .assistant-fab,
+        .assistant-status-chip,
+        .assistant-welcome__hero,
+        .assistant-welcome__action,
+        .assistant-suggestion {
+          animation: none;
+          transition: none;
+        }
         .assistant-messages { scroll-behavior: auto; }
       }
 
       @media (max-width: 767px) {
-        .assistant-window {
+        /* Mobile: fill viewport (responsive), not a selectable display mode */
+        .assistant-window,
+        .assistant-window--floating,
+        .assistant-window--sidebar {
           inset: 0;
           width: auto;
           height: auto;
           border: none;
           border-radius: 0;
         }
+        .assistant-display-mode-menu,
+        [data-testid="assistant-display-mode"] {
+          display: none !important;
+        }
+        .assistant-window__header,
+        .assistant-window__footer {
+          padding-left: ${token.paddingSM}px;
+          padding-right: ${token.paddingSM}px;
+        }
+        .assistant-panel-header__extra { gap: 0; }
+        .assistant-mode-select.ant-select {
+          min-width: 96px;
+          width: 108px;
+          max-width: 120px;
+        }
         .assistant-messages {
           padding: ${token.paddingSM}px;
           gap: ${token.marginSM}px;
         }
+        .assistant-row {
+          display: flex;
+          gap: ${token.marginXS}px;
+        }
         .assistant-bubble { max-width: 96%; }
+        .assistant-bubble-stack { max-width: 96%; }
         .assistant-avatar { display: none; }
+        .assistant-welcome {
+          padding: ${token.paddingMD}px ${token.paddingSM}px;
+          justify-content: flex-start;
+        }
+        .assistant-welcome__actions {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
         .assistant-card__footer .ant-btn,
         .assistant-card__actions .ant-btn { flex: 1; }
       }
     `}</style>
+    </>
   );
 }

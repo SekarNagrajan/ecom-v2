@@ -1,4 +1,4 @@
-// Modified by Sekar Nagarajan (2026-10-20 16:40)
+// Modified by Sekar Nagarajan (2026-12-30 14:35)
 import { useAuthStore } from "@solverminds/auth";
 import { AppButton } from "@solverminds/shared-ui";
 import { useAntdBreakpoint } from "@solverminds/shared-ui/hooks";
@@ -12,6 +12,8 @@ import { useAssistantController } from "../hooks/use-assistant-controller";
 import { ASSISTANT_MODES } from "../modes/assistant-modes";
 import type { AssistantMode } from "../modes/assistant-modes";
 import { useAssistantStore } from "../store/assistant.store";
+import { AssistantDisplayModeMenu } from "./AssistantDisplayModeMenu";
+import { AssistantFab } from "./AssistantFab";
 import { AssistantHistory } from "./AssistantHistory";
 import { AssistantModuleStyles } from "./assistant-module-styles";
 import { AssistantPanelHeader } from "./assistant-panel-header";
@@ -25,9 +27,9 @@ useAuthStore.subscribe((s, prev) => {
 });
 
 /**
- * Floating chat window pinned to the bottom-right corner (Copilot/Intercom
- * style) — not a drawer, no mask, the portal stays usable behind it.
- * Desktop: 520px card, expandable to ~720px; mobile: fullscreen.
+ * Assistant shell: floating card or right sidebar (below topbar).
+ * Content tree is stable across modes — only CSS modifiers change.
+ * Mobile fills the viewport via CSS media query (not a selectable mode).
  * Rendered through a portal so ancestor transforms cannot break `fixed`.
  */
 export function AssistantWindow() {
@@ -43,11 +45,14 @@ export function AssistantWindow() {
         .querySelector<HTMLTextAreaElement>(".assistant-composer textarea")
         ?.focus();
       return () => {
-        document
-          .querySelector<HTMLButtonElement>(
+        (
+          document.querySelector<HTMLButtonElement>(
+            '[data-testid="assistant-fab"]',
+          ) ??
+          document.querySelector<HTMLButtonElement>(
             '[data-testid="assistant-launcher"]',
           )
-          ?.focus();
+        )?.focus();
       };
     }
     return undefined;
@@ -67,19 +72,18 @@ export function AssistantWindow() {
         })
       : undefined;
 
-  const expanded = !isMobile && c.wide;
+  const shellMode = c.displayMode;
 
   const window = c.open ? (
     <section
       className={[
         "assistant-window",
-        expanded ? "assistant-window--expanded" : undefined,
-      ]
-        .filter(Boolean)
-        .join(" ")}
+        `assistant-window--${shellMode}`,
+      ].join(" ")}
       role="dialog"
       aria-label={t("title")}
       data-testid="assistant-window"
+      data-display-mode={shellMode}
       onKeyDown={(e) => {
         if (e.key === "Escape") c.setOpen(false);
       }}
@@ -124,31 +128,10 @@ export function AssistantWindow() {
                 />
               </Tooltip>
               {!isMobile ? (
-                <Tooltip
-                  title={
-                    c.wide
-                      ? t("actions.shrinkWindow")
-                      : t("actions.expandWindow")
-                  }
-                >
-                  <AppButton
-                    type="text"
-                    shape="circle"
-                    icon={
-                      <AppIcon
-                        icon={c.wide ? Icons.minimize2 : Icons.maximize2}
-                        size={16}
-                      />
-                    }
-                    onClick={c.toggleWide}
-                    aria-label={
-                      c.wide
-                        ? t("actions.shrinkWindow")
-                        : t("actions.expandWindow")
-                    }
-                    aria-pressed={c.wide}
-                  />
-                </Tooltip>
+                <AssistantDisplayModeMenu
+                  value={c.displayMode}
+                  onChange={c.setDisplayMode}
+                />
               ) : null}
               <Tooltip title={t("actions.newChat")}>
                 <AppButton
@@ -194,6 +177,7 @@ export function AssistantWindow() {
   return (
     <>
       <AssistantModuleStyles />
+      {createPortal(<AssistantFab />, document.body)}
       {window ? createPortal(window, document.body) : null}
     </>
   );

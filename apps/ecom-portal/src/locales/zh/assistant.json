@@ -11,8 +11,8 @@
       "label": "电商助手",
       "badge": "助手",
       "placeholder": "询问订舱、追踪、船期…",
-      "welcomeTitle": "我能帮您什么？",
-      "welcomeBody": "我可以查询货运、解释门户页面，并帮您开始订舱。",
+      "welcomeTitle": "准备好处理货运了吗？",
+      "welcomeBody": "询问订舱、追踪、船期或单证 — 也可点击下方航运操作快速开始。",
       "suggestions": [
         "如何创建订舱？",
         "帮我追踪集装箱",
@@ -61,8 +61,27 @@
     }
   },
   "welcome": {
-    "title": "我能帮您什么？",
-    "body": "我可以查询货运、解释门户页面，并帮您开始订舱。"
+    "title": "准备好处理货运了吗？",
+    "body": "询问订舱、追踪、船期或单证 — 也可点击下方航运操作快速开始。",
+    "actionsLabel": "航运操作",
+    "actions": {
+      "booking": {
+        "label": "订舱",
+        "prompt": "帮我创建新订舱"
+      },
+      "tracking": {
+        "label": "追踪",
+        "prompt": "帮我追踪集装箱"
+      },
+      "schedules": {
+        "label": "船期",
+        "prompt": "查找我航线的船期"
+      },
+      "documents": {
+        "label": "单证",
+        "prompt": "如何创建装船指示？"
+      }
+    }
   },
   "composer": {
     "placeholder": "输入问题…",
@@ -80,11 +99,11 @@
     "notHelpful": "没帮助",
     "openScreen": "打开页面",
     "more": "更多",
-    "expandWindow": "放大",
-    "shrinkWindow": "缩小",
     "regenerate": "重新生成",
     "history": "历史记录",
-    "cancel": "取消"
+    "cancel": "取消",
+    "displayMode": "显示模式",
+    "switchTo": "切换至"
   },
   "stopped": "已停止回复。",
   "toasts": {
@@ -344,5 +363,9 @@
   "context": {
     "tooltip": "与助手共享当前屏幕",
     "thisScreen": "当前屏幕"
+  },
+  "displayModes": {
+    "floating": "浮动",
+    "sidebar": "侧边栏"
   }
 }

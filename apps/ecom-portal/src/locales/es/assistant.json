@@ -11,8 +11,8 @@
       "label": "Asistente E-Commerce",
       "badge": "Asistente",
       "placeholder": "Pregunte sobre reservas, seguimiento, itinerarios…",
-      "welcomeTitle": "¿Cómo Puedo Ayudar?",
-      "welcomeBody": "Puedo consultar envíos, explicar pantallas del portal e iniciar una reserva.",
+      "welcomeTitle": "¿Listo para mover carga?",
+      "welcomeBody": "Pregunte sobre reservas, seguimiento, itinerarios o documentos — o toque una acción de envío abajo.",
       "suggestions": [
         "¿Cómo creo una reserva?",
         "Rastrea un contenedor",
@@ -61,8 +61,27 @@
     }
   },
   "welcome": {
-    "title": "¿Cómo Puedo Ayudar?",
-    "body": "Puedo consultar envíos, explicar pantallas del portal e iniciar una reserva."
+    "title": "¿Listo para mover carga?",
+    "body": "Pregunte sobre reservas, seguimiento, itinerarios o documentos — o toque una acción de envío abajo.",
+    "actionsLabel": "Acciones de envío",
+    "actions": {
+      "booking": {
+        "label": "Reservar",
+        "prompt": "Ayúdame a crear una nueva reserva"
+      },
+      "tracking": {
+        "label": "Seguir",
+        "prompt": "Rastrea un contenedor para mí"
+      },
+      "schedules": {
+        "label": "Itinerarios",
+        "prompt": "Busca itinerarios para mi ruta"
+      },
+      "documents": {
+        "label": "Documentos",
+        "prompt": "¿Cómo creo una instrucción de embarque?"
+      }
+    }
   },
   "composer": {
     "placeholder": "Haga una pregunta…",
@@ -80,11 +99,11 @@
     "notHelpful": "No Útil",
     "openScreen": "Abrir Pantalla",
     "more": "Más",
-    "expandWindow": "Ampliar",
-    "shrinkWindow": "Reducir",
     "regenerate": "Regenerar",
     "history": "Historial",
-    "cancel": "Cancelar"
+    "cancel": "Cancelar",
+    "displayMode": "Modo de visualización",
+    "switchTo": "Cambiar a"
   },
   "stopped": "Respuesta detenida.",
   "toasts": {
@@ -347,5 +366,9 @@
   "context": {
     "tooltip": "Compartir la pantalla actual con el asistente",
     "thisScreen": "Esta pantalla"
+  },
+  "displayModes": {
+    "floating": "Flotante",
+    "sidebar": "Barra lateral"
   }
 }

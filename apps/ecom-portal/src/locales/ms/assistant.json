@@ -11,8 +11,8 @@
       "label": "Pembantu E-Dagang",
       "badge": "Pembantu",
       "placeholder": "Tanya tentang tempahan, penjejakan, jadual…",
-      "welcomeTitle": "Bagaimana Saya Boleh Membantu?",
-      "welcomeBody": "Saya boleh mencari penghantaran, terangkan skrin portal, dan mula tempahan untuk anda.",
+      "welcomeTitle": "Sedia urus kargo?",
+      "welcomeBody": "Tanya tentang tempahan, penjejakan, jadual atau dokumen — atau ketik tindakan penghantaran di bawah.",
       "suggestions": [
         "Bagaimana saya buat tempahan baharu?",
         "Jejak kontena untuk saya",
@@ -61,8 +61,27 @@
     }
   },
   "welcome": {
-    "title": "Bagaimana Saya Boleh Membantu?",
-    "body": "Saya boleh mencari penghantaran, terangkan skrin portal, dan mula tempahan untuk anda."
+    "title": "Sedia urus kargo?",
+    "body": "Tanya tentang tempahan, penjejakan, jadual atau dokumen — atau ketik tindakan penghantaran di bawah.",
+    "actionsLabel": "Tindakan penghantaran",
+    "actions": {
+      "booking": {
+        "label": "Tempah",
+        "prompt": "Bantu saya cipta tempahan baharu"
+      },
+      "tracking": {
+        "label": "Jejak",
+        "prompt": "Jejak kontena untuk saya"
+      },
+      "schedules": {
+        "label": "Jadual",
+        "prompt": "Cari jadual untuk laluan saya"
+      },
+      "documents": {
+        "label": "Dokumen",
+        "prompt": "Bagaimana saya cipta arahan penghantaran?"
+      }
+    }
   },
   "composer": {
     "placeholder": "Tanya soalan…",
@@ -80,11 +99,11 @@
     "notHelpful": "Tidak Membantu",
     "openScreen": "Buka Skrin",
     "more": "Lagi",
-    "expandWindow": "Kembangkan",
-    "shrinkWindow": "Kecilkan",
     "regenerate": "Jana Semula",
     "history": "Sejarah",
-    "cancel": "Batal"
+    "cancel": "Batal",
+    "displayMode": "Mod paparan",
+    "switchTo": "Tukar kepada"
   },
   "stopped": "Respons dihentikan.",
   "toasts": {
@@ -344,5 +363,9 @@
   "context": {
     "tooltip": "Kongsi skrin semasa dengan pembantu",
     "thisScreen": "Skrin ini"
+  },
+  "displayModes": {
+    "floating": "Terapung",
+    "sidebar": "Bar sisi"
   }
 }

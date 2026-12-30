@@ -1,15 +1,16 @@
-// Modified by Sekar Nagarajan (2026-10-20 15:23)
+// Modified by Sekar Nagarajan (2026-12-30 14:15)
 import { Typography } from "antd";
 import type { ReactNode } from "react";
 
-import { AppIcon, Icons } from "../../../components/icons";
+import { AppIcon } from "../../../components/icons";
+import { AssistantBotAvatarIcon } from "./assistant-icons";
 
 const { Title, Text } = Typography;
 
 /**
- * Drawer header identity: gradient bot avatar with a live status dot,
+ * Window header identity: animated robot avatar with a live status dot,
  * title + online caption, impersonation note, and the action cluster
- * (expand/shrink, new chat) supplied through `extra`.
+ * (mode, history, expand/shrink, new chat) supplied through `extra`.
  */
 export function AssistantPanelHeader({
   title,
@@ -25,7 +26,7 @@ export function AssistantPanelHeader({
   return (
     <div className="assistant-panel-header">
       <span className="assistant-panel-header__icon" aria-hidden>
-        <AppIcon icon={Icons.wechatChat} size={22} />
+        <AppIcon icon={AssistantBotAvatarIcon} size={26} />
         <span className="assistant-panel-header__dot" />
       </span>
       <div className="assistant-panel-header__copy">

@@ -1,13 +1,11 @@
-// Modified by Sekar Nagarajan (2026-10-20 18:10)
-import { AppIcon, Icons } from "../../../components/icons";
+// Modified by Sekar Nagarajan (2026-12-30 12:25)
+import { AssistantAvatar } from "./AssistantAvatar";
 import { AssistantStatusChip } from "./AssistantStatusChip";
 
 export function TypingIndicator() {
   return (
     <div className="assistant-row">
-      <span className="assistant-avatar" aria-hidden>
-        <AppIcon icon={Icons.wechatChat} size={15} />
-      </span>
+      <AssistantAvatar />
       <AssistantStatusChip />
     </div>
   );

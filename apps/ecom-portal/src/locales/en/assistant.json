@@ -11,8 +11,8 @@
       "label": "E-Commerce Assistant",
       "badge": "Assistant",
       "placeholder": "Ask about bookings, tracking, schedules…",
-      "welcomeTitle": "How Can I Help?",
-      "welcomeBody": "I can look up your shipments, explain portal screens, and start a booking for you.",
+      "welcomeTitle": "Ready to move cargo?",
+      "welcomeBody": "Ask about bookings, tracking, sailings, or documents — or tap a shipping action below to get started.",
       "suggestions": [
         "How do I create a booking?",
         "Track a container for me",
@@ -61,8 +61,27 @@
     }
   },
   "welcome": {
-    "title": "How Can I Help?",
-    "body": "I can look up your shipments, explain portal screens, and start a booking for you."
+    "title": "Ready to move cargo?",
+    "body": "Ask about bookings, tracking, sailings, or documents — or tap a shipping action below to get started.",
+    "actionsLabel": "Shipping actions",
+    "actions": {
+      "booking": {
+        "label": "Book",
+        "prompt": "Help me create a new booking"
+      },
+      "tracking": {
+        "label": "Track",
+        "prompt": "Track a container for me"
+      },
+      "schedules": {
+        "label": "Sailings",
+        "prompt": "Find sailings for my trade lane"
+      },
+      "documents": {
+        "label": "Documents",
+        "prompt": "How do I create a shipping instruction?"
+      }
+    }
   },
   "composer": {
     "placeholder": "Ask a question…",
@@ -80,11 +99,11 @@
     "notHelpful": "Not Helpful",
     "openScreen": "Open Screen",
     "more": "More",
-    "expandWindow": "Expand",
-    "shrinkWindow": "Shrink",
     "regenerate": "Regenerate",
     "history": "History",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "displayMode": "Display mode",
+    "switchTo": "Switch to"
   },
   "stopped": "Response stopped.",
   "toasts": {
@@ -347,5 +366,9 @@
   "context": {
     "tooltip": "Share the current screen with the assistant",
     "thisScreen": "This screen"
+  },
+  "displayModes": {
+    "floating": "Floating",
+    "sidebar": "Sidebar"
   }
 }

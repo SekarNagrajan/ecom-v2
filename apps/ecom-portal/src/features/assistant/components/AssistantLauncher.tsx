@@ -3,8 +3,9 @@ import { AppButton } from "@solverminds/shared-ui";
 import { Tooltip } from "antd";
 import { useTranslation } from "react-i18next";
 
-import { AppIcon, Icons } from "../../../components/icons";
+import { AppIcon } from "../../../components/icons";
 import { useAssistantStore } from "../store/assistant.store";
+import { AssistantChatbotIcon } from "./assistant-icons";
 
 /** Header entry next to fullscreen — toggles the assistant drawer. */
 export function AssistantLauncher() {
@@ -24,7 +25,7 @@ export function AssistantLauncher() {
         ]
           .filter(Boolean)
           .join(" ")}
-        icon={<AppIcon icon={Icons.wechatChat} size={16} />}
+        icon={<AppIcon icon={AssistantChatbotIcon} size={16} />}
         onClick={() => setOpen(!open)}
         aria-label={t("launcher.tooltip")}
         aria-pressed={open}

@@ -1,10 +1,11 @@
-// Modified by Sekar Nagarajan (2026-10-20 18:10)
+// Modified by Sekar Nagarajan (2026-12-30 12:25)
 import { AppButton } from "@solverminds/shared-ui";
 import { useTranslation } from "react-i18next";
 
 import { AppIcon, Icons } from "../../../components/icons";
 import { ensureBlocks } from "../store/assistant.store";
 import type { ChatMessage } from "../types/assistant.types";
+import { AssistantAvatar } from "./AssistantAvatar";
 import { AssistantStatusChip } from "./AssistantStatusChip";
 import { ActionCard } from "./cards/ActionCard";
 import { CitationChips } from "./cards/CitationChips";
@@ -56,9 +57,7 @@ export function MessageBubble({
   if (isWaitingForContent(m) && m.status === "streaming") {
     return (
       <div className="assistant-row">
-        <span className="assistant-avatar" aria-hidden>
-          <AppIcon icon={Icons.wechatChat} size={15} />
-        </span>
+        <AssistantAvatar />
         <AssistantStatusChip />
       </div>
     );
@@ -86,9 +85,7 @@ export function MessageBubble({
 
   return (
     <div className="assistant-row">
-      <span className="assistant-avatar" aria-hidden>
-        <AppIcon icon={Icons.wechatChat} size={15} />
-      </span>
+      <AssistantAvatar />
       <div
         className={[
           "assistant-content",

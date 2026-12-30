@@ -1,4 +1,4 @@
-// Modified by Sekar Nagarajan (2026-11-16 14:30) — 2b bell popover item/action fields
+// Modified by Sekar Nagarajan (2026-12-30 11:25) — drawer slide-out host notes
 import type { ReactNode } from 'react';
 
 export type AppNotificationSeverity = 'info' | 'success' | 'warning' | 'error';
@@ -73,9 +73,9 @@ export interface AppNotificationCenterProps {
   skeletonCount?: number;
   ariaLabel?: string;
   className?: string;
-  /** Visual/layout variant. Default `drawer` for back-compat. */
+  /** Visual/layout variant. Default `drawer` for the slide-out panel. */
   variant?: AppNotificationVariant;
-  /** Show category chip row (popover). */
+  /** Show category chip row (drawer + popover). */
   categoryFilter?: boolean;
   categories?: AppNotificationCategoryOption[];
   /** Controlled category key; uncontrolled when omitted (starts on `all`). */

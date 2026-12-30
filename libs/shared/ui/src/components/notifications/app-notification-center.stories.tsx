@@ -1,4 +1,4 @@
-// Modified by Sekar Nagarajan (2026-11-16 14:30) — popover 2b story
+// Modified by Sekar Nagarajan (2026-12-30 11:25) — drawer slide-out story
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { AppNotificationCenter } from './app-notification-center';
@@ -73,7 +73,37 @@ const meta: Meta<typeof AppNotificationCenter> = {
 export default meta;
 type Story = StoryObj<typeof AppNotificationCenter>;
 
-export const Default: Story = {};
+export const Default: Story = {
+  args: {
+    variant: 'drawer',
+    categoryFilter: true,
+    categories: [
+      { key: 'BOOKING', label: 'Booking' },
+      { key: 'SI', label: 'SI' },
+      { key: 'BL', label: 'B/L' },
+      { key: 'SCHEDULE', label: 'Schedule' },
+      { key: 'PAYMENT', label: 'Payment' },
+    ],
+    onAction: () => {},
+    footer: <button type="button">Manage alert preferences</button>,
+    maxHeight: undefined,
+  },
+  decorators: [
+    (Story) => (
+      <div
+        style={{
+          width: 420,
+          height: 640,
+          border: '1px solid #eee',
+          borderRadius: 12,
+          overflow: 'hidden',
+        }}
+      >
+        <Story />
+      </div>
+    ),
+  ],
+};
 export const AllRead: Story = { args: { items: items.map((i) => ({ ...i, read: true })) } };
 export const Loading: Story = { args: { items: [], loading: true } };
 export const Empty: Story = { args: { items: [] } };

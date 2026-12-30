@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Modified by Sekar Nagarajan (2026-11-16 14:30) — popover category filter coverage
+// Modified by Sekar Nagarajan (2026-12-30 11:25) — drawer + popover category filter coverage
 import { cleanup, fireEvent, render as rtlRender, screen, within } from '@testing-library/react';
 import type { ReactElement } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
@@ -51,10 +51,11 @@ describe('AppNotificationCenter', () => {
     expect(screen.getByRole('status').textContent).toContain('caught up');
   });
 
-  it('filters by category in the popover variant and can show all again', () => {
+  it('filters by category in the drawer variant and can show all again', () => {
     render(
       <AppNotificationCenter
-        variant="popover"
+        variant="drawer"
+        filter="all"
         categoryFilter
         items={[
           {

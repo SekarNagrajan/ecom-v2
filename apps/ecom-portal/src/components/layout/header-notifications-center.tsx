@@ -1,18 +1,17 @@
-// Modified by Sekar Nagarajan (2026-11-16 15:20) — CTA uses routeId only (no raw-ref 404s)
+// Modified by Sekar Nagarajan (2026-12-30 11:25) — right slide-out notification drawer
 /**
- * Header bell: unread badge from the polled alert feed. Desktop opens a 380px popover;
- * mobile opens the same body in a bottom AppDrawer.
+ * Header bell: unread badge from the polled alert feed. Opens a modern
+ * right-side AppDrawer with smooth open/close motion on every viewport.
  */
 import {
   AppButton,
   AppDrawer,
   AppNotificationCenter,
-  AppPopover,
   type AppNotificationItem,
   type AppNotificationSeverity,
 } from "@solverminds/shared-ui";
 import { useNavigate } from "@tanstack/react-router";
-import { Badge, Tooltip, theme } from "antd";
+import { Badge, Tooltip, Typography, theme } from "antd";
 import { useEffect, useState } from "react";
 
 import {
@@ -24,6 +23,8 @@ import type { AlertHistoryLog } from "../../features/user-modules/types/user-mod
 import { useResponsiveLayout } from "../../hooks/use-responsive-layout";
 import { AppIcon, Icons, NavIcons } from "../icons";
 import { formatAlertRelativeTime } from "./format-alert-relative-time";
+
+const { Text, Title } = Typography;
 
 const CATEGORY_SHORT: Record<AlertHistoryLog["category"], string> = {
   BOOKING: "Booking",
@@ -50,6 +51,9 @@ const CATEGORY_CHIPS = [
   { key: "SCHEDULE", label: "Schedule" },
   { key: "PAYMENT", label: "Payment" },
 ];
+
+const DRAWER_WIDTH_DESKTOP = 420;
+const DRAWER_WIDTH_MOBILE = "100%";
 
 /** Spec §6.2 — severity from event text, not category. */
 export function resolveSeverity(log: AlertHistoryLog): AppNotificationSeverity {
@@ -140,7 +144,6 @@ export function HeaderNotificationsCenter({ onOpenPreferences }: HeaderNotificat
   const { useMobileNav } = useResponsiveLayout();
   const [open, setOpen] = useState(false);
   const [session, setSession] = useState(0);
-  const [popoverMaxHeight, setPopoverMaxHeight] = useState(680);
 
   const logsQuery = useAlertLogsQuery(true);
   const markRead = useMarkAlertReadMutation();
@@ -149,9 +152,9 @@ export function HeaderNotificationsCenter({ onOpenPreferences }: HeaderNotificat
   const items = (logsQuery.data ?? []).map(toNotificationItem);
   const unreadCount = items.filter((item) => !item.read).length;
 
-  // Prevent the page behind the popover from scrolling (double scrollbar).
+  // Keep the page behind the drawer from scrolling (double scrollbar).
   useEffect(() => {
-    if (!open || useMobileNav) return;
+    if (!open) return;
     const html = document.documentElement;
     const { body } = document;
     const prevHtmlOverflow = html.style.overflow;
@@ -174,13 +177,10 @@ export function HeaderNotificationsCenter({ onOpenPreferences }: HeaderNotificat
       body.style.overflow = prevBodyOverflow;
       body.style.paddingRight = prevBodyPaddingRight;
     };
-  }, [open, useMobileNav]);
+  }, [open]);
 
   const handleOpenChange = (next: boolean) => {
-    if (next) {
-      setPopoverMaxHeight(Math.min(680, Math.max(280, window.innerHeight - 96)));
-      setSession((value) => value + 1);
-    }
+    if (next) setSession((value) => value + 1);
     setOpen(next);
   };
 
@@ -202,7 +202,7 @@ export function HeaderNotificationsCenter({ onOpenPreferences }: HeaderNotificat
   const panel = (
     <AppNotificationCenter
       key={session}
-      variant="popover"
+      variant="drawer"
       categoryFilter
       categories={CATEGORY_CHIPS}
       items={items}
@@ -248,69 +248,58 @@ export function HeaderNotificationsCenter({ onOpenPreferences }: HeaderNotificat
             aria-haspopup="dialog"
             aria-expanded={open}
             style={{ color: token.colorTextSecondary }}
-            onClick={useMobileNav ? () => handleOpenChange(true) : undefined}
+            onClick={() => handleOpenChange(true)}
           />
         </Badge>
       </Tooltip>
     </span>
   );
 
-  if (useMobileNav) {
-    return (
-      <>
-        {trigger}
-        <AppDrawer
-          open={open}
-          onClose={() => handleOpenChange(false)}
-          placement="bottom"
-          destroyOnHidden
-          title={null}
-          closable={false}
-          styles={{
-            body: { padding: 0, overflow: "hidden" },
-            header: { display: "none", padding: 0, border: 0 },
-          }}
-        >
-          {panel}
-        </AppDrawer>
-      </>
-    );
-  }
-
   return (
-    <AppPopover
-      open={open}
-      onOpenChange={handleOpenChange}
-      trigger="click"
-      placement="bottomRight"
-      arrow={false}
-      destroyOnHidden
-      classNames={{ root: "app-header-notifications-popover" }}
-      getPopupContainer={() => document.body}
-      styles={{
-        root: {
-          zIndex: 1050,
-          maxHeight: popoverMaxHeight,
-          paddingTop: 0,
-        },
-        body: {
-          padding: 0,
-          width: 380,
-          maxHeight: popoverMaxHeight,
-          borderRadius: token.borderRadiusLG + 4,
-          overflow: "hidden",
-          boxShadow: token.boxShadowSecondary,
-          display: "flex",
-          flexDirection: "column",
-        },
-      }}
-      content={
-        <div style={{ maxHeight: popoverMaxHeight, overflow: "hidden", display: "flex" }}>
-          {panel}
-        </div>
-      }
-    >
+    <>
       {trigger}
-    </AppPopover>
+      <AppDrawer
+        open={open}
+        onClose={() => handleOpenChange(false)}
+        placement="right"
+        width={useMobileNav ? DRAWER_WIDTH_MOBILE : DRAWER_WIDTH_DESKTOP}
+        destroyOnHidden
+        classNames={{
+          header: "app-header-notifications-drawer__header-wrap",
+          body: "app-header-notifications-drawer custom-scroll",
+        }}
+        styles={{
+          body: {
+            padding: token.paddingSM,
+            display: "flex",
+            flexDirection: "column",
+            overflow: "hidden",
+          },
+          mask: {
+            backdropFilter: "blur(2px)",
+          },
+        }}
+        title={
+          <div className="app-header-notifications-drawer__header">
+            <span className="app-header-notifications-drawer__icon app-icon-inherit">
+              <AppIcon icon={Icons.bell} size={20} />
+            </span>
+            <div className="app-header-notifications-drawer__brand-copy">
+              <Text className="app-header-notifications-drawer__eyebrow">Alerts</Text>
+              <Title level={5} className="app-header-notifications-drawer__heading">
+                Notifications
+                {unreadCount > 0 ? (
+                  <Text type="secondary" className="app-header-notifications-drawer__count">
+                    {` · ${unreadCount} unread`}
+                  </Text>
+                ) : null}
+              </Title>
+            </div>
+          </div>
+        }
+      >
+        {panel}
+      </AppDrawer>
+    </>
   );
 }

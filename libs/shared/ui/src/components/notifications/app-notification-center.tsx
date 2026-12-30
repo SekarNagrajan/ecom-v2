@@ -1,7 +1,7 @@
-// Modified by Sekar Nagarajan (2026-11-16 14:50) — reference number view-only
+// Modified by Sekar Nagarajan (2026-12-30 11:25) — modern slide-out drawer panel UX
 /**
- * AppNotificationCenter — notification list body for drawer or 380px bell popover.
- * Owns filter UI, row chrome, mark-read helpers. Hosts own data fetching.
+ * AppNotificationCenter — notification list body for drawer or compact popover hosts.
+ * Owns filter UI, row chrome, mark-read helpers. Hosts own presentation only.
  */
 import { Alert, Segmented, Skeleton, theme, Typography } from 'antd';
 import { useMemo, useState, type MouseEvent as ReactMouseEvent } from 'react';
@@ -34,28 +34,47 @@ function NotificationStyles() {
   const { token } = theme.useToken();
   const radiusPopover = token.borderRadiusLG + 4;
   const css = `
-.sm-notif { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: ${token.colorBgElevated}; }
-.sm-notif--popover { width: 100%; height: 100%; max-height: inherit; overflow: hidden; }
-.sm-notif__header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 16px 12px; flex-shrink: 0; }
+.sm-notif { display: flex; flex-direction: column; min-width: 0; min-height: 0; height: 100%; background: ${token.colorBgElevated}; }
+.sm-notif--popover { width: 100%; max-height: inherit; overflow: hidden; }
+.sm-notif--drawer { background: ${token.colorBgLayout}; }
+.sm-notif__header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 4px 12px; flex-shrink: 0; }
+.sm-notif--popover .sm-notif__header { padding: 16px 16px 12px; }
 .sm-notif__title { margin: 0; font-size: 16px; line-height: 24px; font-weight: 600; color: ${token.colorText}; }
 .sm-notif__mark-all { font-size: 13px; font-weight: 500; color: ${token.colorPrimaryText}; white-space: nowrap; padding: 0; height: auto; }
 .sm-notif__mark-all:disabled { color: ${token.colorTextQuaternary}; }
-.sm-notif__bar { display: flex; align-items: center; justify-content: space-between; gap: ${token.marginSM}px; flex-wrap: wrap; padding: 0 16px 12px; }
-.sm-notif__chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 12px; border-bottom: 1px solid ${token.colorSplit}; flex-shrink: 0; }
-.sm-notif__chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 14px; font-size: 12px; font-weight: 500; line-height: 1; border: 1px solid ${token.colorBorderSecondary}; background: ${token.colorBgContainer}; color: ${token.colorTextSecondary}; cursor: pointer; }
+.sm-notif__bar { display: flex; align-items: center; justify-content: space-between; gap: ${token.marginSM}px; flex-wrap: wrap; padding: 0 4px 12px; }
+.sm-notif--popover .sm-notif__bar { padding: 0 16px 12px; }
+.sm-notif__chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 4px 12px; border-bottom: 1px solid ${token.colorSplit}; flex-shrink: 0; }
+.sm-notif--popover .sm-notif__chips { padding: 0 16px 12px; }
+.sm-notif__chip { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 14px; font-size: 12px; font-weight: 500; line-height: 1; border: 1px solid ${token.colorBorderSecondary}; background: ${token.colorBgContainer}; color: ${token.colorTextSecondary}; cursor: pointer; transition: border-color ${token.motionDurationMid} ${token.motionEaseInOut}, color ${token.motionDurationMid} ${token.motionEaseInOut}, background-color ${token.motionDurationMid} ${token.motionEaseInOut}, transform ${token.motionDurationFast} ${token.motionEaseOut}; }
 .sm-notif__chip:hover { border-color: ${token.colorPrimaryBorder}; color: ${token.colorPrimaryText}; }
+.sm-notif__chip:active { transform: scale(0.97); }
 .sm-notif__chip--selected { background: ${token.colorPrimaryBg}; border-color: ${token.colorPrimaryBorder}; color: ${token.colorPrimaryText}; }
 .sm-notif__chip-count { opacity: 0.7; font-variant-numeric: tabular-nums; }
 .sm-notif__list { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
-.sm-notif--drawer .sm-notif__list { gap: ${token.marginSM}px; padding: 0 ${token.paddingSM}px; }
-.sm-notif__item { display: grid; align-items: start; transition: background-color 0.15s ease; }
+.sm-notif--drawer .sm-notif__list { gap: ${token.marginSM}px; padding: ${token.paddingSM}px 4px ${token.paddingMD}px; }
+.sm-notif__item { display: grid; align-items: start; transition: background-color ${token.motionDurationMid} ${token.motionEaseInOut}, border-color ${token.motionDurationMid} ${token.motionEaseInOut}, box-shadow ${token.motionDurationMid} ${token.motionEaseInOut}, transform ${token.motionDurationMid} ${token.motionEaseOut}; }
+.sm-notif--drawer .sm-notif__item { animation: sm-notif-item-in ${token.motionDurationSlow} ${token.motionEaseOut} both; }
+.sm-notif--drawer .sm-notif__item:nth-child(1) { animation-delay: 40ms; }
+.sm-notif--drawer .sm-notif__item:nth-child(2) { animation-delay: 70ms; }
+.sm-notif--drawer .sm-notif__item:nth-child(3) { animation-delay: 100ms; }
+.sm-notif--drawer .sm-notif__item:nth-child(4) { animation-delay: 130ms; }
+.sm-notif--drawer .sm-notif__item:nth-child(5) { animation-delay: 160ms; }
+.sm-notif--drawer .sm-notif__item:nth-child(n+6) { animation-delay: 180ms; }
+@keyframes sm-notif-item-in {
+  from { opacity: 0; transform: translateX(12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
 @media (prefers-reduced-motion: reduce) {
-  .sm-notif__item { transition: none; }
+  .sm-notif__item,
+  .sm-notif__chip { transition: none; }
+  .sm-notif--drawer .sm-notif__item { animation: none; }
 }
 .sm-notif--popover .sm-notif__item { grid-template-columns: 8px 28px minmax(0, 1fr); column-gap: 10px; padding: 12px 16px 12px 10px; background: transparent; border: 0; border-radius: 0; }
 .sm-notif--popover .sm-notif__item:hover { background: ${token.colorFillQuaternary}; }
-.sm-notif--drawer .sm-notif__item { grid-template-columns: 28px minmax(0, 1fr); column-gap: 10px; padding: 12px; background: ${token.colorBgContainer}; border: 0; border-radius: ${token.borderRadiusLG}px; }
-.sm-notif--drawer .sm-notif__item:hover { background: ${token.colorFillQuaternary}; }
+.sm-notif--drawer .sm-notif__item { grid-template-columns: 8px 28px minmax(0, 1fr); column-gap: 10px; padding: 14px 12px; background: ${token.colorBgContainer}; border: 1px solid ${token.colorBorderSecondary}; border-radius: ${token.borderRadiusLG}px; box-shadow: ${token.boxShadowTertiary}; }
+.sm-notif--drawer .sm-notif__item:hover { border-color: ${token.colorPrimaryBorder}; box-shadow: ${token.boxShadowSecondary}; }
+.sm-notif--drawer .sm-notif__item--unread { border-color: ${token.colorPrimaryBorder}; background: ${token.colorPrimaryBg}; }
 .sm-notif__item--clickable { cursor: pointer; }
 .sm-notif__unread-dot { width: 6px; height: 6px; margin-top: 11px; border-radius: 3px; background: ${token.colorPrimary}; visibility: hidden; justify-self: center; }
 .sm-notif__item--unread .sm-notif__unread-dot { visibility: visible; }
@@ -76,19 +95,21 @@ function NotificationStyles() {
 .sm-notif__meta-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; min-width: 0; }
 .sm-notif__meta { min-width: 0; flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: ${token.colorTextTertiary}; font-size: 12px; line-height: 1.4; font-variant-numeric: tabular-nums; }
 .sm-notif__meta-ref { font-variant-numeric: tabular-nums; color: ${token.colorPrimaryText}; font-weight: 500; }
-.sm-notif__cta { display: inline-flex; align-items: center; gap: 4px; flex: none; height: 24px; padding: 0 8px; border-radius: 6px; border: 1px solid ${token.colorBorder}; background: ${token.colorBgContainer}; font-size: 12px; font-weight: 500; line-height: 1; color: ${token.colorText}; white-space: nowrap; cursor: pointer; }
+.sm-notif__cta { display: inline-flex; align-items: center; gap: 4px; flex: none; height: 24px; padding: 0 8px; border-radius: 6px; border: 1px solid ${token.colorBorder}; background: ${token.colorBgContainer}; font-size: 12px; font-weight: 500; line-height: 1; color: ${token.colorText}; white-space: nowrap; cursor: pointer; transition: border-color ${token.motionDurationMid} ${token.motionEaseInOut}, color ${token.motionDurationMid} ${token.motionEaseInOut}, box-shadow ${token.motionDurationMid} ${token.motionEaseInOut}; }
 .sm-notif__cta:hover,
 .sm-notif__cta:focus-visible { border-color: ${token.colorPrimary}; color: ${token.colorPrimaryText}; outline: none; box-shadow: 0 0 0 2px ${token.controlOutline}; }
 .sm-notif__cta-arrow { width: 12px; height: 12px; flex: none; }
 .sm-notif__sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .sm-notif__empty { padding: 48px 16px 24px; text-align: center; color: ${token.colorTextTertiary}; font-size: 13px; }
 .sm-notif__empty-action { margin-top: 8px; }
-.sm-notif__error { padding: 12px 16px; }
-.sm-notif__footer { display: flex; align-items: center; justify-content: center; padding: 10px 16px; border-top: 1px solid ${token.colorSplit}; flex-shrink: 0; }
+.sm-notif__error { padding: 12px 4px; }
+.sm-notif--popover .sm-notif__error { padding: 12px 16px; }
+.sm-notif__footer { display: flex; align-items: center; justify-content: center; padding: 12px 4px 4px; border-top: 1px solid ${token.colorSplit}; flex-shrink: 0; }
+.sm-notif--popover .sm-notif__footer { padding: 10px 16px; }
 .sm-notif__footer .ant-btn-link,
 .sm-notif__footer .sm-app-button { font-size: 13px; font-weight: 500; color: ${token.colorPrimaryText}; }
 .sm-notif__skeleton { display: grid; grid-template-columns: 8px 28px minmax(0, 1fr); column-gap: 10px; align-items: start; padding: 12px 16px 12px 10px; }
-.sm-notif--drawer .sm-notif__skeleton { grid-template-columns: 28px minmax(0, 1fr); padding: 12px; }
+.sm-notif--drawer .sm-notif__skeleton { padding: 14px 12px; background: ${token.colorBgContainer}; border-radius: ${token.borderRadiusLG}px; border: 1px solid ${token.colorBorderSecondary}; }
 .sm-notif--popover { border-radius: ${radiusPopover}px; box-shadow: none; }
 html.app-header-notifications-open,
 body.app-header-notifications-open { overflow: hidden !important; }
@@ -197,7 +218,7 @@ export function AppNotificationCenter({
   const visible = useMemo(() => {
     let list = sorted;
     if (!isPopover && filter === 'unread') list = list.filter((i) => !i.read);
-    if (isPopover && categoryFilter && categoryKey !== 'all') {
+    if (categoryFilter && categoryKey !== 'all') {
       list = list.filter((i) => i.category === categoryKey);
     }
     return list;
@@ -224,7 +245,18 @@ export function AppNotificationCenter({
     onAction?.(item);
   };
 
-  const listStyle = maxHeight !== undefined ? { maxHeight } : isPopover ? undefined : undefined;
+  const listStyle = maxHeight !== undefined ? { maxHeight } : undefined;
+  const markAllControl = onMarkAllRead ? (
+    <AppButton
+      type="link"
+      size="small"
+      className="sm-notif__mark-all"
+      disabled={unreadCount === 0 || loading}
+      onClick={onMarkAllRead}
+    >
+      {labels.markAllRead}
+    </AppButton>
+  ) : null;
 
   return (
     <div
@@ -237,17 +269,7 @@ export function AppNotificationCenter({
       {isPopover ? (
         <div className="sm-notif__header">
           <h2 className="sm-notif__title">Notifications</h2>
-          {onMarkAllRead ? (
-            <AppButton
-              type="link"
-              size="small"
-              className="sm-notif__mark-all"
-              disabled={unreadCount === 0 || loading}
-              onClick={onMarkAllRead}
-            >
-              {labels.markAllRead}
-            </AppButton>
-          ) : null}
+          {markAllControl}
         </div>
       ) : (
         <div className="sm-notif__bar">
@@ -269,20 +291,11 @@ export function AppNotificationCenter({
             ]}
             aria-label="Filter notifications"
           />
-          {onMarkAllRead ? (
-            <AppButton
-              type="link"
-              size="small"
-              disabled={unreadCount === 0 || loading}
-              onClick={onMarkAllRead}
-            >
-              {labels.markAllRead}
-            </AppButton>
-          ) : null}
+          {markAllControl}
         </div>
       )}
 
-      {isPopover && categoryFilter ? (
+      {categoryFilter ? (
         <div className="sm-notif__chips" role="group" aria-label="Filter by category">
           {categoryOptions.map((chip) => (
             <button
@@ -321,7 +334,7 @@ export function AppNotificationCenter({
         <div className="sm-notif__list" aria-busy="true">
           {Array.from({ length: skeletonCount }, (_, i) => (
             <div key={i} className="sm-notif__skeleton">
-              {isPopover ? <span /> : null}
+              <span />
               <Skeleton.Avatar active size="small" shape="circle" />
               <Skeleton active title={{ width: '55%' }} paragraph={{ rows: 1, width: '85%' }} />
             </div>
@@ -331,10 +344,10 @@ export function AppNotificationCenter({
         <div className="sm-notif__empty" role="status">
           {!isPopover && filter === 'unread' && items.length > 0
             ? labels.emptyUnread
-            : isPopover && categoryKey !== 'all' && items.length > 0
+            : categoryKey !== 'all' && items.length > 0
               ? emptyFilteredMessage
               : labels.empty}
-          {isPopover && categoryKey !== 'all' && items.length > 0 ? (
+          {categoryKey !== 'all' && items.length > 0 ? (
             <div className="sm-notif__empty-action">
               <AppButton type="link" size="small" onClick={() => setCategory('all')}>
                 {labels.showAll}
@@ -362,7 +375,7 @@ export function AppNotificationCenter({
                   clickable && 'sm-notif__item--clickable'
                 )}
               >
-                {isPopover ? <span className="sm-notif__unread-dot" aria-hidden /> : null}
+                <span className="sm-notif__unread-dot" aria-hidden />
                 <span className="sm-notif__lead" aria-hidden>
                   {item.icon ?? <span className="sm-notif__dot" />}
                 </span>

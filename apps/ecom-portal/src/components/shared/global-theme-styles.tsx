@@ -1204,6 +1204,59 @@ export function GlobalThemeStyles() {
         width: ${token.controlHeightSM}px;
         min-width: ${token.controlHeightSM}px;
       }
+      /* Modified by Sekar Nagarajan (2026-12-30 11:25) — notification slide-out drawer chrome */
+      .app-header-notifications-drawer__header-wrap.ant-drawer-header {
+        padding-block: ${token.paddingSM}px;
+      }
+      .app-header-notifications-drawer__header {
+        display: flex;
+        align-items: center;
+        gap: ${token.marginSM}px;
+        min-width: 0;
+      }
+      .app-header-notifications-drawer__icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: ${token.controlHeight}px;
+        height: ${token.controlHeight}px;
+        border-radius: ${token.borderRadiusLG}px;
+        background: ${token.colorPrimaryBg};
+        color: ${token.colorPrimary};
+        flex-shrink: 0;
+      }
+      .app-header-notifications-drawer__brand-copy {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .app-header-notifications-drawer__eyebrow {
+        font-size: ${token.fontSizeSM}px;
+        font-weight: ${token.fontWeightStrong};
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: ${token.colorTextSecondary} !important;
+        line-height: 1.2;
+      }
+      .app-header-notifications-drawer__heading {
+        margin: 0 !important;
+        line-height: 1.25 !important;
+      }
+      .app-header-notifications-drawer__count {
+        font-size: ${token.fontSize}px;
+        font-weight: 400;
+      }
+      .app-header-notifications-drawer.ant-drawer-body,
+      .app-header-notifications-drawer {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+      }
+      .app-header-notifications-drawer .sm-notif {
+        flex: 1 1 auto;
+        min-height: 0;
+      }
       .app-header-select {
         min-width: 160px;
       }

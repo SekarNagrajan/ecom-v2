@@ -13,6 +13,7 @@ import { AppIcon, Icons } from "../../../components/icons";
 import { useAiTextAssist } from "../../ai-assist";
 import type { useAssistantController } from "../hooks/use-assistant-controller";
 import { routeToModule } from "../utils/route-module";
+import { AssistantQuickActions } from "./AssistantQuickActions";
 
 /** Module slug → modules:titles.* key for the context pill label. */
 const MODULE_TITLE_KEY: Record<string, string> = {
@@ -57,8 +58,13 @@ export function Composer({
     if (result.error) audioDictation.onError?.(result.error);
   }
 
+  const showQuickActions = c.messages.length === 0;
+
   return (
     <div className="assistant-composer-shell">
+      {showQuickActions ? (
+        <AssistantQuickActions onPick={c.send} />
+      ) : null}
       <div className="assistant-composer">
         <AppTextarea
           className="assistant-composer__input"

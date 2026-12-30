@@ -9,10 +9,10 @@
     "label": "助手模式",
     "assistant": {
       "label": "电商助手",
-      "badge": "助手",
+      "badge": "随时为您服务",
       "placeholder": "询问订舱、追踪、船期…",
       "welcomeTitle": "准备好处理货运了吗？",
-      "welcomeBody": "询问订舱、追踪、船期或单证 — 也可点击下方航运操作快速开始。",
+      "welcomeBody": "询问订舱、追踪、船期或单证。",
       "suggestions": [
         "如何创建订舱？",
         "帮我追踪集装箱",
@@ -62,8 +62,9 @@
   },
   "welcome": {
     "title": "准备好处理货运了吗？",
-    "body": "询问订舱、追踪、船期或单证 — 也可点击下方航运操作快速开始。",
+    "body": "询问订舱、追踪、船期或单证。",
     "actionsLabel": "航运操作",
+    "dismissPrompts": "关闭快捷操作",
     "actions": {
       "booking": {
         "label": "订舱",

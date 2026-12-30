@@ -9,10 +9,10 @@
     "label": "Modo del asistente",
     "assistant": {
       "label": "Asistente E-Commerce",
-      "badge": "Asistente",
+      "badge": "Listo para ayudar",
       "placeholder": "Pregunte sobre reservas, seguimiento, itinerarios…",
       "welcomeTitle": "¿Listo para mover carga?",
-      "welcomeBody": "Pregunte sobre reservas, seguimiento, itinerarios o documentos — o toque una acción de envío abajo.",
+      "welcomeBody": "Pregunte sobre reservas, seguimiento, itinerarios o documentos.",
       "suggestions": [
         "¿Cómo creo una reserva?",
         "Rastrea un contenedor",
@@ -62,8 +62,9 @@
   },
   "welcome": {
     "title": "¿Listo para mover carga?",
-    "body": "Pregunte sobre reservas, seguimiento, itinerarios o documentos — o toque una acción de envío abajo.",
+    "body": "Pregunte sobre reservas, seguimiento, itinerarios o documentos.",
     "actionsLabel": "Acciones de envío",
+    "dismissPrompts": "Ocultar acciones rápidas",
     "actions": {
       "booking": {
         "label": "Reservar",

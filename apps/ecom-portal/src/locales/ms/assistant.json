@@ -9,10 +9,10 @@
     "label": "Mod pembantu",
     "assistant": {
       "label": "Pembantu E-Dagang",
-      "badge": "Pembantu",
+      "badge": "Sedia membantu",
       "placeholder": "Tanya tentang tempahan, penjejakan, jadual…",
       "welcomeTitle": "Sedia urus kargo?",
-      "welcomeBody": "Tanya tentang tempahan, penjejakan, jadual atau dokumen — atau ketik tindakan penghantaran di bawah.",
+      "welcomeBody": "Tanya tentang tempahan, penjejakan, jadual atau dokumen.",
       "suggestions": [
         "Bagaimana saya buat tempahan baharu?",
         "Jejak kontena untuk saya",
@@ -62,8 +62,9 @@
   },
   "welcome": {
     "title": "Sedia urus kargo?",
-    "body": "Tanya tentang tempahan, penjejakan, jadual atau dokumen — atau ketik tindakan penghantaran di bawah.",
+    "body": "Tanya tentang tempahan, penjejakan, jadual atau dokumen.",
     "actionsLabel": "Tindakan penghantaran",
+    "dismissPrompts": "Sembunyikan tindakan pantas",
     "actions": {
       "booking": {
         "label": "Tempah",

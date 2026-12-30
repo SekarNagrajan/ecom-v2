@@ -36,7 +36,7 @@ export function MessageList({ controller: c }: { controller: Controller }) {
   }, [c.messages.length, last?.text.length, last?.status, atBottom]);
 
   if (!c.messages.length) {
-    return <AssistantWelcome onPick={c.send} />;
+    return <AssistantWelcome />;
   }
 
   // Assistant placeholder is added immediately on send, so “last === user”

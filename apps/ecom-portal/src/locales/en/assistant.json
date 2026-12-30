@@ -9,10 +9,10 @@
     "label": "Assistant mode",
     "assistant": {
       "label": "E-Commerce Assistant",
-      "badge": "Assistant",
+      "badge": "Ready to help",
       "placeholder": "Ask about bookings, tracking, schedules…",
-      "welcomeTitle": "Ready to move cargo?",
-      "welcomeBody": "Ask about bookings, tracking, sailings, or documents — or tap a shipping action below to get started.",
+      "welcomeTitle": "Hello! I'm your E-Commerce AI Assistant",
+      "welcomeBody": "Ask about bookings, tracking, sailings, or documents.",
       "suggestions": [
         "How do I create a booking?",
         "Track a container for me",
@@ -61,9 +61,10 @@
     }
   },
   "welcome": {
-    "title": "Ready to move cargo?",
-    "body": "Ask about bookings, tracking, sailings, or documents — or tap a shipping action below to get started.",
+    "title": "Hello! I'm your E-Commerce AI Assistant",
+    "body": "Ask about bookings, tracking, sailings, or documents.",
     "actionsLabel": "Shipping actions",
+    "dismissPrompts": "Dismiss quick actions",
     "actions": {
       "booking": {
         "label": "Book",

@@ -11,7 +11,9 @@ export function AssistantModuleStyles() {
   const primaryTint8 = tokenMix(token.colorPrimary, 8);
   const primaryTint12 = tokenMix(token.colorPrimary, 12);
   const primaryTint22 = tokenMix(token.colorPrimary, 22);
+  const primaryTint38 = tokenMix(token.colorPrimary, 38);
   const infoTint12 = tokenMix(token.colorInfo, 12);
+  const infoTint28 = tokenMix(token.colorInfo, 28);
 
   return (
     <>
@@ -113,7 +115,7 @@ export function AssistantModuleStyles() {
         border: 1px solid ${token.colorBorderSecondary};
         box-shadow: ${token.boxShadow};
         letter-spacing: var(--app-letter-spacing, 0em);
-        animation: assistant-window-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+        animation: assistant-window-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
         transition:
           top 0.32s cubic-bezier(0.22, 1, 0.36, 1),
           right 0.32s cubic-bezier(0.22, 1, 0.36, 1),
@@ -213,28 +215,11 @@ export function AssistantModuleStyles() {
         color: inherit;
         display: inline-flex;
       }
-      .assistant-panel-header__dot {
-        position: absolute;
-        right: -1px;
-        bottom: -1px;
-        width: 10px;
-        height: 10px;
-        border-radius: 50%;
-        background: ${token.colorSuccess};
-        border: 2px solid ${token.colorBgContainer};
-      }
       .assistant-panel-header__status.ant-typography {
         display: inline-flex;
         align-items: center;
-        gap: ${token.marginXXS}px;
         font-size: ${token.fontSizeSM}px;
         line-height: 1.2;
-      }
-      .assistant-panel-header__status-dot {
-        width: 6px;
-        height: 6px;
-        border-radius: 50%;
-        background: ${token.colorSuccess};
       }
       .assistant-panel-header__copy {
         min-width: 0;
@@ -732,7 +717,7 @@ export function AssistantModuleStyles() {
       }
       .assistant-card__sailing-row:last-child { border-bottom: none; }
 
-      /* ---------- Welcome: hero + shipping actions + suggestion rows ---------- */
+      /* ---------- Welcome: hero + compact horizontal chips ---------- */
       .assistant-welcome {
         display: flex;
         flex-direction: column;
@@ -749,7 +734,7 @@ export function AssistantModuleStyles() {
         align-items: center;
         gap: ${token.marginSM}px;
         text-align: center;
-        animation: assistant-welcome-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+        animation: assistant-welcome-in 0.35s 0.04s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
       .assistant-welcome__avatar {
         display: inline-flex;
@@ -775,134 +760,83 @@ export function AssistantModuleStyles() {
         font-size: ${token.fontSizeSM}px;
         line-height: ${token.lineHeight};
         text-align: center;
-        max-width: 340px;
+        max-width: 320px;
       }
-      .assistant-welcome__actions {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+      .assistant-welcome__prompts {
+        position: relative;
+        flex: none;
+        width: 100%;
+        margin: 0 0 ${token.marginXS}px;
+        padding: ${token.paddingSM}px ${token.paddingLG + 4}px ${token.paddingSM}px ${token.paddingSM}px;
+        border: 1px solid ${token.colorBorderSecondary};
+        border-radius: ${token.borderRadiusLG + 2}px;
+        background: ${token.colorBgContainer};
+        animation: assistant-welcome-in 0.35s 0.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .assistant-welcome__prompts-dismiss.ant-btn {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        z-index: 1;
+        width: ${token.controlHeightSM}px;
+        height: ${token.controlHeightSM}px;
+        min-width: ${token.controlHeightSM}px;
+        padding: 0;
+        color: ${token.colorTextTertiary};
+      }
+      .assistant-welcome__chips {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
         gap: ${token.marginXS}px;
         width: 100%;
+        overflow-x: auto;
+        padding-bottom: 2px;
+        scrollbar-width: thin;
       }
-      .assistant-welcome__action {
-        display: flex;
-        flex-direction: column;
+      .assistant-welcome__chip {
+        flex: none;
+        display: inline-flex;
         align-items: center;
-        justify-content: center;
-        gap: ${token.marginXXS}px;
-        min-width: 0;
-        padding: ${token.paddingSM}px ${token.paddingXXS}px;
+        gap: 6px;
+        max-width: 200px;
+        padding: 6px 12px;
         border: 1px solid ${token.colorBorderSecondary};
         border-radius: ${token.borderRadiusLG}px;
         background: ${token.colorBgContainer};
         color: ${token.colorText};
         cursor: pointer;
         font: inherit;
+        font-size: ${token.fontSizeSM}px;
+        line-height: 1.3;
         letter-spacing: var(--app-letter-spacing, 0em);
-        animation: assistant-welcome-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+        animation: assistant-welcome-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
-      .assistant-welcome__action:nth-child(1) { animation-delay: 0.06s; }
-      .assistant-welcome__action:nth-child(2) { animation-delay: 0.12s; }
-      .assistant-welcome__action:nth-child(3) { animation-delay: 0.18s; }
-      .assistant-welcome__action:nth-child(4) { animation-delay: 0.24s; }
-      .assistant-welcome__action:hover,
-      .assistant-welcome__action:focus-visible {
+      .assistant-welcome__chip:nth-child(1) { animation-delay: 0.12s; }
+      .assistant-welcome__chip:nth-child(2) { animation-delay: 0.17s; }
+      .assistant-welcome__chip:nth-child(3) { animation-delay: 0.22s; }
+      .assistant-welcome__chip:nth-child(4) { animation-delay: 0.27s; }
+      .assistant-welcome__chip:hover,
+      .assistant-welcome__chip:focus-visible {
         border-color: ${token.colorPrimary};
         background: ${primaryTint8};
         outline: none;
       }
-      .assistant-welcome__action-icon {
+      .assistant-welcome__chip-icon {
+        flex: none;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        width: ${token.controlHeightSM}px;
-        height: ${token.controlHeightSM}px;
-        border-radius: 50%;
-        background: ${primaryTint12};
         color: ${token.colorPrimary};
-        animation: assistant-action-float 2.6s ease-in-out infinite;
       }
-      .assistant-welcome__action:nth-child(2) .assistant-welcome__action-icon {
-        animation-delay: 0.2s;
-      }
-      .assistant-welcome__action:nth-child(3) .assistant-welcome__action-icon {
-        animation-delay: 0.4s;
-      }
-      .assistant-welcome__action:nth-child(4) .assistant-welcome__action-icon {
-        animation-delay: 0.6s;
-      }
-      .assistant-welcome__action-label {
-        font-size: ${token.fontSizeSM}px;
-        font-weight: ${token.fontWeightStrong};
-        line-height: 1.2;
-        text-align: center;
-        white-space: nowrap;
+      .assistant-welcome__chip-label {
+        min-width: 0;
         overflow: hidden;
         text-overflow: ellipsis;
-        max-width: 100%;
+        white-space: nowrap;
+        font-weight: 500;
       }
-      .assistant-suggestions {
-        display: flex;
-        flex-direction: column;
-        gap: ${token.marginXS}px;
-        width: 100%;
-      }
-      .assistant-suggestion {
-        display: flex;
-        align-items: center;
-        gap: ${token.marginSM}px;
-        width: 100%;
-        padding: ${token.paddingSM}px ${token.padding}px;
-        border: 1px solid ${token.colorBorderSecondary};
-        border-radius: ${token.borderRadiusLG}px;
-        background: ${token.colorBgContainer};
-        color: ${token.colorText};
-        text-align: left;
-        cursor: pointer;
-        font: inherit;
-        letter-spacing: var(--app-letter-spacing, 0em);
-        animation: assistant-welcome-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
-      }
-      .assistant-suggestion:nth-child(1) { animation-delay: 0.28s; }
-      .assistant-suggestion:nth-child(2) { animation-delay: 0.34s; }
-      .assistant-suggestion:nth-child(3) { animation-delay: 0.4s; }
-      .assistant-suggestion:nth-child(4) { animation-delay: 0.46s; }
-      .assistant-suggestion:hover,
-      .assistant-suggestion:focus-visible {
-        border-color: ${token.colorPrimary};
-        background: ${primaryTint8};
-        outline: none;
-      }
-      .assistant-suggestion__icon {
-        flex: none;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: ${token.controlHeightSM}px;
-        height: ${token.controlHeightSM}px;
-        border-radius: ${token.borderRadiusSM}px;
-        background: ${primaryTint8};
-        color: ${token.colorPrimary};
-      }
-      .assistant-suggestion__go {
-        flex: none;
-        display: inline-flex;
-        color: ${token.colorTextQuaternary};
-        opacity: 0;
-        transition: opacity 0.15s ease, transform 0.15s ease;
-        transform: translateX(-2px);
-      }
-      .assistant-suggestion:hover .assistant-suggestion__go,
-      .assistant-suggestion:focus-visible .assistant-suggestion__go {
-        opacity: 1;
-        color: ${token.colorPrimary};
-        transform: translateX(0);
-      }
-      .assistant-suggestion__label {
-        flex: 1;
-        min-width: 0;
-        white-space: normal;
-      }
-
       /* ---------- Thinking / status chip ---------- */
       .assistant-status-chip {
         display: inline-flex;
@@ -960,23 +894,52 @@ export function AssistantModuleStyles() {
       .assistant-status-chip__dots span:nth-child(3) { animation-delay: 0.28s; }
 
       /* ---------- Composer: CRM/Cursor card — textarea top, toolbar bottom ---------- */
+      @property --assistant-composer-angle {
+        syntax: "<angle>";
+        inherits: false;
+        initial-value: 0deg;
+      }
       .assistant-composer-shell {
         display: flex;
         flex-direction: column;
         gap: ${token.marginXXS}px;
       }
       .assistant-composer {
+        --assistant-composer-angle: 0deg;
         display: flex;
         flex-direction: column;
         gap: ${token.marginXS}px;
         padding: ${token.paddingSM}px ${token.padding}px;
-        border: 1px solid ${token.colorBorderSecondary};
+        border: 2px solid transparent;
         border-radius: ${token.borderRadiusLG}px;
-        background: ${token.colorBgContainer};
+        background:
+          linear-gradient(${token.colorBgContainer}, ${token.colorBgContainer}) padding-box,
+          conic-gradient(
+            from var(--assistant-composer-angle),
+            ${primaryTint12} 0%,
+            ${primaryTint38} 18%,
+            ${infoTint28} 36%,
+            ${primaryTint22} 55%,
+            ${primaryTint38} 72%,
+            ${primaryTint12} 88%,
+            ${primaryTint12} 100%
+          ) border-box;
+        animation: assistant-composer-border 4.5s linear infinite;
       }
       .assistant-composer:focus-within {
-        border-color: ${token.colorPrimary};
+        background:
+          linear-gradient(${token.colorBgContainer}, ${token.colorBgContainer}) padding-box,
+          conic-gradient(
+            from var(--assistant-composer-angle),
+            ${primaryTint22} 0%,
+            ${token.colorPrimary} 22%,
+            ${infoTint28} 44%,
+            ${primaryTint38} 66%,
+            ${primaryTint12} 88%,
+            ${primaryTint22} 100%
+          ) border-box;
         box-shadow: 0 0 0 2px ${primaryTint12};
+        animation-duration: 2s;
       }
       .assistant-composer__input,
       .assistant-composer__input.ant-input,
@@ -1322,12 +1285,19 @@ export function AssistantModuleStyles() {
       html[data-contrast="high"] .assistant-tool-row,
       html[data-contrast="high"] .assistant-window,
       html[data-contrast="high"] .assistant-composer,
-      html[data-contrast="high"] .assistant-welcome__action,
-      html[data-contrast="high"] .assistant-suggestion {
+      html[data-contrast="high"] .assistant-welcome__prompts,
+      html[data-contrast="high"] .assistant-welcome__chip {
         border-color: ${token.colorText};
+      }
+      html[data-contrast="high"] .assistant-composer {
+        animation: none;
+        background: ${token.colorBgContainer};
+        border: 1.5px solid ${token.colorText};
       }
       html[data-contrast="high"] .assistant-composer:focus-within {
         border-color: ${token.colorPrimary};
+        background: ${token.colorBgContainer};
+        box-shadow: none;
       }
       html[data-contrast="high"] .assistant-citation,
       html[data-contrast="high"] .assistant-tool-group__toggle {
@@ -1341,20 +1311,19 @@ export function AssistantModuleStyles() {
       }
 
       @keyframes assistant-window-in {
-        from { opacity: 0; transform: translateY(16px) scale(0.97); }
+        from { opacity: 0; transform: translateY(14px) scale(0.98); }
         to { opacity: 1; transform: translateY(0) scale(1); }
       }
       @keyframes assistant-welcome-in {
-        from { opacity: 0; transform: translateY(10px); }
+        from { opacity: 0; transform: translateY(8px); }
         to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes assistant-composer-border {
+        to { --assistant-composer-angle: 360deg; }
       }
       @keyframes assistant-avatar-pulse {
         0%, 100% { box-shadow: 0 0 0 0 ${primaryTint22}; }
         50% { box-shadow: 0 0 0 6px transparent; }
-      }
-      @keyframes assistant-action-float {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-2px); }
       }
       @keyframes assistant-status-in {
         from { opacity: 0; transform: translateY(6px); }
@@ -1388,16 +1357,24 @@ export function AssistantModuleStyles() {
         .assistant-status-chip__label,
         .assistant-tool-row__spinner,
         .assistant-tool-row__bar,
-        .assistant-welcome__avatar,
-        .assistant-welcome__action-icon { animation: none; }
+        .assistant-welcome__avatar { animation: none; }
         .assistant-window,
         .assistant-fab,
         .assistant-status-chip,
         .assistant-welcome__hero,
-        .assistant-welcome__action,
-        .assistant-suggestion {
+        .assistant-welcome__prompts,
+        .assistant-welcome__chip,
+        .assistant-composer {
           animation: none;
           transition: none;
+        }
+        .assistant-composer {
+          border-color: ${primaryTint38};
+          background: ${token.colorBgContainer};
+        }
+        .assistant-composer:focus-within {
+          border-color: ${token.colorPrimary};
+          background: ${token.colorBgContainer};
         }
         .assistant-messages { scroll-behavior: auto; }
       }
@@ -1438,8 +1415,8 @@ export function AssistantModuleStyles() {
           padding: ${token.paddingMD}px ${token.paddingSM}px;
           justify-content: flex-start;
         }
-        .assistant-welcome__actions {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
+        .assistant-welcome__chip {
+          max-width: 160px;
         }
         .assistant-card__footer .ant-btn,
         .assistant-card__actions .ant-btn { flex: 1; }

@@ -49,3 +49,5 @@ services:
     name: ecom-v2-ai-redis
     plan: free
     maxmemoryPolicy: allkeys-lru
+    # Internal-only: ai-service on Render reaches Redis over the private network.
+    ipAllowList: []

@@ -7,7 +7,7 @@
   "rewrites": [
     {
       "source": "/api/assistant/:path*",
-      "destination": "https://ecom-v2-ai-service.onrender.com/:path*"
+      "destination": "https://ecom-v2-ai-service-mzlg.onrender.com/:path*"
     },
     {
       "source": "/((?!api/).*)",

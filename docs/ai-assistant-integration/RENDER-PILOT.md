@@ -41,7 +41,7 @@ Portal: `VITE_ASSISTANT_ENABLED=true`, `VITE_AI_ASSISTANT_USE_MSW_STUB=false`.
 5. Smoke:
 
 ```bash
-AI_SERVICE_URL=https://ecom-v2-ai-service.onrender.com ./apps/ai-service/scripts/render_smoke.sh
+AI_SERVICE_URL=https://ecom-v2-ai-service-mzlg.onrender.com ./apps/ai-service/scripts/render_smoke.sh
 ```
 
 Cold start after ~15 minutes idle can take about a minute. The portal shows a
@@ -49,7 +49,7 @@ Cold start after ~15 minutes idle can take about a minute. The portal shows a
 
 ## Portal (Phase 5)
 
-Root `vercel.json` already rewrites to `https://ecom-v2-ai-service.onrender.com`.
+Root `vercel.json` rewrites to `https://ecom-v2-ai-service-mzlg.onrender.com`.
 If your Render hostname differs, update that destination.
 
 Enable on the portal build:

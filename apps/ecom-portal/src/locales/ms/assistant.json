@@ -124,7 +124,11 @@
     "scrollToBottom": "Tatal ke terkini"
   },
   "status": {
-    "online": "Dalam Talian"
+    "online": "Dalam Talian",
+    "thinking": "Berfikir…",
+    "preparing": "Menyediakan…",
+    "working": "Sedang diproses…",
+    "wakingUp": "Membangunkan pembantu… boleh mengambil kira-kira satu minit."
   },
   "lookingUp": "Sedang mencari…",
   "lookingUpDone": "Carian selesai",
@@ -266,9 +270,13 @@
       "title": "Tracking",
       "notFound": "Not Found",
       "reference": "Reference",
+      "booking": "Tempahan",
+      "bl": "B/L",
       "route": "Route",
       "vessel": "Vessel",
       "lastEvent": "Last Event",
+      "location": "Lokasi",
+      "progress": "{{percent}}% kemajuan",
       "open": "Open In Tracking"
     },
     "schedules": {

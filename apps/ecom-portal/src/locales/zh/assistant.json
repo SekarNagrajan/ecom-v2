@@ -124,7 +124,11 @@
     "scrollToBottom": "滚动到最新"
   },
   "status": {
-    "online": "在线"
+    "online": "在线",
+    "thinking": "思考中…",
+    "preparing": "准备中…",
+    "working": "处理中…",
+    "wakingUp": "正在唤醒助手…大约需要一分钟。"
   },
   "lookingUp": "正在查询…",
   "lookingUpDone": "查询完成",
@@ -266,9 +270,13 @@
       "title": "Tracking",
       "notFound": "Not Found",
       "reference": "Reference",
+      "booking": "订舱",
+      "bl": "提单",
       "route": "Route",
       "vessel": "Vessel",
       "lastEvent": "Last Event",
+      "location": "位置",
+      "progress": "{{percent}}% 进度",
       "open": "Open In Tracking"
     },
     "schedules": {

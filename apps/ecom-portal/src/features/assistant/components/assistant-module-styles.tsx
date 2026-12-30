@@ -348,6 +348,20 @@ export function AssistantModuleStyles() {
         padding: ${token.paddingSM}px ${token.padding}px;
       }
       .assistant-block + .assistant-block { margin-top: ${token.marginSM}px; }
+      /* Card first, then summary text — slightly tighter under structured results. */
+      .assistant-block--card + .assistant-block--text {
+        margin-top: ${token.marginXS}px;
+      }
+      .assistant-block--card + .assistant-block--note {
+        margin-top: ${token.marginSM}px;
+      }
+      /* Caption under a result card — soft panel, clear line breaks. */
+      .assistant-block--note {
+        padding: ${token.paddingSM}px ${token.padding}px;
+        border-radius: ${token.borderRadiusLG}px;
+        border: 1px solid ${token.colorBorderSecondary};
+        background: ${token.colorFillAlter};
+      }
       /* Blocks own their spacing — neutralise the inner components' margins. */
       .assistant-block > .assistant-md > :first-child { margin-top: 0; }
       .assistant-block > .assistant-md > :last-child { margin-bottom: 0; }
@@ -487,6 +501,21 @@ export function AssistantModuleStyles() {
       .assistant-md > :first-child { margin-top: 0; }
       .assistant-md > :last-child { margin-bottom: 0; }
       .assistant-md p { margin: 0 0 ${token.marginXS}px; }
+      .assistant-md--note {
+        color: ${token.colorTextSecondary};
+        font-size: ${token.fontSizeSM}px;
+        line-height: 1.55;
+      }
+      .assistant-md--note p {
+        margin: 0 0 ${token.marginSM}px;
+      }
+      .assistant-md--note p:last-child {
+        margin-bottom: 0;
+      }
+      .assistant-md--note strong {
+        color: ${token.colorText};
+        font-weight: ${token.fontWeightStrong};
+      }
       /* Headings scaled for a narrow chat panel — never larger than fontSizeLG. */
       .assistant-md h1,
       .assistant-md h2,
@@ -774,6 +803,71 @@ export function AssistantModuleStyles() {
         border: 1px solid ${token.colorBorderSecondary};
         border-radius: ${token.borderRadiusLG}px;
         background: ${token.colorBgContainer};
+      }
+      .assistant-card--tracking {
+        padding: ${token.padding}px;
+        display: flex;
+        flex-direction: column;
+        gap: ${token.marginSM}px;
+      }
+      .assistant-card--tracking .assistant-card__head {
+        margin-bottom: 0;
+      }
+      .assistant-card--tracking .assistant-card__footer {
+        margin-top: 0;
+        padding-top: ${token.paddingXS}px;
+        border-top: 1px solid ${token.colorBorderSecondary};
+      }
+      .assistant-card__status-tag.ant-tag {
+        margin-inline-end: 0;
+        max-width: 60%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .assistant-card__progress .ant-progress {
+        margin-bottom: 0;
+        line-height: 1;
+      }
+      .assistant-card__progress .ant-progress-text {
+        font-size: ${token.fontSizeSM}px;
+        color: ${token.colorTextSecondary};
+      }
+      .assistant-card__facts {
+        display: grid;
+        grid-template-columns: minmax(5.5rem, 32%) 1fr;
+        column-gap: ${token.marginSM}px;
+        row-gap: ${token.marginXS}px;
+        margin: 0;
+      }
+      .assistant-card__fact {
+        display: contents;
+      }
+      .assistant-card__fact-label {
+        margin: 0;
+        color: ${token.colorTextSecondary};
+        font-size: ${token.fontSizeSM}px;
+        line-height: 1.45;
+        align-self: start;
+      }
+      .assistant-card__fact-value {
+        margin: 0;
+        color: ${token.colorText};
+        font-size: ${token.fontSizeSM}px;
+        font-weight: ${token.fontWeightStrong};
+        line-height: 1.45;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .assistant-card__route {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: ${token.marginXXS}px;
+      }
+      .assistant-card__route .app-icon {
+        color: ${token.colorTextTertiary};
+        flex: none;
       }
       .assistant-card__head {
         display: flex;

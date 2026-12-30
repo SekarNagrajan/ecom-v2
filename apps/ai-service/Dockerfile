@@ -7,17 +7,21 @@ WORKDIR /app
 
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
-    PYTHONUNBUFFERED=1
+    PYTHONUNBUFFERED=1 \
+    FIXTURES_PATH=fixtures \
+    RAG_VECTOR_ENABLED=false
 
-COPY pyproject.toml README.md ./
+COPY pyproject.toml uv.lock README.md ./
 COPY app ./app
 # D1: without the corpus the container answers every RAG question with
-# nothing. Ship it, and bake the vector index so the first request is warm.
+# nothing. Ship it. Vector index bake is skipped for free-tier RAM
+# (BM25 only when RAG_VECTOR_ENABLED=false).
 COPY knowledge ./knowledge
 COPY scripts ./scripts
+# Portal mock fixtures for DATA_SOURCE=mock (synced via scripts/sync_fixtures.sh)
+COPY fixtures ./fixtures
 
-RUN uv sync --no-dev --no-editable
-RUN uv run python scripts/build_vector_index.py --force
+RUN uv sync --no-dev --no-editable --frozen
 
 ENV PATH="/app/.venv/bin:$PATH"
 EXPOSE 8000

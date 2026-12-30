@@ -22,14 +22,35 @@ const markdownComponents: Components = {
   ),
 };
 
-export function MessageMarkdown({ text }: { text: string }) {
+/** Turn a dense one-block caption into short paragraphs for the note panel. */
+function formatNoteText(text: string): string {
+  const trimmed = text.trim();
+  if (!trimmed) return trimmed;
+  if (/\n\s*\n/.test(trimmed)) return trimmed;
+  // "Sentence one. Sentence two." → separate paragraphs for readable stacking.
+  return trimmed.replace(/([.!?])\s+(?=[A-Z“"‘])/g, "$1\n\n");
+}
+
+export function MessageMarkdown({
+  text,
+  variant = "default",
+}: {
+  text: string;
+  /** Compact caption under a result card (softer, clearer hierarchy). */
+  variant?: "default" | "note";
+}) {
+  const body = variant === "note" ? formatNoteText(text) : text;
   return (
-    <div className="assistant-md">
+    <div
+      className={
+        variant === "note" ? "assistant-md assistant-md--note" : "assistant-md"
+      }
+    >
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={markdownComponents}
       >
-        {text}
+        {body}
       </ReactMarkdown>
     </div>
   );

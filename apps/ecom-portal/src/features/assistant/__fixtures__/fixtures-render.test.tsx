@@ -107,8 +107,9 @@ describe("Phase 8 — fixture DoD invariants", () => {
     expect(outroAt).toBeGreaterThan(rowAt);
     // The record card shows rows, not the empty state.
     expect(text).not.toContain("cards.records.empty");
-    // Completed message collapses its successful tool row into a group.
-    expect(container.querySelector(".assistant-tool-group")).not.toBeNull();
+    // Result card already shows the answer — skip the green “checked” chips.
+    expect(container.querySelector(".assistant-tool-group")).toBeNull();
+    expect(container.querySelector(".assistant-card")).not.toBeNull();
   });
 
   it("failed-tool shows a translated reason, never the raw error code", () => {

@@ -77,15 +77,30 @@ Browser calls same-origin `/api/assistant/*`. Dev proxy / production rewrite str
 prefix and forwards to this service (`/v1/...`). See portal `vite-assistant-proxy` and
 `CONTRACT.md` env table.
 
-## Deploy (with DevOps)
+## Deploy (Render free pilot)
 
-1. **Build image:** `docker build -t ecom-ai-service .` from this directory; push to your registry.
+See root [`render.yaml`](../../render.yaml) and [`docs/ai-assistant-integration/RENDER-PILOT.md`](../../docs/ai-assistant-integration/RENDER-PILOT.md).
+
+```bash
+./scripts/sync_fixtures.sh
+docker build -t ecom-ai-service .
+```
+
+Pilot env: `ENV=staging`, `AUTH_MODE=trusted-dev`, Groq via `OPENAI_*`,
+`RAG_VECTOR_ENABLED=false`, `DATA_SOURCE=mock`, `FIXTURES_PATH=fixtures`,
+Render Key Value for `REDIS_URL`. Health check: `GET /healthz` (ready: `/readyz`).
+
+Root `vercel.json` rewrites `/api/assistant/*` to `https://ecom-v2-ai-service.onrender.com`.
+
+## Deploy (production / DevOps)
+
+1. **Build image:** `./scripts/sync_fixtures.sh && docker build -t ecom-ai-service .`
 2. **Run next to the e-com backend** with:
    - `ENV=production`
    - `AUTH_MODE=backend-introspect`
    - `BACKEND_BASE_URL` (façade that serves `GET /api/auth/me`)
-   - `REDIS_URL`
-   - `ANTHROPIC_API_KEY` from the secret manager
+   - `REDIS_URL` (not `memory://`)
+   - LLM secrets from the secret manager
    - Health check: `GET /readyz`
 3. **Ingress (nginx example):** stream SSE unbuffered:
    ```nginx
@@ -95,9 +110,8 @@ prefix and forwards to this service (`/v1/...`). See portal `vite-assistant-prox
      proxy_read_timeout 120s;
    }
    ```
-4. **Vercel demo:** replace `AI_SERVICE_HOST` in root `vercel.json` rewrite with the real host.
-5. **Rollout:** set `VITE_ASSISTANT_ENABLED=true` on staging first, then pilot tenants.
-6. **Watch:** time to first token, tool error rate, token cost, thumbs-down feedback (`POST /v1/feedback`).
+4. **Rollout:** set `VITE_ASSISTANT_ENABLED=true` on staging first, then pilot tenants.
+5. **Watch:** time to first token, tool error rate, token cost, thumbs-down feedback (`POST /v1/feedback`).
 
 ## Knowledge base and RAG
 

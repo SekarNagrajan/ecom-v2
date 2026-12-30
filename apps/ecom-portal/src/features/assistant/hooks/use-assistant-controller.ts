@@ -168,6 +168,13 @@ export function useAssistantController() {
       case "error":
         if (event.code === "RATE_LIMITED") {
           toast.warning(t("errors.rateLimited", { defaultValue: t("errors.RATE_LIMITED") }));
+        } else if (event.code === "ASSISTANT_UNAVAILABLE") {
+          toast.warning(
+            t("errors.ASSISTANT_UNAVAILABLE", {
+              defaultValue:
+                "The assistant is unavailable right now. It may be waking up — try again in a minute.",
+            }),
+          );
         }
         s.setError({
           code: event.code,

@@ -60,6 +60,9 @@ class Settings(BaseSettings):
     #: index rebuild, since vectors from two models are not comparable.
     embedding_model: str = "all-MiniLM-L6-v2"
 
+    #: When false, skip the pre-chat guard LLM call (saves free-tier RPM).
+    guard_enabled: bool = True
+
     sql_service_url: str = ""
     sql_service_token: str = ""
     sql_query_timeout_seconds: int = 30

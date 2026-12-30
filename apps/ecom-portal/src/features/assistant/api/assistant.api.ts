@@ -1,5 +1,6 @@
 // Modified by Sekar Nagarajan (2026-10-20 22:15)
 import type {
+  AssistantErrorCode,
   AssistantEvent,
   ChatRequestBody,
   ConversationSummary,
@@ -57,20 +58,44 @@ export async function* streamChat(
 
   if (!response.ok) {
     let message = `Assistant request failed (${response.status})`;
+    let code: AssistantErrorCode =
+      response.status === 502 || response.status === 503
+        ? "ASSISTANT_UNAVAILABLE"
+        : response.status === 429
+          ? "RATE_LIMITED"
+          : "BAD_REQUEST";
     try {
       const json = (await response.json()) as {
         error?: { message?: string; code?: string };
         message?: string;
       };
       message = json.error?.message ?? json.message ?? message;
+      const upstream = json.error?.code;
+      if (
+        upstream === "ASSISTANT_UNAVAILABLE" ||
+        upstream === "RATE_LIMITED" ||
+        upstream === "LLM_UNAVAILABLE" ||
+        upstream === "UNAUTHORIZED" ||
+        upstream === "BAD_REQUEST" ||
+        upstream === "INTERNAL" ||
+        upstream === "NETWORK_ERROR" ||
+        upstream === "TOOL_LIMIT" ||
+        upstream === "TOOL_FAILED"
+      ) {
+        code = upstream;
+      }
     } catch {
       /* ignore */
     }
     yield {
       type: "error",
-      code: "BAD_REQUEST",
+      code,
       message,
-      retryable: response.status >= 500,
+      retryable:
+        response.status >= 500 ||
+        code === "ASSISTANT_UNAVAILABLE" ||
+        code === "LLM_UNAVAILABLE" ||
+        code === "RATE_LIMITED",
     };
     yield DONE;
     return;

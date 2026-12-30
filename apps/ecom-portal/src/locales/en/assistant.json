@@ -124,7 +124,11 @@
     "scrollToBottom": "Scroll to latest"
   },
   "status": {
-    "online": "Online"
+    "online": "Online",
+    "thinking": "Thinking…",
+    "preparing": "Preparing…",
+    "working": "Working on it…",
+    "wakingUp": "Waking up the assistant… this can take about a minute."
   },
   "lookingUp": "Looking up…",
   "lookingUpDone": "Lookup complete",
@@ -164,7 +168,7 @@
     "RATE_LIMITED": "Too many messages. Please wait a minute.",
     "rateLimited": "Too many messages. Please wait a minute.",
     "LLM_UNAVAILABLE": "The assistant is busy. Please try again.",
-    "ASSISTANT_UNAVAILABLE": "The assistant is unavailable right now.",
+    "ASSISTANT_UNAVAILABLE": "The assistant is unavailable right now. It may be waking up — try again in a minute.",
     "TOOL_LIMIT": "That took too many steps. Try a more specific question.",
     "NETWORK_ERROR": "Connection lost. Please try again.",
     "BAD_REQUEST": "The request could not be processed.",
@@ -266,9 +270,13 @@
       "title": "Tracking",
       "notFound": "Not Found",
       "reference": "Reference",
+      "booking": "Booking",
+      "bl": "B/L",
       "route": "Route",
       "vessel": "Vessel",
       "lastEvent": "Last Event",
+      "location": "Location",
+      "progress": "{{percent}}% progress",
       "open": "Open In Tracking"
     },
     "schedules": {

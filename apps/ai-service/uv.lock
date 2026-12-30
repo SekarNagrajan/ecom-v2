@@ -13,7 +13,6 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "anthropic" },
-    { name = "chromadb" },
     { name = "fakeredis" },
     { name = "fastapi" },
     { name = "httpx" },
@@ -24,6 +23,11 @@ dependencies = [
     { name = "redis" },
     { name = "sse-starlette" },
     { name = "uvicorn", extra = ["standard"] },
+]
+
+[package.optional-dependencies]
+vector = [
+    { name = "chromadb" },
 ]
 
 [package.dev-dependencies]
@@ -38,7 +42,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "anthropic", specifier = ">=1.0" },
-    { name = "chromadb", specifier = ">=1.5.9" },
+    { name = "chromadb", marker = "extra == 'vector'", specifier = ">=1.5.9" },
     { name = "fakeredis", specifier = ">=2.40.0" },
     { name = "fastapi", specifier = ">=0.115.0" },
     { name = "httpx", specifier = ">=0.27.0" },
@@ -50,6 +54,7 @@ requires-dist = [
     { name = "sse-starlette", specifier = ">=2.1.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.32.0" },
 ]
+provides-extras = ["vector"]
 
 [package.metadata.requires-dev]
 dev = [

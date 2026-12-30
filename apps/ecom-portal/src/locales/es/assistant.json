@@ -124,7 +124,11 @@
     "scrollToBottom": "Ir a lo más reciente"
   },
   "status": {
-    "online": "En Línea"
+    "online": "En Línea",
+    "thinking": "Pensando…",
+    "preparing": "Preparando…",
+    "working": "Trabajando en ello…",
+    "wakingUp": "Despertando el asistente… puede tardar aproximadamente un minuto."
   },
   "lookingUp": "Consultando…",
   "lookingUpDone": "Consulta completa",
@@ -266,9 +270,13 @@
       "title": "Tracking",
       "notFound": "Not Found",
       "reference": "Reference",
+      "booking": "Reserva",
+      "bl": "B/L",
       "route": "Route",
       "vessel": "Vessel",
       "lastEvent": "Last Event",
+      "location": "Ubicación",
+      "progress": "{{percent}}% de progreso",
       "open": "Open In Tracking"
     },
     "schedules": {

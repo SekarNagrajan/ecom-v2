@@ -10,6 +10,7 @@ from pathlib import Path
 
 import httpx
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from redis.asyncio import Redis
 
 from app import __version__
@@ -69,13 +70,19 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             fixtures_root=fixtures_root,
             api_base_url=app_settings.backend_base_url,
         )
+        chat_model = (
+            app_settings.openai_chat_model
+            if app_settings.llm_provider == "openai"
+            else app_settings.llm_chat_model
+        )
         logger.info(
-            "ai-service started version=%s env=%s auth_mode=%s model=%s "
-            "guide_chunks=%s vector=%s data_source=%s actions=%s",
+            "ai-service started version=%s env=%s auth_mode=%s provider=%s "
+            "model=%s guide_chunks=%s vector=%s data_source=%s actions=%s",
             __version__,
             app_settings.env,
             app_settings.auth_mode,
-            app_settings.llm_chat_model,
+            app_settings.llm_provider,
+            chat_model,
             len(app.state.guide.chunks),
             "on" if app.state.guide.vector_ready else "off",
             app_settings.data_source,
@@ -95,6 +102,16 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         lifespan=lifespan,
         docs_url=docs_url,
     )
+    # Same-origin portal rewrite is the primary path; CORS is for curl /
+    # staging diagnostics when origins are explicitly configured.
+    if app_settings.cors_origins:
+        application.add_middleware(
+            CORSMiddleware,
+            allow_origins=app_settings.cors_origins,
+            allow_credentials=True,
+            allow_methods=["GET", "POST", "OPTIONS"],
+            allow_headers=["Authorization", "Content-Type", "Accept"],
+        )
     application.include_router(health.router)
     application.include_router(chat.router)
     application.include_router(conversations.router)

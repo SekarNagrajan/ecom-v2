@@ -18,9 +18,14 @@ dependencies = [
     "redis>=5.2.0",
     "httpx>=0.27.0",
     "rank-bm25>=0.2.2",
-    "chromadb>=1.5.9",
     "fakeredis>=2.40.0",
     "openai>=3.35.1",
+]
+
+[project.optional-dependencies]
+# Heavy; only needed when RAG_VECTOR_ENABLED=true (local/dev with vectors).
+vector = [
+    "chromadb>=1.5.9",
 ]
 
 [dependency-groups]

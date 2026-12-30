@@ -47,6 +47,8 @@ async def classify_message(
     """Classify user text before the main model. Fail-open to allow on errors."""
     if _guard_override is not None:
         return _guard_override
+    if not getattr(settings, "guard_enabled", True):
+        return "allow"
     if not message or not message.strip():
         return "allow"
 

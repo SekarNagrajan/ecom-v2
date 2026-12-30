@@ -6,7 +6,8 @@ import { useTranslation } from "react-i18next";
 
 import { AppIcon, Icons } from "../../../components/icons";
 import { ensureBlocks } from "../store/assistant.store";
-import type { ChatMessage } from "../types/assistant.types";
+import type { AssistantCard, ChatMessage } from "../types/assistant.types";
+import { citationOpenPath } from "../utils/citation-routes";
 import { AssistantAvatar } from "./AssistantAvatar";
 import { AssistantStatusChip } from "./AssistantStatusChip";
 import { ActionCard } from "./cards/ActionCard";
@@ -16,6 +17,20 @@ import { MessageMarkdown } from "./MessageMarkdown";
 import { ToolStatusGroup } from "./ToolStatusGroup";
 import { ToolStatusRow } from "./ToolStatusRow";
 
+/** Screen each tool_result card already links to — used to hide duplicate citations. */
+const TOOL_RESULT_ROUTE: Record<string, string> = {
+  track_shipment: "/app/tracking",
+  search_schedules: "/app/schedules",
+  list_bookings: "/app/booking",
+  get_booking: "/app/booking",
+  list_shipping_instructions: "/app/shipping-instruction",
+  list_bills_of_lading: "/app/bl",
+  list_vgm: "/app/vgm",
+  list_cro: "/app/cro",
+  list_delivery_orders: "/app/delivery-order",
+  list_arrival_notices: "/app/arrival-notice",
+};
+
 function isWaitingForContent(m: ChatMessage): boolean {
   return (
     m.role === "assistant" &&
@@ -23,6 +38,27 @@ function isWaitingForContent(m: ChatMessage): boolean {
     ensureBlocks(m).length === 0 &&
     !m.error
   );
+}
+
+function successfulToolResultCards(m: ChatMessage): AssistantCard[] {
+  return ensureBlocks(m)
+    .filter(
+      (b): b is Extract<typeof b, { type: "card" }> =>
+        b.type === "card" &&
+        b.card.kind === "tool_result" &&
+        b.card.ok !== false,
+    )
+    .map((b) => b.card);
+}
+
+/** When a result card already shows the answer, skip the green “checked” chips. */
+function shouldShowToolStatusGroup(
+  successfulRuns: ChatMessage["tools"],
+  cards: AssistantCard[],
+): boolean {
+  if (successfulRuns.length === 0) return false;
+  const covered = new Set(cards.map((c) => c.name));
+  return successfulRuns.some((run) => !covered.has(run.tool));
 }
 
 export function MessageBubble({
@@ -192,7 +228,7 @@ export function MessageBubble({
     return (
       <div className="assistant-row">
         <AssistantAvatar />
-        <AssistantStatusChip />
+        <AssistantStatusChip waitingSince={m.createdAt} />
       </div>
     );
   }
@@ -205,17 +241,29 @@ export function MessageBubble({
 
   // Once the message is no longer streaming, collapse all successful tool rows
   // into a single expandable summary (rendered at the first such block); failed
-  // and still-running rows keep rendering individually.
+  // and still-running rows keep rendering individually. When a tool_result card
+  // already presents the answer, skip the green status chips entirely.
   const isStreaming = m.status === "streaming";
   const successfulRuns = m.tools.filter((r) => r.status === "done");
-  const firstDoneToolBlockId =
-    !isStreaming && successfulRuns.length
-      ? blocks.find(
-          (b) =>
-            b.type === "tool" &&
-            m.tools.find((r) => r.callId === b.callId)?.status === "done",
-        )?.id
-      : undefined;
+  const resultCards = successfulToolResultCards(m);
+  const showToolGroup =
+    !isStreaming && shouldShowToolStatusGroup(successfulRuns, resultCards);
+  const firstDoneToolBlockId = showToolGroup
+    ? blocks.find(
+        (b) =>
+          b.type === "tool" &&
+          m.tools.find((r) => r.callId === b.callId)?.status === "done",
+      )?.id
+    : undefined;
+  const cardRoutes = new Set(
+    resultCards
+      .map((c) => c.route ?? TOOL_RESULT_ROUTE[c.name])
+      .filter((r): r is string => Boolean(r)),
+  );
+  const citations = m.citations.filter((cite) => {
+    const path = citationOpenPath(cite.route);
+    return !path || !cardRoutes.has(path);
+  });
 
   return (
     <div className="assistant-row">
@@ -228,14 +276,21 @@ export function MessageBubble({
           .filter(Boolean)
           .join(" ")}
       >
-        {blocks.map((block) => {
+        {blocks.map((block, index) => {
           switch (block.type) {
-            case "text":
+            case "text": {
+              // Text that follows a result card is a caption, not a second dump.
+              const precedesCard =
+                index > 0 &&
+                blocks.slice(0, index).some((b) => b.type === "card");
+              const noteVariant = precedesCard && resultCards.length > 0;
               return (
                 <div
                   key={block.id}
                   className={[
                     "assistant-block",
+                    "assistant-block--text",
+                    noteVariant ? "assistant-block--note" : undefined,
                     m.status === "streaming" && block.id === lastTextBlockId
                       ? "assistant-caret"
                       : undefined,
@@ -243,15 +298,22 @@ export function MessageBubble({
                     .filter(Boolean)
                     .join(" ")}
                 >
-                  <MessageMarkdown text={block.text} />
+                  <MessageMarkdown
+                    text={block.text}
+                    variant={noteVariant ? "note" : "default"}
+                  />
                 </div>
               );
+            }
             case "tool": {
               const run = m.tools.find((t) => t.callId === block.callId);
               if (!run) return null;
-              // Successful rows collapse into one group once streaming ends.
+              // Successful rows collapse into one group once streaming ends —
+              // or are omitted when a result card already covers them.
               if (!isStreaming && run.status === "done") {
-                if (block.id !== firstDoneToolBlockId) return null;
+                if (!showToolGroup || block.id !== firstDoneToolBlockId) {
+                  return null;
+                }
                 return (
                   <div key={block.id} className="assistant-block">
                     <ToolStatusGroup runs={successfulRuns} />
@@ -266,7 +328,7 @@ export function MessageBubble({
             }
             case "card":
               return (
-                <div key={block.id} className="assistant-block">
+                <div key={block.id} className="assistant-block assistant-block--card">
                   <ActionCard card={block.card} />
                 </div>
               );
@@ -277,7 +339,7 @@ export function MessageBubble({
             }
           }
         })}
-        {m.citations.length ? <CitationChips citations={m.citations} /> : null}
+        {citations.length ? <CitationChips citations={citations} /> : null}
         {isError ? (
           <>
             <div>

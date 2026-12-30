@@ -568,6 +568,10 @@ export default defineConfig(({ mode }) => {
           __dirname,
           "../../libs/shared/ui/src/components/email/index.ts",
         ),
+        "@solverminds/shared-ui/components": path.resolve(
+          __dirname,
+          "../../libs/shared/ui/src/components",
+        ),
         "@solverminds/shared-ui/chart": path.resolve(
           __dirname,
           "../../libs/shared/ui/src/components/chart/index.ts",

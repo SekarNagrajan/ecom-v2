@@ -6,7 +6,6 @@ import {
   usePermission,
   useTenantStore,
 } from "@solverminds/auth";
-import { env } from "@solverminds/platform";
 import { AppButton } from "@solverminds/shared-ui";
 import { useConfirm, useToast } from "@solverminds/shared-ui/hooks";
 import { useNavigate } from "@tanstack/react-router";
@@ -26,6 +25,7 @@ import {
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { AssistantWindow } from "../../features/assistant/components/AssistantWindow";
+import { useAssistantEnabled } from "../../features/assistant/hooks/use-assistant-enabled";
 import { CustomerPickerModal } from "../../features/auth/components/customer-picker-modal";
 import { useImpersonationController } from "../../features/auth/hooks/use-impersonation-controller";
 import { ContactUsDrawer } from "../../features/contact-us/components/ContactUsDrawer";
@@ -41,8 +41,6 @@ import { ProfileView } from "../../features/user-modules/components/ProfileView"
 import { AppIcon, Icons } from "../icons";
 import { AccountPreferencesDrawer } from "./account-preferences-drawer";
 import { HeaderLanguageSelect } from "./header-language-select";
-
-const assistantEnabled = env.VITE_ASSISTANT_ENABLED === "true";
 
 const { Header } = Layout;
 const { Text } = Typography;
@@ -78,6 +76,7 @@ export function AuthenticatedLayoutHeader({
   );
 
   const { activeTenant, setTenant } = useTenantStore();
+  const assistantEnabled = useAssistantEnabled();
 
   const impersonation = useImpersonationController();
 

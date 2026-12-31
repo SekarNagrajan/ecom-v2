@@ -7,7 +7,7 @@
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /BLbatchPrint -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/BLbatchPrint`
 Module: bl
 Legacy entry typically `*.do`.
@@ -18,7 +18,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /BLEditAction -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/BLEditAction`
 Module: bl
 Legacy entry typically `*.do`.
@@ -29,7 +29,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /OblPrintAction -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/OblPrintAction`
 Module: bl
 Legacy entry typically `*.do`.
@@ -40,7 +40,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /SubmitBL -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/SubmitBL`
 Module: bl
 Legacy entry typically `*.do`.
@@ -52,7 +52,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLBatcPrint.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLBatcPrint.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLBatcPrint.jsp`
 Module: bl
@@ -64,7 +64,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLCharge.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLCharge.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLCharge.jsp`
 Module: bl
@@ -76,7 +76,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLDisplayMsg.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLDisplayMsg.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLDisplayMsg.jsp`
 Module: bl
@@ -88,7 +88,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLEdit.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLEdit.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLEdit.jsp`
 Module: bl
@@ -100,7 +100,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLPreview.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLPreview.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLPreview.jsp`
 Module: bl
@@ -112,7 +112,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLSummary.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLSummary.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLSummary.jsp`
 Module: bl
@@ -124,7 +124,7 @@ Module: bl
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BLView.jsp` under `BL` [[cite:/app/bl|bl]].
 Production path: `src/main/webapp/WEB-INF/jsp/BL/BLView.jsp`
 Module: bl
@@ -135,7 +135,7 @@ Module: bl
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BLJasper -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `BLJasper` mapped to `/BLJasper`.
 Module: bl
 Edges: /BLJasper

@@ -7,7 +7,7 @@
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /croaction -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/croaction`
 Module: cro
 Legacy entry typically `*.do`.
@@ -18,7 +18,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /CROJasper -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/CROJasper`
 Module: cro
 Legacy entry typically `*.do`.
@@ -30,7 +30,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: AccountSummaryDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `AccountSummaryDetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/AccountSummaryDetails.jsp`
 Module: cro
@@ -42,7 +42,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: ArrivalNotice.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `ArrivalNotice.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/ArrivalNotice.jsp`
 Module: cro
@@ -54,7 +54,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CRODetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CRODetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/CRODetails.jsp`
 Module: cro
@@ -66,7 +66,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CROMsg.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CROMsg.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/CROMsg.jsp`
 Module: cro
@@ -78,7 +78,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CROSummary.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CROSummary.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/CROSummary.jsp`
 Module: cro
@@ -90,7 +90,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CSInvoiceDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CSInvoiceDetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/CSInvoiceDetails.jsp`
 Module: cro
@@ -102,7 +102,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CustomerStatementView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CustomerStatementView.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/CustomerStatementView.jsp`
 Module: cro
@@ -114,7 +114,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: DeliveryOrderSummary.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `DeliveryOrderSummary.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/DeliveryOrderSummary.jsp`
 Module: cro
@@ -126,7 +126,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: eTariffInquiry.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `eTariffInquiry.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/eTariffInquiry.jsp`
 Module: cro
@@ -138,7 +138,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: NewCustomerStatement.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `NewCustomerStatement.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/NewCustomerStatement.jsp`
 Module: cro
@@ -150,7 +150,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: NewInvoiceDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `NewInvoiceDetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/NewInvoiceDetails.jsp`
 Module: cro
@@ -162,7 +162,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: NewInvoiceTableDet.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `NewInvoiceTableDet.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/NewInvoiceTableDet.jsp`
 Module: cro
@@ -174,7 +174,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: OutstandingDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `OutstandingDetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/OutstandingDetails.jsp`
 Module: cro
@@ -186,7 +186,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: PaymentDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `PaymentDetails.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/PaymentDetails.jsp`
 Module: cro
@@ -198,7 +198,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: surcharge.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `surcharge.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/surcharge.jsp`
 Module: cro
@@ -210,7 +210,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SurchargeView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SurchargeView.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/SurchargeView.jsp`
 Module: cro
@@ -222,7 +222,7 @@ Module: cro
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: TariffView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `TariffView.jsp` under `Phase2` [[cite:/app/cro|cro]].
 Production path: `src/main/webapp/WEB-INF/jsp/Phase2/TariffView.jsp`
 Module: cro

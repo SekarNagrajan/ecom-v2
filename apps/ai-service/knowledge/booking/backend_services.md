@@ -7,7 +7,7 @@
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.checkIsEmpty -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.checkIsEmpty`
 Signature: `boolean checkIsEmpty(String value)`
 Module: booking
@@ -32,7 +32,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.checkPointValue -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.checkPointValue`
 Signature: `String checkPointValue(String value)`
 Module: booking
@@ -62,7 +62,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.checkSICreation -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.checkSICreation`
 Signature: `String checkSICreation(String bookNo)`
 Module: booking
@@ -109,7 +109,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getAgencyCountry -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getAgencyCountry`
 Signature: `String getAgencyCountry(String agencycode)`
 Module: booking
@@ -139,7 +139,7 @@ Edges: getecomlocationwithagency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getAgencydetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getAgencydetails`
 Signature: `String getAgencydetails(String port)`
 Module: booking
@@ -174,7 +174,7 @@ Edges: getEcomAgencyLocation
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEcomBookingCargoDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEcomBookingCargoDetails`
 Signature: `List getEcomBookingCargoDetails(String bookNo)`
 Module: booking
@@ -235,7 +235,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEcomBookingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEcomBookingDetails`
 Signature: `AmendmentBookingFormBean getEcomBookingDetails(String bookNo)`
 Module: booking
@@ -284,7 +284,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEcomCustMappingAgency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEcomCustMappingAgency`
 Signature: `String getEcomCustMappingAgency(String custCode)`
 Module: booking
@@ -318,7 +318,7 @@ Edges: getEcomCustMappingAgency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEcomCutomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEcomCutomerDetails`
 Signature: `HashMap<String, List<AmendmentBookingFormBean>> getEcomCutomerDetails(String bookNo)`
 Module: booking
@@ -376,7 +376,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEcomRoutingDetailsfrombookingleg -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEcomRoutingDetailsfrombookingleg`
 Signature: `ArrayList getEcomRoutingDetailsfrombookingleg(String bookNo)`
 Module: booking
@@ -439,7 +439,7 @@ Edges: getecomgetoffterminal
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getEqpTareW -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getEqpTareW`
 Signature: `String getEqpTareW(String eqpType)`
 Module: booking
@@ -471,7 +471,7 @@ Edges: getecomeqptareweight
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingConfDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingConfDetails`
 Signature: `CutoffConfigVO getLRPBookingConfDetails(String bookno)`
 Module: booking
@@ -504,7 +504,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingCutomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingCutomerDetails`
 Signature: `HashMap<String, List<AmendmentBookingFormBean>> getLRPBookingCutomerDetails(String bookNo)`
 Module: booking
@@ -560,7 +560,7 @@ Edges: getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingENSTabDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingENSTabDetails`
 Signature: `ENSDeclarantVo getLRPBookingENSTabDetails(String lrpBookNo)`
 Module: booking
@@ -608,7 +608,7 @@ Edges: getecombookingicsdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingHaulageDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingHaulageDetails`
 Signature: `List getLRPBookingHaulageDetails(String bookNo, String type, HashMap cargonomap)`
 Module: booking
@@ -660,7 +660,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingMasterDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingMasterDetails`
 Signature: `AmendmentBookingFormBean getLRPBookingMasterDetails(String bookNo)`
 Module: booking
@@ -717,7 +717,7 @@ Edges: getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingRoutingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingRoutingDetails`
 Signature: `ArrayList getLRPBookingRoutingDetails(String bookNo)`
 Module: booking
@@ -774,7 +774,7 @@ Edges: getecombookingleg, getecomgetoffterminal
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getLRPBookingViewCargoDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getLRPBookingViewCargoDetails`
 Signature: `ArrayList getLRPBookingViewCargoDetails(String bookNo, String type, String ecomBookNo,String clearTemperatureWhileCopy)`
 Module: booking
@@ -841,7 +841,7 @@ Edges: getecombookingcargo
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.getStateCode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.getStateCode`
 Signature: `String getStateCode(String state, String countrycode, String book_no)`
 Module: booking
@@ -896,7 +896,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.inti -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.inti`
 Signature: `void inti()`
 Module: booking
@@ -914,7 +914,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentBookingBean.saveAmendmentBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentBookingBean.saveAmendmentBooking`
 Signature: `ReturnVO saveAmendmentBooking(AmendmentBookingFormBean eBookingMasterData, ArrayList routingList, List<AmendmentBookingFormBean> cargoList, String client_code, FileDetailsVO fls, String custTypeConfig, String SaveType, String ApEm)`
 Module: booking
@@ -968,7 +968,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.assignCargoToVo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.assignCargoToVo`
 Signature: `ArrayList<EcomBookingCargoDetails> assignCargoToVo(String ecombook, String bookNo, String ediReadId, String blno, String type, String bookType)`
 Module: booking
@@ -1019,7 +1019,7 @@ Edges: getecomblcargodetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.assignCustomerToVo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.assignCustomerToVo`
 Signature: `ArrayList<EcomBookingCustomer> assignCustomerToVo(String ecombookNo, String bookNo, String ediReadId, String blno, String Type, String booktype)`
 Module: booking
@@ -1081,7 +1081,7 @@ Edges: getecomblcust, getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.assignScheduleToVo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.assignScheduleToVo`
 Signature: `EcomBookingScheduleVo assignScheduleToVo(List masterlist)`
 Module: booking
@@ -1115,7 +1115,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.checkPointValue -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.checkPointValue`
 Signature: `String checkPointValue(String value)`
 Module: booking
@@ -1145,7 +1145,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.daysDifferentBetweenTwoDays -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.daysDifferentBetweenTwoDays`
 Signature: `int daysDifferentBetweenTwoDays(String fromdate, String todate)`
 Module: booking
@@ -1183,7 +1183,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.generateSheduledetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.generateSheduledetails`
 Signature: `String generateSheduledetails(String bookNo, String EDIReadId, Map PORTLIST)`
 Module: booking
@@ -1231,7 +1231,7 @@ Edges: getecombookingleg
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.getBookingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.getBookingDetails`
 Signature: `BokingDetailds getBookingDetails(Map bookChace, String booktype, String Type)`
 Module: booking
@@ -1293,7 +1293,7 @@ Edges: getecomportdetforbl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomAmendmentMailBean.inti -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomAmendmentMailBean.inti`
 Signature: `void inti()`
 Module: booking
@@ -1311,7 +1311,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.cancelEcomBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.cancelEcomBooking`
 Signature: `String cancelEcomBooking(String ecomBookNo, String lrpBookNo)`
 Module: booking
@@ -1392,7 +1392,7 @@ Edges: getEcomEDIDocstatus
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.cancelLRPBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.cancelLRPBooking`
 Signature: `ReturnVO cancelLRPBooking(String bookno, String canceluser, String reason, String ebookno)`
 Module: booking
@@ -1459,7 +1459,7 @@ Edges: getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.checkEUPort -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.checkEUPort`
 Signature: `HashMap<String, String> checkEUPort(String pol, String pod)`
 Module: booking
@@ -1508,7 +1508,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.checkIsEmpty -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.checkIsEmpty`
 Signature: `boolean checkIsEmpty(String value)`
 Module: booking
@@ -1534,7 +1534,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.checkPointValue -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.checkPointValue`
 Signature: `String checkPointValue(String value)`
 Module: booking
@@ -1563,7 +1563,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.checkTemplateName -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.checkTemplateName`
 Signature: `String checkTemplateName(String templateName, String loginname, String custCode)`
 Module: booking
@@ -1619,7 +1619,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.delBkgPrint -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.delBkgPrint`
 Signature: `void delBkgPrint(String bookNo, String sessionid)`
 Module: booking
@@ -1649,7 +1649,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.deleteTemplateBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.deleteTemplateBooking`
 Signature: `String deleteTemplateBooking(String Bookno)`
 Module: booking
@@ -1725,7 +1725,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.get4DigitRandomNumber -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.get4DigitRandomNumber`
 Signature: `int get4DigitRandomNumber()`
 Module: booking
@@ -1743,7 +1743,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getAgencyCountry -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getAgencyCountry`
 Signature: `String getAgencyCountry(String agencycode)`
 Module: booking
@@ -1773,7 +1773,7 @@ Edges: getecomlocationwithagency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getAgencydetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getAgencydetails`
 Signature: `String getAgencydetails(String port)`
 Module: booking
@@ -1810,7 +1810,7 @@ Edges: getEcomAgencyLocation
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getAgencyMail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getAgencyMail`
 Signature: `String getAgencyMail(String agencycode)`
 Module: booking
@@ -1849,7 +1849,7 @@ Edges: getEcomBookingAgencyMail
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getAlternativeSchedule -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getAlternativeSchedule`
 Signature: `Route getAlternativeSchedule(Route route, String isSvcReq, String
      * setService, String setVessel, String isBoundReq, String disbound, String
@@ -1919,7 +1919,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.GetAutoLeg -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.GetAutoLeg`
 Signature: `List GetAutoLeg(String blpol, String setService, String setVessel, String setVoyage, String setBound,
             String setETD1, String setTrans1, String setTrans1SVC, String setTrans2, String setTrans2SVC,
@@ -1979,7 +1979,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getbkgconfigDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getbkgconfigDetails`
 Signature: `String getbkgconfigDetails(String agencycode, String maxcode, String mincode)`
 Module: booking
@@ -2052,7 +2052,7 @@ Edges: getEcomBkgAgencyConfig, getEcomBkgConfigDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getbkgconfigDetailsForHaulage -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getbkgconfigDetailsForHaulage`
 Signature: `String getbkgconfigDetailsForHaulage(String attrib)`
 Module: booking
@@ -2084,7 +2084,7 @@ Edges: getEcomBkgConfigDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBkgHaulContactDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBkgHaulContactDetails`
 Signature: `List getBkgHaulContactDetails(String custcode)`
 Module: booking
@@ -2123,7 +2123,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBkgHaulCustDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBkgHaulCustDetails`
 Signature: `List getBkgHaulCustDetails(String custcode)`
 Module: booking
@@ -2170,7 +2170,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBkgHaulTMSClientDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBkgHaulTMSClientDetails`
 Signature: `Map getBkgHaulTMSClientDetails(String loadport)`
 Module: booking
@@ -2202,7 +2202,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBKGJasperIdFromAgencycode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBKGJasperIdFromAgencycode`
 Signature: `String getBKGJasperIdFromAgencycode(String agencycode)`
 Module: booking
@@ -2235,7 +2235,7 @@ Edges: getecombkgjasperid
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBKGLegTransitDays -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBKGLegTransitDays`
 Signature: `Map getBKGLegTransitDays(HashSet<String> legset)`
 Module: booking
@@ -2274,7 +2274,7 @@ Edges: getEcomBKGLegTransitDays
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getbkgschedulesETDCutoff -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getbkgschedulesETDCutoff`
 Signature: `List getbkgschedulesETDCutoff(String callid, String pol, String pod, String agcode, String type,
             String cuthrs)`
@@ -2344,7 +2344,7 @@ Edges: getecombkgcutoffdate, getecomgetoffterminal
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingCancellationMail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingCancellationMail`
 Signature: `ReturnVO getBookingCancellationMail(String bookno, String agencymail, String origin, String delivery,
             String remarks, String dateString, String apname, String apmail, String ebookno)`
@@ -2409,7 +2409,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingColumns -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingColumns`
 Signature: `ArrayList getBookingColumns(String userCode)`
 Module: booking
@@ -2477,7 +2477,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingCount -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingCount`
 Signature: `HashMap getBookingCount(String custno, String custtypeconfig, String v1DataEnableStatus, String monthyr)`
 Module: booking
@@ -2544,7 +2544,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingDeclinedRemarks -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingDeclinedRemarks`
 Signature: `String getBookingDeclinedRemarks(String ecombookno, String status)`
 Module: booking
@@ -2592,7 +2592,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingDetail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingDetail`
 Signature: `ArrayList getBookingDetail(String usercode, String fromDate, String toDate, String type, String custType,
             String v1DataEnableStatus)`
@@ -2652,7 +2652,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingHaulageDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingHaulageDetails`
 Signature: `List<BkgContainerHaulageDetails> getBookingHaulageDetails(String bookno)`
 Module: booking
@@ -2693,7 +2693,7 @@ Edges: getecombookinghaualagetracking, getecombookinghaulagetracking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getBookingHaulageDocType -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getBookingHaulageDocType`
 Signature: `String getBookingHaulageDocType(String originCode, String custCode)`
 Module: booking
@@ -2733,7 +2733,7 @@ Edges: getEcomCustMappingAgency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getCargoProtectDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getCargoProtectDetails`
 Signature: `List<CargoProtectVo> getCargoProtectDetails(String type, String value)`
 Module: booking
@@ -2768,7 +2768,7 @@ Edges: getEcomCargoProtectDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getComdtySearchList -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getComdtySearchList`
 Signature: `List<CommoditySearchVO> getComdtySearchList(String value, String columnName, String constraint,
             String groupcode)`
@@ -2816,7 +2816,7 @@ Edges: getEcomComdtyCodeForContains, getEcomComdtyCodeForEqual, getEcomComdtyCod
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getCountryCodeForPort -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getCountryCodeForPort`
 Signature: `String getCountryCodeForPort(String port)`
 Module: booking
@@ -2848,7 +2848,7 @@ Edges: getecomports
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getCustomerData -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getCustomerData`
 Signature: `List getCustomerData(String columnName, String constraints, String columnValue)`
 Module: booking
@@ -2915,7 +2915,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getCutOffConfigDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getCutOffConfigDetails`
 Signature: `List getCutOffConfigDetails(String callid, String pol, String pod)`
 Module: booking
@@ -2938,7 +2938,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getDisableDraftPrintAgency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getDisableDraftPrintAgency`
 Signature: `HashSet<String> getDisableDraftPrintAgency(String disableCountry)`
 Module: booking
@@ -2979,7 +2979,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEbookingCargoDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEbookingCargoDetails`
 Signature: `List getEbookingCargoDetails(String bookNo, String flag, String clearTemperatureWhileCopy)`
 Module: booking
@@ -3036,7 +3036,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.geteBookingCustomerInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.geteBookingCustomerInfo`
 Signature: `List geteBookingCustomerInfo(String columnName, String constraints, String columnValue, String custCode,
             String custTypeConfig, String fieldName)`
@@ -3097,7 +3097,7 @@ Edges: getecomBookingCustomerSearch
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEbookingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEbookingDetails`
 Signature: `ArrayList getEbookingDetails(String bookNo, String flag, String action)`
 Module: booking
@@ -3151,7 +3151,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEbookingRoutingDetailsfrombookingleg -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEbookingRoutingDetailsfrombookingleg`
 Signature: `ArrayList getEbookingRoutingDetailsfrombookingleg(String bookNo)`
 Module: booking
@@ -3214,7 +3214,7 @@ Edges: getecomgetoffterminal
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.geteBookingSearch -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.geteBookingSearch`
 Signature: `List geteBookingSearch()`
 Module: booking
@@ -3282,7 +3282,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEbookingViewCustDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEbookingViewCustDetails`
 Signature: `Map getEbookingViewCustDetails(String bookNo, String action)`
 Module: booking
@@ -3345,7 +3345,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.geteBookRoutingInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.geteBookRoutingInfo`
 Signature: `Map<String, List> geteBookRoutingInfo(String origin, String delivery, String gateinDate, String preCarriage,
             String onCarriage, String strDateFormat, String porttype, String pol, String pod, String fromdate,
@@ -3406,7 +3406,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEcomBookingConfDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEcomBookingConfDetails`
 Signature: `CutoffConfigVO getEcomBookingConfDetails(String bookno)`
 Module: booking
@@ -3464,7 +3464,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEcomBookingHaulageDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEcomBookingHaulageDetails`
 Signature: `List<BookingHaulagedetailsVo> getEcomBookingHaulageDetails(String ebookno)`
 Module: booking
@@ -3530,7 +3530,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getecomcorpagency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getecomcorpagency`
 Signature: `String getecomcorpagency(String agencycode)`
 Module: booking
@@ -3565,7 +3565,7 @@ Edges: getEcomCorporateAgency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEcomCustMappingAgency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEcomCustMappingAgency`
 Signature: `String getEcomCustMappingAgency(String custCode)`
 Module: booking
@@ -3599,7 +3599,7 @@ Edges: getEcomCustMappingAgency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getecomjasperpath -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getecomjasperpath`
 Signature: `String getecomjasperpath(String agencycode, String locationcode)`
 Module: booking
@@ -3631,7 +3631,7 @@ Edges: getecomjasperreportpath
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getecompagencylocation -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getecompagencylocation`
 Signature: `String getecompagencylocation(String agencycode)`
 Module: booking
@@ -3666,7 +3666,7 @@ Edges: getEcomAgencyLoc
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getENSTabDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getENSTabDetails`
 Signature: `ENSDeclarantVo getENSTabDetails(String lrpBookNo)`
 Module: booking
@@ -3714,7 +3714,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getEqpTareW -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getEqpTareW`
 Signature: `String getEqpTareW(String eqpType)`
 Module: booking
@@ -3746,7 +3746,7 @@ Edges: getecomeqptareweight
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getFeederService -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getFeederService`
 Signature: `List getFeederService()`
 Module: booking
@@ -3781,7 +3781,7 @@ Edges: getEcomFeederSchedules
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getIMDGClassDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getIMDGClassDetails`
 Signature: `String getIMDGClassDetails(String unno)`
 Module: booking
@@ -3816,7 +3816,7 @@ Edges: getecomimgclassdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getLRPBookingCutomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getLRPBookingCutomerDetails`
 Signature: `Map getLRPBookingCutomerDetails(String bookNo)`
 Module: booking
@@ -3871,7 +3871,7 @@ Edges: getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getLRPBookingRoutingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getLRPBookingRoutingDetails`
 Signature: `ArrayList getLRPBookingRoutingDetails(String bookNo)`
 Module: booking
@@ -3918,7 +3918,7 @@ Edges: getecombookingleg
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getLRPBookingViewCargoDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getLRPBookingViewCargoDetails`
 Signature: `ArrayList getLRPBookingViewCargoDetails(String bookNo, String ecombookno)`
 Module: booking
@@ -3981,7 +3981,7 @@ Edges: getEcomBookingCargoForView
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getLRPBookingViewDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getLRPBookingViewDetails`
 Signature: `ArrayList getLRPBookingViewDetails(String bookNo)`
 Module: booking
@@ -4038,7 +4038,7 @@ Edges: getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getMaskPortList -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getMaskPortList`
 Signature: `List getMaskPortList()`
 Module: booking
@@ -4077,7 +4077,7 @@ Edges: getEcomMaskPort
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getMoreCustomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getMoreCustomerDetails`
 Signature: `List getMoreCustomerDetails(String custCode, String custTypeconfig)`
 Module: booking
@@ -4123,7 +4123,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getPODIntransit -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getPODIntransit`
 Signature: `String getPODIntransit(String port)`
 Module: booking
@@ -4164,7 +4164,7 @@ Edges: getecompodintransit
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getPortType -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getPortType`
 Signature: `String getPortType(String portcode)`
 Module: booking
@@ -4200,7 +4200,7 @@ Edges: getecomports
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getRandomNumber -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getRandomNumber`
 Signature: `int getRandomNumber(int maxLimit)`
 Module: booking
@@ -4216,7 +4216,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getseaportfrominland -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getseaportfrominland`
 Signature: `String getseaportfrominland(String port)`
 Module: booking
@@ -4248,7 +4248,7 @@ Edges: getecomports
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getStateCode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getStateCode`
 Signature: `String getStateCode(String state, String countrycode, String book_no)`
 Module: booking
@@ -4305,7 +4305,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getTareweight -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getTareweight`
 Signature: `String getTareweight(String type, String equipType)`
 Module: booking
@@ -4345,7 +4345,7 @@ Edges: getecomtareweight
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getTareWtForAmendment -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getTareWtForAmendment`
 Signature: `float getTareWtForAmendment(String containerno, String eqpType, String eqpDesc)`
 Module: booking
@@ -4382,7 +4382,7 @@ Edges: getecomtarewtforamendment
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getTransportService -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getTransportService`
 Signature: `ArrayList getTransportService()`
 Module: booking
@@ -4429,7 +4429,7 @@ Edges: getecomtransportservice
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getTranstTime -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getTranstTime`
 Signature: `int getTranstTime(String pol, String pod, Map transmap)`
 Module: booking
@@ -4458,7 +4458,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getUcrConfigMode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getUcrConfigMode`
 Signature: `String getUcrConfigMode(String agencycode)`
 Module: booking
@@ -4501,7 +4501,7 @@ Edges: getEcomBkgAgencyConfig, getEcomBkgConfigDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.getUNODetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.getUNODetails`
 Signature: `String getUNODetails(String eqpsize)`
 Module: booking
@@ -4544,7 +4544,7 @@ Edges: getecomunodetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.inti -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.inti`
 Signature: `void inti()`
 Module: booking
@@ -4562,7 +4562,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.isChkAPEnsFilingAgreement -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.isChkAPEnsFilingAgreement`
 Signature: `String isChkAPEnsFilingAgreement(String apcode)`
 Module: booking
@@ -4597,7 +4597,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.printBookingJaserSaveData -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.printBookingJaserSaveData`
 Signature: `String printBookingJaserSaveData(String bookno, String agencycode, Hashtable countryHashObj)`
 Module: booking
@@ -4652,7 +4652,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.removeInsuranceDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.removeInsuranceDetails`
 Signature: `void removeInsuranceDetails(String quoteno, String book_no, List surveylis)`
 Module: booking
@@ -4712,7 +4712,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.saveToBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.saveToBooking`
 Signature: `ReturnVO saveToBooking(EbookingValidatorFormBeanNew eBookingMasterData, ArrayList all, String custcode,
             String custname, String bookno, String savetype, ArrayList voidCargoListObj, ArrayList voidComListObj,
@@ -4778,7 +4778,7 @@ Edges: getEcomBookingPluginConfig
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.setBkgPrint -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.setBkgPrint`
 Signature: `void setBkgPrint(String bookNo, String sessionid)`
 Module: booking
@@ -4808,7 +4808,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.setConstraints -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.setConstraints`
 Signature: `String setConstraints(String columnName, String con, String Val)`
 Module: booking
@@ -4847,7 +4847,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.setInsurancedetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.setInsurancedetails`
 Signature: `void setInsurancedetails(List inslist, String readerid)`
 Module: booking
@@ -4896,7 +4896,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.validateCancelLRPBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.validateCancelLRPBooking`
 Signature: `String validateCancelLRPBooking(String bookno, String validationtype, String disableConfirmBkgValidation)`
 Module: booking
@@ -4966,7 +4966,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBookingBean.validateConfirmBookingEdit -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBookingBean.validateConfirmBookingEdit`
 Signature: `String validateConfirmBookingEdit(String bookno)`
 Module: booking
@@ -5023,7 +5023,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.cancelEcomV1Booking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.cancelEcomV1Booking`
 Signature: `String cancelEcomV1Booking(String ecomBookNo, String lrpBookNo)`
 Module: booking
@@ -5096,7 +5096,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.checkPointValue -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.checkPointValue`
 Signature: `String checkPointValue(String value)`
 Module: booking
@@ -5125,7 +5125,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getAgencydetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getAgencydetails`
 Signature: `String getAgencydetails(String port)`
 Module: booking
@@ -5180,7 +5180,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getAgencyMail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getAgencyMail`
 Signature: `String getAgencyMail(String agencycode)`
 Module: booking
@@ -5237,7 +5237,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getEqpTareW -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getEqpTareW`
 Signature: `String getEqpTareW(String eqpType)`
 Module: booking
@@ -5284,7 +5284,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getV1eBookingCustomerInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getV1eBookingCustomerInfo`
 Signature: `List getV1eBookingCustomerInfo(String columnName, String constraints, String columnValue, String custCode)`
 Module: booking
@@ -5348,7 +5348,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getV1LRPBookingRoutingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getV1LRPBookingRoutingDetails`
 Signature: `ArrayList getV1LRPBookingRoutingDetails(String bookNo)`
 Module: booking
@@ -5409,7 +5409,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getV1LRPBookingViewCargoDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getV1LRPBookingViewCargoDetails`
 Signature: `ArrayList getV1LRPBookingViewCargoDetails(String bookNo)`
 Module: booking
@@ -5470,7 +5470,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getV1LRPBookingViewDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getV1LRPBookingViewDetails`
 Signature: `ArrayList getV1LRPBookingViewDetails(String bookNo)`
 Module: booking
@@ -5524,7 +5524,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.getV1MoreCustomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.getV1MoreCustomerDetails`
 Signature: `List getV1MoreCustomerDetails(String custCode, String moduleType)`
 Module: booking
@@ -5592,7 +5592,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.saveToBooking -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.saveToBooking`
 Signature: `ReturnVO saveToBooking(EbookingValidatorFormBeanNew eBookingMasterData, ArrayList all, String custcode, String custname, String bookno, String savetype, ArrayList voidCargoListObj, ArrayList voidComListObj, String eqpQuanti)`
 Module: booking
@@ -5666,7 +5666,7 @@ Module: booking
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BookingBean.setConstraints -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BookingBean.setConstraints`
 Signature: `String setConstraints(String columnName, String con, String Val)`
 Module: booking

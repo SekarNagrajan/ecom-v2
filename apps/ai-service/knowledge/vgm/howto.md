@@ -1,14 +1,16 @@
 # VGM how-to
 
 ## Prerequisites
-- Container packed and weighing method known (Method 1 or Method 2 as applicable).
-- VGM module access and booking/container reference.
+- Container packed; weighing method known (Method 1 or Method 2 as applicable).
+- VGM menu access (`VGM`) and booking/container reference.
+- Submit before the vessel VGM cut-off for the sailing.
 
-## Submit VGM
+## Submit or update VGM
 1. Open [[cite:/app/vgm|VGM]].
-2. Select or enter the booking / container.
-3. Enter verified gross mass and weighing details.
-4. Submit before the vessel VGM cut-off shown for the sailing.
+2. Select or enter the booking / container (`ecomvgm.do` / VGMServlet in production Online).
+3. Enter verified gross mass, unit, and weighing details.
+4. Submit on the VGM screen before cut-off.
+5. Backend: **`EcomVGMBean`** (+ `EcomV1VGMBean` when V1 dual path is on) and **`EcomVGMVDSService`**.
 
 ## Expected outcome
 A VGM declaration recorded for the container, visible in the VGM list with status.
@@ -16,6 +18,8 @@ A VGM declaration recorded for the container, visible in the VGM list with statu
 ## Tips
 - Late VGM can block vessel loading — check cut-offs on schedules/booking.
 - Weight units must match the form (kg vs lb as shown).
+- Assistant explains steps and cut-offs; **submission happens only on the VGM screen**.
 
-## Assistant usage
-Ask how to submit VGM or what cut-off means. The assistant explains the steps; submission happens only on the VGM screen.
+## Backend ownership
+- **`EcomVGMBean`** / **`EcomV1VGMBean`**
+- VDS: **`EcomVGMVDSService`**

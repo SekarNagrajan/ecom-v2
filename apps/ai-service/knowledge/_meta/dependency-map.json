@@ -1,5 +1,15 @@
 {
   "version": 1,
-  "edge_count": 0,
-  "edges": []
+  "edge_count": 1,
+  "edges": [
+    {
+      "module": "vgm",
+      "screen": "Modules/VGM/screens/VGMSuccess.md",
+      "action": "forward SubmitVGM",
+      "ejb": "\u2014",
+      "vds_sp": "\u2014",
+      "tables": "\u2014",
+      "use_cases": "UC-VGM-12"
+    }
+  ]
 }

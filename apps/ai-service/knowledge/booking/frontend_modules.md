@@ -7,7 +7,7 @@
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /amendmentbookingsave -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/amendmentbookingsave`
 Module: booking
 Legacy entry typically `*.do`.
@@ -18,7 +18,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /BookingCancelAction -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/BookingCancelAction`
 Module: booking
 Legacy entry typically `*.do`.
@@ -29,7 +29,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ebooking_crud -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ebooking_crud`
 Module: booking
 Legacy entry typically `*.do`.
@@ -40,7 +40,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ebookingsaveNew -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ebookingsaveNew`
 Module: booking
 Legacy entry typically `*.do`.
@@ -51,7 +51,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /editamendmentbooking -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/editamendmentbooking`
 Module: booking
 Legacy entry typically `*.do`.
@@ -62,7 +62,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /NewBooking -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/NewBooking`
 Module: booking
 Legacy entry typically `*.do`.
@@ -73,7 +73,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ViewBookingAll -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ViewBookingAll`
 Module: booking
 Legacy entry typically `*.do`.
@@ -84,7 +84,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ViewEbookingEntry -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ViewEbookingEntry`
 Module: booking
 Legacy entry typically `*.do`.
@@ -96,7 +96,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: AmendmentBooking.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `AmendmentBooking.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/AmendmentBooking.jsp`
 Module: booking
@@ -108,7 +108,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BookingHaulageDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `BookingHaulageDetails.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/BookingHaulageDetails.jsp`
 Module: booking
@@ -120,7 +120,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonBKGFileUpload.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonBKGFileUpload.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonBKGFileUpload.jsp`
 Module: booking
@@ -132,7 +132,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonBKGHaulage.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonBKGHaulage.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonBKGHaulage.jsp`
 Module: booking
@@ -144,7 +144,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonBKGInsurance.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonBKGInsurance.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonBKGInsurance.jsp`
 Module: booking
@@ -156,7 +156,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonBKGPreview.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonBKGPreview.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonBKGPreview.jsp`
 Module: booking
@@ -168,7 +168,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonCustDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonCustDetails.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonCustDetails.jsp`
 Module: booking
@@ -180,7 +180,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: CommonENS.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `CommonENS.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/CommonENS.jsp`
 Module: booking
@@ -192,7 +192,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: ebookingcrmnew.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `ebookingcrmnew.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/ebookingcrmnew.jsp`
 Module: booking
@@ -204,7 +204,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: eBookingView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `eBookingView.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/eBookingView.jsp`
 Module: booking
@@ -216,7 +216,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: manageTemplate.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `manageTemplate.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/manageTemplate.jsp`
 Module: booking
@@ -228,7 +228,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: routeDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `routeDetails.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/routeDetails.jsp`
 Module: booking
@@ -240,7 +240,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SuccessSave_ebook.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SuccessSave_ebook.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/SuccessSave_ebook.jsp`
 Module: booking
@@ -252,7 +252,7 @@ Module: booking
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: viewEbookingNew.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `viewEbookingNew.jsp` under `Booking` [[cite:/app/booking|booking]].
 Production path: `src/main/webapp/WEB-INF/jsp/Booking/viewEbookingNew.jsp`
 Module: booking
@@ -263,7 +263,7 @@ Module: booking
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BookingJasper -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `BookingJasper` mapped to `/BookingJasper`.
 Module: booking
 Edges: /BookingJasper
@@ -275,7 +275,7 @@ Edges: /BookingJasper
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: ebookRoutingDetails -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `ebookRoutingDetails` mapped to `/ebookRoutingDetails`.
 Module: booking
 Edges: /ebookRoutingDetails
@@ -287,7 +287,7 @@ Edges: /ebookRoutingDetails
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: ExcelExportBooking -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `ExcelExportBooking` mapped to `/ExcelExportBooking`.
 Module: booking
 Edges: /ExcelExportBooking
@@ -299,7 +299,7 @@ Edges: /ExcelExportBooking
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: ExcelImportBooking -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `ExcelImportBooking` mapped to `/ExcelImportBooking`.
 Module: booking
 Edges: /ExcelImportBooking

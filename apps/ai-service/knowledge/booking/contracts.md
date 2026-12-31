@@ -286,6 +286,6 @@ SVG sequence diagrams [[cite:/app/booking|booking]]
 <!-- artifact_type: menu_code -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: BKG -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Menu access code `BKG` maps to module `booking`.
 Enforced by `MenuAccess.validateAccess` against user menu entitlements.

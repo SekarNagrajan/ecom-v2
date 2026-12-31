@@ -24,7 +24,7 @@ Edges: EditSI.do?type=View, SI fetch*, booking/SI VDS
 <!-- artifact_type: menu_code -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SHI -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Menu access code `SHI` maps to module `shipping-instruction`.
 Enforced by `MenuAccess.validateAccess` against user menu entitlements.
 

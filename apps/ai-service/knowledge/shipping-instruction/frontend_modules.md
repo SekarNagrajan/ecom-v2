@@ -7,7 +7,7 @@
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /EditSI -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/EditSI`
 Module: shipping-instruction
 Legacy entry typically `*.do`.
@@ -18,7 +18,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ShippingInstruction -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ShippingInstruction`
 Module: shipping-instruction
 Legacy entry typically `*.do`.
@@ -29,7 +29,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /SubmitSI -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/SubmitSI`
 Module: shipping-instruction
 Legacy entry typically `*.do`.
@@ -41,7 +41,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonAddCustomer.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonAddCustomer.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonAddCustomer.jsp`
 Module: shipping-instruction
@@ -53,7 +53,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonCargo.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonCargo.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonCargo.jsp`
 Module: shipping-instruction
@@ -65,7 +65,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonCargoNew.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonCargoNew.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonCargoNew.jsp`
 Module: shipping-instruction
@@ -77,7 +77,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonCharges.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonCharges.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonCharges.jsp`
 Module: shipping-instruction
@@ -89,7 +89,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonChargesTab.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonChargesTab.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonChargesTab.jsp`
 Module: shipping-instruction
@@ -101,7 +101,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonENS.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonENS.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonENS.jsp`
 Module: shipping-instruction
@@ -113,7 +113,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBLCommonInsurance.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBLCommonInsurance.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBLCommonInsurance.jsp`
 Module: shipping-instruction
@@ -125,7 +125,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIBookingDetails.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIBookingDetails.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIBookingDetails.jsp`
 Module: shipping-instruction
@@ -137,7 +137,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIDisplayMsg.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIDisplayMsg.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIDisplayMsg.jsp`
 Module: shipping-instruction
@@ -149,7 +149,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SISummary.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SISummary.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SISummary.jsp`
 Module: shipping-instruction
@@ -161,7 +161,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SIView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SIView.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SIView.jsp`
 Module: shipping-instruction
@@ -173,7 +173,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SLBLCommonHeader.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SLBLCommonHeader.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SLBLCommonHeader.jsp`
 Module: shipping-instruction
@@ -185,7 +185,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SLBLCommonPreview.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SLBLCommonPreview.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SLBLCommonPreview.jsp`
 Module: shipping-instruction
@@ -197,7 +197,7 @@ Module: shipping-instruction
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: SLPreview.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `SLPreview.jsp` under `SI` [[cite:/app/shipping-instruction|shipping-instruction]].
 Production path: `src/main/webapp/WEB-INF/jsp/SI/SLPreview.jsp`
 Module: shipping-instruction

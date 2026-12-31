@@ -7,7 +7,7 @@
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /ecomvgm -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/ecomvgm`
 Module: vgm
 Legacy entry typically `*.do`.
@@ -18,7 +18,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: struts_action -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: /SubmitVGM -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Struts action path `/SubmitVGM`
 Module: vgm
 Legacy entry typically `*.do`.
@@ -30,7 +30,7 @@ Legacy entry typically `*.do`.
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: EcomVGM.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `EcomVGM.jsp` under `VGM` [[cite:/app/vgm|vgm]].
 Production path: `src/main/webapp/WEB-INF/jsp/VGM/EcomVGM.jsp`
 Module: vgm
@@ -42,7 +42,7 @@ Module: vgm
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: EcomVGMView.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `EcomVGMView.jsp` under `VGM` [[cite:/app/vgm|vgm]].
 Production path: `src/main/webapp/WEB-INF/jsp/VGM/EcomVGMView.jsp`
 Module: vgm
@@ -54,7 +54,7 @@ Module: vgm
 <!-- artifact_type: jsp_screen -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: VGMSuccess.jsp -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 JSP screen `VGMSuccess.jsp` under `VGM` [[cite:/app/vgm|vgm]].
 Production path: `src/main/webapp/WEB-INF/jsp/VGM/VGMSuccess.jsp`
 Module: vgm
@@ -65,7 +65,7 @@ Module: vgm
 <!-- artifact_type: servlet -->
 <!-- repo: e-comOnlineWeb_New -->
 <!-- symbol: VGMServlet -->
-<!-- commit_sha: e5ef407a926c0068f29c3df439234828651c87b5 -->
+<!-- commit_sha: unknown -->
 Servlet `VGMServlet` mapped to `/VGMServlet`.
 Module: vgm
 Edges: /VGMServlet

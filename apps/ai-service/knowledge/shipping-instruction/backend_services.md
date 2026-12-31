@@ -7,7 +7,7 @@
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.cancelSubmittedSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.cancelSubmittedSI`
 Signature: `String cancelSubmittedSI(String siNo, String bookNo)`
 Module: shipping-instruction
@@ -91,7 +91,7 @@ Edges: getEcomEDIDocstatus
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.checkContainerValidation -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.checkContainerValidation`
 Signature: `String checkContainerValidation(String book_no, String containerlisstr)`
 Module: shipping-instruction
@@ -133,7 +133,7 @@ Edges: getEcomSIContainerValidation
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.checkIsInlandPort -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.checkIsInlandPort`
 Signature: `boolean checkIsInlandPort(String lrpbookno)`
 Module: shipping-instruction
@@ -173,7 +173,7 @@ Edges: getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.checkMaskPortForSIBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.checkMaskPortForSIBL`
 Signature: `boolean checkMaskPortForSIBL(String bookno)`
 Module: shipping-instruction
@@ -211,7 +211,7 @@ Edges: getEcomSIBLMaskPort
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchContainerDetailForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchContainerDetailForSI`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchContainerDetailForSI(String bookno)`
 Module: shipping-instruction
@@ -274,7 +274,7 @@ Edges: getecombookingcargoforsi
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchPortDetForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchPortDetForSI`
 Signature: `HashMap fetchPortDetForSI(String bookno)`
 Module: shipping-instruction
@@ -331,7 +331,7 @@ Edges: getEcomPortDetForSI
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchSIContainerDetail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchSIContainerDetail`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchSIContainerDetail(String bookno, String sino)`
 Module: shipping-instruction
@@ -402,7 +402,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchSICusListFromEcom -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchSICusListFromEcom`
 Signature: `HashMap<String, ArrayList<CustomerDetailsVO>> fetchSICusListFromEcom(String sino)`
 Module: shipping-instruction
@@ -463,7 +463,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchSICustDetail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchSICustDetail`
 Signature: `HashMap<String, ArrayList<CustomerDetailsVO>> fetchSICustDetail(String bookno, String sino, String custref)`
 Module: shipping-instruction
@@ -527,7 +527,7 @@ Edges: getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchSICustomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchSICustomerDetails`
 Signature: `HashMap fetchSICustomerDetails(String bookno, String sino, String custref)`
 Module: shipping-instruction
@@ -588,7 +588,7 @@ Edges: getecombookingcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetchSICustomerDetailsFromEcom -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetchSICustomerDetailsFromEcom`
 Signature: `HashMap fetchSICustomerDetailsFromEcom(String sino)`
 Module: shipping-instruction
@@ -654,7 +654,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.fetForSIENSFiling -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.fetForSIENSFiling`
 Signature: `String fetForSIENSFiling(String bookno)`
 Module: shipping-instruction
@@ -686,7 +686,7 @@ Edges: getEcomPortDetForSI
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.get4DigitRandomNumber -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.get4DigitRandomNumber`
 Signature: `int get4DigitRandomNumber()`
 Module: shipping-instruction
@@ -704,7 +704,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getAgencyEmail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getAgencyEmail`
 Signature: `String getAgencyEmail(String bookNo)`
 Module: shipping-instruction
@@ -738,7 +738,7 @@ Edges: getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getBKGReference -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getBKGReference`
 Signature: `Map getBKGReference(String bkgno)`
 Module: shipping-instruction
@@ -777,7 +777,7 @@ Edges: getecombookingreference
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getBLNoFromBookNo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getBLNoFromBookNo`
 Signature: `String getBLNoFromBookNo(String book_no)`
 Module: shipping-instruction
@@ -810,7 +810,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getBookingcharges -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getBookingcharges`
 Signature: `List getBookingcharges(String bookno)`
 Module: shipping-instruction
@@ -854,7 +854,7 @@ Edges: getEcomBookingCharges
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getENSTabDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getENSTabDetails`
 Signature: `ENSDeclarantVo getENSTabDetails(String sino)`
 Module: shipping-instruction
@@ -920,7 +920,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getLRPBookingENSTabDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getLRPBookingENSTabDetails`
 Signature: `ENSDeclarantVo getLRPBookingENSTabDetails(String lrpBookNo)`
 Module: shipping-instruction
@@ -968,7 +968,7 @@ Edges: getecombookingicsdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getMailContent -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getMailContent`
 Signature: `MailFormatVO getMailContent(String module, String criteria, String usertype)`
 Module: shipping-instruction
@@ -1032,7 +1032,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getPrepaidCollectLocation -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getPrepaidCollectLocation`
 Signature: `String getPrepaidCollectLocation(String book_no, String frieght)`
 Module: shipping-instruction
@@ -1088,7 +1088,7 @@ Edges: getEcomCollectLocation, getEcomPrepaidLocation, getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getRandomNumber -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getRandomNumber`
 Signature: `int getRandomNumber(int maxLimit)`
 Module: shipping-instruction
@@ -1104,7 +1104,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getRateCommodityList -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getRateCommodityList`
 Signature: `String getRateCommodityList(String refno, String Type)`
 Module: shipping-instruction
@@ -1168,7 +1168,7 @@ Edges: getEcomRateCommodity, getecomblvgmcontainers, getecombookingcargo
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSICharges -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSICharges`
 Signature: `List getSICharges(String sino)`
 Module: shipping-instruction
@@ -1226,7 +1226,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSICustomerInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSICustomerInfo`
 Signature: `List getSICustomerInfo(String columnName, String constraints, String columnValue, String custCode)`
 Module: shipping-instruction
@@ -1285,7 +1285,7 @@ Edges: getecomBookingCustomerSearch
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSIDeclinedRemarks -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSIDeclinedRemarks`
 Signature: `String getSIDeclinedRemarks(String siNo)`
 Module: shipping-instruction
@@ -1334,7 +1334,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSIMasterDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSIMasterDetails`
 Signature: `SIPartiesVO getSIMasterDetails(String siNo)`
 Module: shipping-instruction
@@ -1400,7 +1400,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSIMultifilingCustomerInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSIMultifilingCustomerInfo`
 Signature: `List getSIMultifilingCustomerInfo(String custCode, String custTypeConfig)`
 Module: shipping-instruction
@@ -1458,7 +1458,7 @@ Edges: getEcomsiMultiFilingCustSearch
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getSISummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getSISummary`
 Signature: `ArrayList getSISummary(String strUserId, String custTypeConfig, String v1DataEnableStatus,
             String SICreForCnfrmBk)`
@@ -1522,7 +1522,7 @@ Edges: getecombookingsisummary
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getStateCode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getStateCode`
 Signature: `String getStateCode(String state, String countrycode, String book_no)`
 Module: shipping-instruction
@@ -1579,7 +1579,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getTareWtForCntr -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getTareWtForCntr`
 Signature: `String getTareWtForCntr(String cntrNo, String eqpSize, String nor, String soc)`
 Module: shipping-instruction
@@ -1638,7 +1638,7 @@ Edges: getEcomTareWeightForSI, getEcomTarewtFromEqp, getecomeqpsizemapping
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.getThirdPartyLocation -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.getThirdPartyLocation`
 Signature: `List getThirdPartyLocation(String book_no)`
 Module: shipping-instruction
@@ -1700,7 +1700,7 @@ Edges: getEcomThirdPartyLocation, getecombookingdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.init -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.init`
 Signature: `void init()`
 Module: shipping-instruction
@@ -1719,7 +1719,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.saveSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.saveSI`
 Signature: `String saveSI(int sicount, String bookno, String custcode, String login_name)`
 Module: shipping-instruction
@@ -1786,7 +1786,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.SaveToLog -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.SaveToLog`
 Signature: `void SaveToLog(String username, String module, String activity, String remarks, String referenceno,
             String compcode)`
@@ -1833,7 +1833,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.saveToSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.saveToSI`
 Signature: `ReturnVO saveToSI(String bookno, String custcode, String bookinguserid,
             Map<SIMasterVO, SIConatainerValueVO> cntMapObj, HashMap hm, SIPartiesVO partiesVO, String savetype,
@@ -1897,7 +1897,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomShippingInstructionBean.setConstraints -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomShippingInstructionBean.setConstraints`
 Signature: `String setConstraints(String columnName, String con, String Val)`
 Module: shipping-instruction
@@ -1937,7 +1937,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.cancelSubmittedV1SI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.cancelSubmittedV1SI`
 Signature: `String cancelSubmittedV1SI(String siNo, String bookNo)`
 Module: shipping-instruction
@@ -2009,7 +2009,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.checkV1BLStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.checkV1BLStatus`
 Signature: `String checkV1BLStatus(String bookNo)`
 Module: shipping-instruction
@@ -2059,7 +2059,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.fetchPortDetForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.fetchPortDetForSI`
 Signature: `HashMap fetchPortDetForSI(String bookno)`
 Module: shipping-instruction
@@ -2115,7 +2115,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.fetchV1BookingDetForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.fetchV1BookingDetForSI`
 Signature: `HashMap fetchV1BookingDetForSI(String bookno)`
 Module: shipping-instruction
@@ -2172,7 +2172,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.fetchV1ContainerDetailForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.fetchV1ContainerDetailForSI`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchV1ContainerDetailForSI(String bookno)`
 Module: shipping-instruction
@@ -2235,7 +2235,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.getV1SICustomerInfo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.getV1SICustomerInfo`
 Signature: `List getV1SICustomerInfo(String columnName, String constraints, String columnValue, String custCode)`
 Module: shipping-instruction
@@ -2298,7 +2298,7 @@ Edges: usp_siCustomerSearch
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.saveToSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.saveToSI`
 Signature: `ReturnVO saveToSI(String bookno, String custcode, String bookinguserid, Map<SIMasterVO, SIConatainerValueVO> cntMapObj, HashMap hm, SIPartiesVO partiesVO, String savetype, String sino, ArrayList voidCargoObj, ArrayList)`
 Module: shipping-instruction
@@ -2352,7 +2352,7 @@ Module: shipping-instruction
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1SIBean.setConstraints -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1SIBean.setConstraints`
 Signature: `String setConstraints(String columnName, String con, String Val)`
 Module: shipping-instruction

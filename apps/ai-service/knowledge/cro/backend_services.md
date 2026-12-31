@@ -7,7 +7,7 @@
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getAccountSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getAccountSummary`
 Signature: `Map<String, List> getAccountSummary(String strType, String custCode,
             String fromDate, String toDate,
@@ -77,7 +77,7 @@ Edges: getEcomCustomerStatementView
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getAccountSummaryfromcuststmtsp -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getAccountSummaryfromcuststmtsp`
 Signature: `Map<String, List> getAccountSummaryfromcuststmtsp(String strType, String custCode, String fromDate, String toDate, String option, String carrierCode)`
 Module: cro
@@ -130,7 +130,7 @@ Module: cro
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getARNSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getARNSummary`
 Signature: `List<ARNSummaryVO> getARNSummary(String custCode, String fromDate, String toDate)`
 Module: cro
@@ -164,7 +164,7 @@ Edges: getEcomARNSummaryDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getCreditCustomerStatementDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getCreditCustomerStatementDetails`
 Signature: `Map<String, List> getCreditCustomerStatementDetails(String ondate, String custCode, String carriercode)`
 Module: cro
@@ -219,7 +219,7 @@ Edges: getEcomCustStmtNew
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getCRODetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getCRODetails`
 Signature: `List<CROSummaryVO> getCRODetails(String bookNo, String releaseNo, String eqpType)`
 Module: cro
@@ -256,7 +256,7 @@ Edges: getEcomCROBKGDetails, getEcomCRODetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getCROSummaryDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getCROSummaryDetails`
 Signature: `List<CROSummaryVO> getCROSummaryDetails(String custCode, String fromDate, String toDate, String bookNo, String releaseNo)`
 Module: cro
@@ -297,7 +297,7 @@ Edges: getEcomCROSummaryDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getDOSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getDOSummary`
 Signature: `List<DOSummaryVO> getDOSummary(String custCode, String fromDate, String toDate)`
 Module: cro
@@ -330,7 +330,7 @@ Edges: getEcomDOSummaryDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getInvoiceDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getInvoiceDetails`
 Signature: `Map<String, List> getInvoiceDetails(String strType, String custCode,
             String fromDate, String toDate,
@@ -380,7 +380,7 @@ Edges: getEcomCustomerStatementView
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getInvoiceDetailsfromcuststmtsp -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getInvoiceDetailsfromcuststmtsp`
 Signature: `Map<String, List> getInvoiceDetailsfromcuststmtsp(String strType, String custCode, String fromDate, String toDate, String option, String carrierCode)`
 Module: cro
@@ -438,7 +438,7 @@ Module: cro
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getNewAccountSummaryFromCCR -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getNewAccountSummaryFromCCR`
 Signature: `Map<String, List> getNewAccountSummaryFromCCR(String fromDate, String custCode, String carrierCode)`
 Module: cro
@@ -493,7 +493,7 @@ Edges: getEcomCustStmtNew
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getOutstandingDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getOutstandingDetails`
 Signature: `Map<String, List> getOutstandingDetails(String strType, String custCode,
             String fromDate, String toDate,
@@ -562,7 +562,7 @@ Edges: getEcomCustomerStatementView
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getOutstandingDetailsfromcuststmtsp -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getOutstandingDetailsfromcuststmtsp`
 Signature: `Map<String, List> getOutstandingDetailsfromcuststmtsp(String strType, String custCode, String fromDate, String toDate, String option, String carrierCode)`
 Module: cro
@@ -617,7 +617,7 @@ Module: cro
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getPaymentDetials -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getPaymentDetials`
 Signature: `Map<String, List> getPaymentDetials(String strType, String custCode,
             String fromDate, String toDate,
@@ -687,7 +687,7 @@ Edges: getEcomCustomerStatementView
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getPaymentDetialsfromcuststmtsp -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getPaymentDetialsfromcuststmtsp`
 Signature: `Map<String, List> getPaymentDetialsfromcuststmtsp(String strType, String custCode, String fromDate, String toDate, String option, String carrierCode)`
 Module: cro
@@ -742,7 +742,7 @@ Module: cro
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getpaymentHistoryDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getpaymentHistoryDetails`
 Signature: `List<PaymentHistoryVO> getpaymentHistoryDetails(String custCode, String fromDate, String toDate, String bookNo, String paymentHistoryCompCode)`
 Module: cro
@@ -791,7 +791,7 @@ Edges: getEcomPaymentHistory
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getRateContract -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getRateContract`
 Signature: `Map getRateContract(String shipmentDate, String custCode, String pol, String pod, String eqpType, String commodity)`
 Module: cro
@@ -859,7 +859,7 @@ Edges: getEcomRateContract
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getRateContractQuote -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getRateContractQuote`
 Signature: `Map getRateContractQuote(String shipmentdate, String custcode, String pol, String pod, String eqpType, String commodity)`
 Module: cro
@@ -926,7 +926,7 @@ Edges: getEcomRateContractQuote
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getSurchargeSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getSurchargeSummary`
 Signature: `List<SurchargeSummaryVO> getSurchargeSummary(String loadPort, String dischargePort, String eqpType, String shipmentDate)`
 Module: cro
@@ -999,7 +999,7 @@ Edges: getEcomBBLCLSurchargeDetails, getEcomSurchargeDetails, getEcomSurchargeEq
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getSurchargeSummaryNew -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getSurchargeSummaryNew`
 Signature: `List<SurchargeSummaryVO> getSurchargeSummaryNew(String loadPort, String dischargePort, String eqpType, String shipmentDate)`
 Module: cro
@@ -1075,7 +1075,7 @@ Edges: getEcomSurchargeEqpType, getecomsurchargefromflat1new
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.getTarriffSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.getTarriffSummary`
 Signature: `List<TariffSummaryVO> getTarriffSummary(String origin, String delivery, String commoditycode, String eqpType, String shipmentDate, String carriercode, String ratesplugin, String showExternalRateTotalAmount, String checkRouting)`
 Module: cro
@@ -1139,7 +1139,7 @@ Edges: getEcomBBLCLTariffDetComEqp, getEcomBBLCLTariffDetComEqp_RR, getEcomRateT
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.init -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.init`
 Signature: `void init()`
 Module: cro
@@ -1155,7 +1155,7 @@ Module: cro
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomPhase2Bean.updateDOStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomPhase2Bean.updateDOStatus`
 Signature: `DOStatusUpdateVO updateDOStatus(String delOrdNo)`
 Module: cro

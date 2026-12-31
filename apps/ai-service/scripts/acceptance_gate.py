@@ -28,22 +28,33 @@ MODULE_GOLD: dict[str, list[tuple[str, str]]] = {
         ("usp_getecombookingsummary", "usp_getecombookingsummary"),
         ("EcomBookingBean", "EcomBookingBean"),
         ("NewBooking.do", "NewBooking"),
+        ("amend booking EcomAmendmentBookingBean", "Amendment"),
+        ("how to cancel a booking", "cancel"),
+        ("booking haulage insurance Cargo Protect", "insurance"),
     ],
     "cro": [
         ("CRO summary getCROSummaryDetails", "CRO"),
         ("getecomcrodetails", "getecomcro"),
+        ("print CRO CroServiceejb Jasper", "print"),
+        ("CRODetails getecomcrobkgdetails", "cro"),
     ],
     "shipping-instruction": [
         ("shipping instruction usp_ecomSISummaryNew", "SI"),
         ("EcomShippingInstructionBean", "ShippingInstruction"),
+        ("SubmitSI saveToSI", "SI"),
+        ("how to create shipping instruction", "shipping"),
     ],
     "bl": [
         ("bill of lading getBLSummary", "BL"),
         ("getecomblsummarynew", "getecombl"),
+        ("SubmitBL EcomBLBean saveToBL", "BL"),
+        ("BL batch print BLbatchPrint", "print"),
     ],
     "vgm": [
         ("VGM verified gross mass", "VGM"),
         ("EcomVGMBean", "VGM"),
+        ("EcomVGMVDSService submit VGM cut-off", "VGM"),
+        ("how to submit VGM weighing method", "VGM"),
     ],
     "schedules": [
         ("schedules byport sailing", "schedule"),

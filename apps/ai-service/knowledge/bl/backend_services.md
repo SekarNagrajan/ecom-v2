@@ -7,7 +7,7 @@
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.acceptBLByUser -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.acceptBLByUser`
 Signature: `ReturnVO acceptBLByUser(String blNo, String agencycode)`
 Module: bl
@@ -75,7 +75,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.AgencySigmature -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.AgencySigmature`
 Signature: `String AgencySigmature(String agency_code)`
 Module: bl
@@ -116,7 +116,7 @@ Edges: getecomoblsignature
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.cancelSubmittedBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.cancelSubmittedBL`
 Signature: `String cancelSubmittedBL(String siNo)`
 Module: bl
@@ -194,7 +194,7 @@ Edges: getEcomEDIDocstatus
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.checkbloperationdetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.checkbloperationdetails`
 Signature: `String checkbloperationdetails(String bl_no)`
 Module: bl
@@ -234,7 +234,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchAddremarks -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchAddremarks`
 Signature: `HashMap fetchAddremarks(String blno, String type)`
 Module: bl
@@ -283,7 +283,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchBookingCustForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchBookingCustForSI`
 Signature: `HashMap fetchBookingCustForSI(String blno)`
 Module: bl
@@ -347,7 +347,7 @@ Edges: getecomblcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchBookingDetForMCN -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchBookingDetForMCN`
 Signature: `HashMap fetchBookingDetForMCN(String fcnno)`
 Module: bl
@@ -412,7 +412,7 @@ Edges: getecomfcncust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchBookingDetForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchBookingDetForSI`
 Signature: `HashMap fetchBookingDetForSI(String blno)`
 Module: bl
@@ -477,7 +477,7 @@ Edges: getecomblcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchMCNContainerDetailForDraft -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchMCNContainerDetailForDraft`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchMCNContainerDetailForDraft(String fcnno)`
 Module: bl
@@ -538,7 +538,7 @@ Edges: getecomfcncargodetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchPortDetForBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchPortDetForBL`
 Signature: `HashMap fetchPortDetForBL(String blNum)`
 Module: bl
@@ -593,7 +593,7 @@ Edges: getecomportdetforbl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchPortDetForMCN -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchPortDetForMCN`
 Signature: `HashMap fetchPortDetForMCN(String fcnno)`
 Module: bl
@@ -654,7 +654,7 @@ Edges: getecomportdetformcn
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchSIContainerDetail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchSIContainerDetail`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchSIContainerDetail(String blno, String sino)`
 Module: bl
@@ -716,7 +716,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchSIContainerDetailForDraft -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchSIContainerDetailForDraft`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchSIContainerDetailForDraft(String blno)`
 Module: bl
@@ -777,7 +777,7 @@ Edges: getecomblcargodetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchSICustDetail -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchSICustDetail`
 Signature: `HashMap fetchSICustDetail(String bookno, String sino)`
 Module: bl
@@ -851,7 +851,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetchSICustomerDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetchSICustomerDetails`
 Signature: `HashMap fetchSICustomerDetails(String bookno, String sino)`
 Module: bl
@@ -909,7 +909,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.fetForBLENSFiling -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.fetForBLENSFiling`
 Signature: `String fetForBLENSFiling(String blNum)`
 Module: bl
@@ -940,7 +940,7 @@ Edges: getecomportdetforbl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLAPCustomer -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLAPCustomer`
 Signature: `String getBLAPCustomer(String blno)`
 Module: bl
@@ -971,7 +971,7 @@ Edges: getecomblcust
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBlCgargeSummaryList -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBlCgargeSummaryList`
 Signature: `List<BLChargeVo> getBlCgargeSummaryList(String blno)`
 Module: bl
@@ -1031,7 +1031,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBlCgargeSummaryView -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBlCgargeSummaryView`
 Signature: `List<BLChargeVo> getBlCgargeSummaryView(String blno)`
 Module: bl
@@ -1078,7 +1078,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLCharges -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLCharges`
 Signature: `List getBLCharges(String blno)`
 Module: bl
@@ -1122,7 +1122,7 @@ Edges: getEcomBLCharges
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLENSTabDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLENSTabDetails`
 Signature: `ENSDeclarantVo getBLENSTabDetails(String blno)`
 Module: bl
@@ -1168,7 +1168,7 @@ Edges: getEcomBLICSnew
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLMasterDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLMasterDetails`
 Signature: `SIPartiesVO getBLMasterDetails(String blno)`
 Module: bl
@@ -1209,7 +1209,7 @@ Edges: getecomblheader
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBlReference -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBlReference`
 Signature: `Map getBlReference(String blno)`
 Module: bl
@@ -1249,7 +1249,7 @@ Edges: getEcomBlReference
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLServiceIsSignature -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLServiceIsSignature`
 Signature: `boolean getBLServiceIsSignature(String agencycode)`
 Module: bl
@@ -1286,7 +1286,7 @@ Edges: getEcomBkgAgencyConfig, getEcomBkgConfigDetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBlSignatureStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBlSignatureStatus`
 Signature: `String getBlSignatureStatus(String blno, String signature, String Shipmentstatus)`
 Module: bl
@@ -1341,7 +1341,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLStatus`
 Signature: `Map<String, String> getBLStatus(String blno)`
 Module: bl
@@ -1381,7 +1381,7 @@ Edges: getecomstatusfrombl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLSummary`
 Signature: `List<OBLPrintVo> getBLSummary(String Custid, String custTypeConfig, String v1DataEnableStatus,
             String blbatchPrint)`
@@ -1450,7 +1450,7 @@ Edges: getecomblsummarynew
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getBLVersionNumber -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getBLVersionNumber`
 Signature: `String getBLVersionNumber(String blno)`
 Module: bl
@@ -1496,7 +1496,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getisvoyage -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getisvoyage`
 Signature: `String getisvoyage(String blno)`
 Module: bl
@@ -1548,7 +1548,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getMailContent -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getMailContent`
 Signature: `MailFormatVO getMailContent(String module, String criteria, String usertype)`
 Module: bl
@@ -1609,7 +1609,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getMCNMasterDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getMCNMasterDetails`
 Signature: `SIPartiesVO getMCNMasterDetails(String fcnno)`
 Module: bl
@@ -1650,7 +1650,7 @@ Edges: getecomfcnheader
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getMCNReference -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getMCNReference`
 Signature: `Map getMCNReference(String fcnno)`
 Module: bl
@@ -1689,7 +1689,7 @@ Edges: getEcomFCNReference
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getMCNStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getMCNStatus`
 Signature: `String getMCNStatus(String fcnno)`
 Module: bl
@@ -1728,7 +1728,7 @@ Edges: getEcomMCNStatus
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getMCNSummary -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getMCNSummary`
 Signature: `List<OBLPrintVo> getMCNSummary(String Custid, String custTypeConfig, String v1DataEnableStatus)`
 Module: bl
@@ -1796,7 +1796,7 @@ Edges: getecommcnsummarynew
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getSICgargeSummaryList -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getSICgargeSummaryList`
 Signature: `List<BLChargeVo> getSICgargeSummaryList(String bookno)`
 Module: bl
@@ -1857,7 +1857,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.getStateCode -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.getStateCode`
 Signature: `String getStateCode(String state, String countrycode, String book_no)`
 Module: bl
@@ -1914,7 +1914,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.init -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.init`
 Signature: `void init()`
 Module: bl
@@ -1936,7 +1936,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.isLoadConfirmed -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.isLoadConfirmed`
 Signature: `Hashtable isLoadConfirmed(String bookno)`
 Module: bl
@@ -1984,7 +1984,7 @@ Edges: USP_ISLOADCONFIRMED
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.saveToBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.saveToBL`
 Signature: `ReturnVO saveToBL(String bookno, String custcode, String bookinguserid,
             Map<SIMasterVO, SIConatainerValueVO> cntMapObj, HashMap hm, SIPartiesVO partiesVO, String savetype,
@@ -2050,7 +2050,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.SaveToLog -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.SaveToLog`
 Signature: `void SaveToLog(String username, String module, String activity, String remarks, String referenceno,
             String compcode)`
@@ -2089,7 +2089,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomBLBean.UpdateBLStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomBLBean.UpdateBLStatus`
 Signature: `String UpdateBLStatus(String blno, String type, String usercode)`
 Module: bl
@@ -2166,7 +2166,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.cancelSubmittedV1BL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.cancelSubmittedV1BL`
 Signature: `String cancelSubmittedV1BL(String siNo)`
 Module: bl
@@ -2221,7 +2221,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.fetchContainerDetailForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.fetchContainerDetailForSI`
 Signature: `Map<SIMasterVO, SIConatainerValueVO> fetchContainerDetailForSI(String bookno)`
 Module: bl
@@ -2283,7 +2283,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.fetchV1BLDetForSI -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.fetchV1BLDetForSI`
 Signature: `HashMap fetchV1BLDetForSI(String bookno)`
 Module: bl
@@ -2344,7 +2344,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.fetchV1PortDetForBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.fetchV1PortDetForBL`
 Signature: `HashMap fetchV1PortDetForBL(String bookno)`
 Module: bl
@@ -2413,7 +2413,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.getV1BLAgencySigmature -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.getV1BLAgencySigmature`
 Signature: `String getV1BLAgencySigmature(String agency_code, String bookno, String shipstatus)`
 Module: bl
@@ -2483,7 +2483,7 @@ Edges: USP_ISLOADCONFIRMED
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.getV1BLMasterDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.getV1BLMasterDetails`
 Signature: `SIPartiesVO getV1BLMasterDetails(String blno)`
 Module: bl
@@ -2540,7 +2540,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.updateV1BLStatus -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.updateV1BLStatus`
 Signature: `String updateV1BLStatus(String blno, String type, String usercode)`
 Module: bl
@@ -2617,7 +2617,7 @@ Module: bl
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1BLBean.v1SaveToBL -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1BLBean.v1SaveToBL`
 Signature: `ReturnVO v1SaveToBL(String bookno, String custcode, String bookinguserid, Map<SIMasterVO, SIConatainerValueVO> cntMapObj, HashMap hm, SIPartiesVO partiesVO, String savetype, String sino, ArrayList voidCargoObj, ArrayList)`
 Module: bl

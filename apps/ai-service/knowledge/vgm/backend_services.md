@@ -7,7 +7,7 @@
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.checkDuplicateContainers -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.checkDuplicateContainers`
 Signature: `String checkDuplicateContainers(List<String> containerList, String refNo, String type)`
 Module: vgm
@@ -87,7 +87,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.checkLoadConfirm -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.checkLoadConfirm`
 Signature: `String checkLoadConfirm(String bookNo, String blNo, String submissionType, String custCode)`
 Module: vgm
@@ -166,7 +166,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.getBCCMailidForAgency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.getBCCMailidForAgency`
 Signature: `Map<String, String> getBCCMailidForAgency(String agencyCode, String originLocation)`
 Module: vgm
@@ -236,7 +236,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.getBookingVersion -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.getBookingVersion`
 Signature: `String getBookingVersion(String type, String referenceNo)`
 Module: vgm
@@ -285,7 +285,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.getTareWeight -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.getTareWeight`
 Signature: `String getTareWeight(String containerNo)`
 Module: vgm
@@ -337,7 +337,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.getVGMDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.getVGMDetails`
 Signature: `VGMCommonVO getVGMDetails(String referenceNo, String type)`
 Module: vgm
@@ -406,7 +406,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomV1VGMBean.saveVGMDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomV1VGMBean.saveVGMDetails`
 Signature: `String saveVGMDetails(VGMCommonVO vgmVO)`
 Module: vgm
@@ -477,7 +477,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.check -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.check`
 Signature: `void check()`
 Module: vgm
@@ -493,7 +493,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.checkDuplicateContainers -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.checkDuplicateContainers`
 Signature: `String checkDuplicateContainers(List<String> containerList, String refNo, String type, Map<String, String> eqpTypeMap)`
 Module: vgm
@@ -567,7 +567,7 @@ Edges: getecomvalidcontainer
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.checkLoadConfirm -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.checkLoadConfirm`
 Signature: `String checkLoadConfirm(String bookNo, String blNo, String submissionType, String custCode)`
 Module: vgm
@@ -636,7 +636,7 @@ Edges: getecomvgmbkgnocheck, getecomvgmblnocheck
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.checkVGMContainerNo -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.checkVGMContainerNo`
 Signature: `String checkVGMContainerNo(String containerNo, String eqpType)`
 Module: vgm
@@ -666,7 +666,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.getAgencyMailForVGM -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.getAgencyMailForVGM`
 Signature: `String getAgencyMailForVGM(String agencycode)`
 Module: vgm
@@ -705,7 +705,7 @@ Edges: getEcomVGMAgencyMail
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.getBCCMailidForAgency -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.getBCCMailidForAgency`
 Signature: `Map<String, String> getBCCMailidForAgency(String agencyCode, String originLocation)`
 Module: vgm
@@ -772,7 +772,7 @@ Edges: getecomvgmagencymail, getecomvgmoriginagency
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.getTareWeight -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.getTareWeight`
 Signature: `String getTareWeight(String containerNo, String eqpType)`
 Module: vgm
@@ -810,7 +810,7 @@ Edges: getEcomTarewt
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.getVGMDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.getVGMDetails`
 Signature: `VGMCommonVO getVGMDetails(String referenceNo, String type)`
 Module: vgm
@@ -878,7 +878,7 @@ Edges: getecomblvgmviewdets, getecomvgmoprbkglist, getecomvgmviewdetails
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.inti -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.inti`
 Signature: `void inti()`
 Module: vgm
@@ -894,7 +894,7 @@ Module: vgm
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.saveVGMDetails -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.saveVGMDetails`
 Signature: `String saveVGMDetails(VGMCommonVO vgmVO)`
 Module: vgm
@@ -964,7 +964,7 @@ Edges: getecomlrpvgmversion
 <!-- artifact_type: ejb_method -->
 <!-- repo: e-comOnline-EJBModule_New -->
 <!-- symbol: EcomVGMBean.togetTareWtForCntr -->
-<!-- commit_sha: e844985e0effdfddd68b9b023fecf9b6f57e773a -->
+<!-- commit_sha: unknown -->
 EJB `EcomVGMBean.togetTareWtForCntr`
 Signature: `String togetTareWtForCntr(String cntrNo, String eqpSize, String nor, String soc)`
 Module: vgm

@@ -123,16 +123,27 @@ class VectorIndex:
 
         for i in range(0, len(changed), batch):
             part = changed[i : i + batch]
+            # Embed child_text when present (parent-child indexing).
+            docs = [
+                (c.get("child_text") or c["text"])[:3000]
+                for c in part
+            ]
             self._collection.upsert(
                 ids=[c["id"] for c in part],
-                documents=[c["text"][:3000] for c in part],
+                documents=docs,
                 metadatas=[
                     {
                         "module": c["module"],
+                        "namespace": c.get("namespace", "portal"),
                         "source": c.get("source", ""),
                         "heading": c.get("heading", ""),
                         "kind": c.get("kind", ""),
                         "hash": c.get("hash", ""),
+                        "artifact_type": c.get("artifact_type", ""),
+                        "repo": c.get("repo", ""),
+                        "symbol": c.get("symbol", ""),
+                        "commit_sha": c.get("commit_sha", ""),
+                        "env": c.get("env", "prod"),
                     }
                     for c in part
                 ],
@@ -169,13 +180,16 @@ class VectorIndex:
         return len(stale)
 
     def search(
-        self, query: str, module: str | None = None, k: int = 6
+        self,
+        query: str,
+        module: str | None = None,
+        k: int = 6,
+        *,
+        namespace: str | None = None,
     ) -> list[dict[str, Any]]:
         if self._collection is None or not query.strip():
             return []
-        where = (
-            {"module": {"$in": [module, "_shared"]}} if module else None
-        )
+        where = self._where_filter(module=module, namespace=namespace)
         try:
             res = self._collection.query(
                 query_texts=[query], n_results=k, where=where
@@ -192,10 +206,29 @@ class VectorIndex:
                 {
                     "id": cid,
                     "module": (meta or {}).get("module", ""),
+                    "namespace": (meta or {}).get("namespace", "portal"),
                     "source": (meta or {}).get("source", ""),
                     "heading": (meta or {}).get("heading", ""),
                     "kind": (meta or {}).get("kind", ""),
+                    "symbol": (meta or {}).get("symbol", ""),
                     "text": (doc or "")[:1500],
                 }
             )
         return out
+
+    @staticmethod
+    def _where_filter(
+        *, module: str | None, namespace: str | None
+    ) -> dict[str, Any] | None:
+        clauses: list[dict[str, Any]] = []
+        if module:
+            clauses.append(
+                {"module": {"$in": [module, "_shared", "sys_architecture", "portal"]}}
+            )
+        if namespace:
+            clauses.append({"namespace": namespace})
+        if not clauses:
+            return None
+        if len(clauses) == 1:
+            return clauses[0]
+        return {"$and": clauses}

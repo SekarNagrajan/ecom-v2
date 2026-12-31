@@ -115,43 +115,64 @@ Root `vercel.json` rewrites `/api/assistant/*` to `https://ecom-v2-ai-service.on
 
 ## Knowledge base and RAG
 
-Retrieval behind the `search_portal_guide` tool is **hybrid**: BM25
-(`app/knowledge/index.py`) fused with a persistent ChromaDB vector index
-(`app/knowledge/vector.py`, local ONNX MiniLM embeddings — no external API)
-via reciprocal rank fusion (`app/knowledge/retriever.py`). If the vector
-store is missing the service degrades to BM25 only.
+Retrieval behind the `search_portal_guide` tool is **Metadata-Scoped Hybrid
+RAG**: BM25 + Chroma dense vectors (local ONNX MiniLM) fused with RRF, plus a
+TRACEABILITY **dependency map** for exact symbol hits (`usp_*`, `.do`, EJB
+methods). Query routing infers module / namespace preferences; parent-child
+chunks embed compact summaries and hydrate full bodies on hit.
+
+Namespaces: `sys_architecture`, `contracts`, `db_procedures`,
+`backend_services`, `frontend_modules`, `runbooks`.
 
 ### What gets indexed
 
-Two kinds of generated document per module, plus the hand-written `howto.md`:
+- Hand-written `howto.md` / `glossary.md` / `sys_architecture/architecture.md`
+- V2 mock digests (`mock-data.md`, `portal-reference.md`) from
+  `scripts/ingest_ecom_mocks.py`
+- **Production** Knowledge Cards from Documentation + EJB + Web
+  (`scripts/ingest_production.py`) emitted as
+  `knowledge/<module>/{sys_architecture,contracts,db_procedures,...}.md`
 
-- **`mock-data.md`** — field/record digests of the fixture tables.
-- **`portal-reference.md`** — the *prose* the fixtures hide, extracted by
-  `app/knowledge/prose.py`: portal behaviour descriptions
-  (`configuration.json`, `settings.json`), the **status-code decoder**
-  (`statusDescriptions.json` — without it every stored status letter is
-  opaque), the notification catalogue, the 24 workflow emails
-  ("what happens when X"), and the Terms & Conditions policy
-  (`EcomContent.json`, HTML-stripped and chunked).
-
-Junk rows are denylisted (`JUNK_FIXTURES`): a Java stack trace in
-`advisories`, SQL error text in `insertmisexpreport_dup`, and `notices`
-rows that are PDF pointers with no retrievable text.
-
-Pipeline (rerun after any knowledge or mock change):
+### Production deep-training pipeline
 
 ```bash
-# 1. Ingest the E-com v2 portal mock layer → knowledge/<module>/mock-data.md
-uv run python -I scripts/ingest_ecom_mocks.py \
-  --src ../ecom-portal/src/mocks
+DOCS=/path/to/LRPP-6352_Deepthy/Documentation
+EJB=/path/to/e-comOnline-EJBModule_New
+WEB=/path/to/e-comOnlineWeb_New
 
-# 2. Build ("train") the vector index → var/vector-db
+# Freeze commit SHAs
+uv run python scripts/freeze_source_manifest.py --docs "$DOCS" --ejb "$EJB" --web "$WEB"
+
+# Architecture baseline then full (or --modules booking,cro)
+uv run python scripts/ingest_production.py --docs "$DOCS" --ejb "$EJB" --web "$WEB"
+
+# Acceptance gates
+uv run python scripts/acceptance_gate.py --architecture
+uv run python scripts/acceptance_gate.py --module booking
+
+# Per-module loop (stops on gate failure)
+uv run python scripts/train_module.py --module booking --docs "$DOCS" --ejb "$EJB" --web "$WEB"
+# uv run python scripts/train_module.py --all-ordered --docs "$DOCS" --ejb "$EJB" --web "$WEB"
+
+# Vector index ("train")
+uv sync --extra vector
+uv run python scripts/build_vector_index.py --force
+
+# CI drift / reindex
+uv run python scripts/ci/reindex_changed.py --force
+uv run python scripts/ci/reindex_changed.py --check-drift --docs "$DOCS" --ejb "$EJB" --web "$WEB"
+```
+
+Also still supported:
+
+```bash
+uv run python -I scripts/ingest_ecom_mocks.py --src ../ecom-portal/src/mocks
 uv run python scripts/build_vector_index.py
 ```
 
 Config: `RAG_VECTOR_ENABLED` (default true), `VECTOR_DB_PATH`
-(default `var/vector-db`). `var/` is git-ignored; build the index per
-environment (the Docker image can run the build script at release time).
+(default `var/vector-db`). `var/` is git-ignored; Docker bakes the index at
+image build when the `vector` extra is installed.
 
 ## Model providers (including free tiers)
 

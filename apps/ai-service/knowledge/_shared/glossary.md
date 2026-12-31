@@ -32,3 +32,24 @@ When the assistant mentions a screen it may append `[[cite:/app/route|Title]]`. 
 
 ## Verified vs suggested
 Answers that come from this guide are verified portal instructions. Anything marked as a suggestion or example may be AI-generated and should be checked on the live screen.
+
+## EJBLookUp
+JNDI helper in the web tier that resolves `@Stateless` Remote beans (`java:global/e-comOnline-EJBModule_New/...`).
+
+## VDS
+Named data operations (`@VDS`) invoked via `VDSInvoker` inside EJB beans — the Online query abstraction over SQL Server.
+
+## GeneralConf / globalconfigproduct
+Runtime configuration table and cache. Client-specific keys gate menus, validations, mail, and dual V1 paths.
+
+## Menu codes
+Short entitlement codes such as `BKG`, `SHI`, `CRO`, `BOL`, `VGM`, `ARN`, `DEO`, `INV`. Enforced by `MenuAccess`.
+
+## Phase2
+Shared EJB (`EcomPhase2Bean`) and JSP folder covering CRO, Arrival Notice, Delivery Order, Invoice, Customer Statement, and some tariff screens.
+
+## usp_
+SQL Server stored procedure prefix used heavily by Online beans (for example `usp_getecombookingsummary`, `usp_ecomSISummaryNew`).
+
+## V1 dual path
+When `V1DATAENABLESTATUS` is on, selected modules also call `net.ecom.v1.cntlbean.*` beans alongside AppTier.

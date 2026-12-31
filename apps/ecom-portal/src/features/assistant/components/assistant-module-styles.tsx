@@ -162,13 +162,19 @@ export function AssistantModuleStyles() {
         transform: scale(0.6);
       }
 
-      .assistant-display-mode-menu__row {
+      .assistant-display-mode-menu__row,
+      .assistant-mode-menu__row {
         display: inline-flex;
         align-items: center;
         justify-content: space-between;
         gap: ${token.marginMD}px;
         width: 100%;
-        min-width: 140px;
+        min-width: 160px;
+        white-space: nowrap;
+      }
+      .assistant-mode-menu .ant-dropdown-menu-item-icon {
+        display: inline-flex;
+        align-items: center;
       }
       .assistant-window__header {
         flex: none;
@@ -259,7 +265,9 @@ export function AssistantModuleStyles() {
       }
       .assistant-panel-header__extra {
         display: flex;
+        flex-wrap: nowrap;
         align-items: center;
+        flex: none;
         gap: ${token.marginXXS}px;
         flex: none;
         flex-wrap: nowrap;

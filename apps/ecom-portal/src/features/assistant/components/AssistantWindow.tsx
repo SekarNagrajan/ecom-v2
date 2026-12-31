@@ -13,6 +13,7 @@ import { useAssistantStore } from "../store/assistant.store";
 import { AssistantDisplayModeMenu } from "./AssistantDisplayModeMenu";
 import { AssistantFab } from "./AssistantFab";
 import { AssistantHistory } from "./AssistantHistory";
+import { AssistantModeMenu } from "./AssistantModeMenu";
 import { AssistantModuleStyles } from "./assistant-module-styles";
 import { AssistantPanelHeader } from "./assistant-panel-header";
 import { Composer } from "./Composer";
@@ -95,6 +96,7 @@ export function AssistantWindow() {
           actingAs={actingAs}
           extra={
             <>
+              <AssistantModeMenu value={c.mode} onChange={c.setMode} />
               <Tooltip title={t("actions.history")}>
                 <AppButton
                   type="text"

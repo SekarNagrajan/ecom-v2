@@ -61,4 +61,11 @@ Enable on the portal build:
 
 - `AUTH_MODE=backend-introspect` / Spring `/api/auth/me`
 - `DATA_SOURCE=api` (`ApiRepository` is still a stub)
-- Vector RAG (`RAG_VECTOR_ENABLED` stays `false` on free tier)
+
+## Vector RAG
+
+`RAG_VECTOR_ENABLED=true` in [`render.yaml`](../../render.yaml). The Docker image
+installs the `vector` extra and bakes Chroma from `knowledge/` at build time.
+If bake fails, the service still starts on BM25. Production deep-training
+scripts live under `apps/ai-service/scripts/ingest_production.py` (see
+`apps/ai-service/README.md`).

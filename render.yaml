@@ -30,7 +30,7 @@ services:
       - key: FIXTURES_PATH
         value: fixtures
       - key: RAG_VECTOR_ENABLED
-        value: "false"
+        value: "true"
       - key: SERVER_ACTIONS_ENABLED
         value: "false"
       - key: RATE_LIMIT_PER_MIN

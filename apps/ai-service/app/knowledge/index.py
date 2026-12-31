@@ -23,6 +23,19 @@ KINDS = frozenset(
 )
 DEFAULT_KIND = "reference"
 
+#: Metadata-scoped namespaces (production Hybrid RAG).
+NAMESPACES = frozenset(
+    {
+        "sys_architecture",
+        "contracts",
+        "db_procedures",
+        "backend_services",
+        "frontend_modules",
+        "runbooks",
+        "portal",  # legacy / unscoped howto content
+    }
+)
+
 #: Default kind by file stem; a section may override it (see `_KIND_MARKER`).
 _STEM_KIND: dict[str, str] = {
     "howto": "howto",
@@ -31,10 +44,37 @@ _STEM_KIND: dict[str, str] = {
     "glossary": "glossary",
     "schema": "schema",
     "portal-reference": "reference",
+    "sys_architecture": "reference",
+    "contracts": "reference",
+    "db_procedures": "reference",
+    "backend_services": "reference",
+    "frontend_modules": "howto",
+    "runbooks": "howto",
+    "architecture": "reference",
+}
+
+#: Default namespace by file stem when no marker is present.
+_STEM_NAMESPACE: dict[str, str] = {
+    "sys_architecture": "sys_architecture",
+    "contracts": "contracts",
+    "db_procedures": "db_procedures",
+    "backend_services": "backend_services",
+    "frontend_modules": "frontend_modules",
+    "runbooks": "runbooks",
+    "architecture": "sys_architecture",
+    "howto": "runbooks",
+    "portal-reference": "contracts",
+    "glossary": "sys_architecture",
+    "schema": "db_procedures",
+    "mock-data": "portal",
 }
 
 #: `<!-- kind: policy -->` on its own line inside a section.
-_KIND_MARKER = re.compile(r"<!--\s*kind:\s*([a-z]+)\s*-->", re.IGNORECASE)
+_KIND_MARKER = re.compile(r"<!--\s*kind:\s*([a-z_]+)\s*-->", re.IGNORECASE)
+_NAMESPACE_MARKER = re.compile(
+    r"<!--\s*namespace:\s*([a-z_]+)\s*-->", re.IGNORECASE
+)
+_PARENT_SPLIT = re.compile(r"\n### Detail\n|\n<!-- parent -->\n")
 
 
 def _tokenize(text: str) -> list[str]:
@@ -71,6 +111,8 @@ class GuideIndex:
             return
         for md in sorted(root.rglob("*.md")):
             module = md.parent.name
+            if module in {"_meta", "node_modules"}:
+                continue
             text = md.read_text(encoding="utf-8")
             source = str(md.relative_to(root))
             sections = text.split("\n## ")
@@ -86,6 +128,16 @@ class GuideIndex:
                     if marker and marker.group(1).lower() in KINDS
                     else _STEM_KIND.get(md.stem, DEFAULT_KIND)
                 )
+                ns_marker = _NAMESPACE_MARKER.search(body)
+                namespace = (
+                    ns_marker.group(1).lower()
+                    if ns_marker and ns_marker.group(1).lower() in NAMESPACES
+                    else _STEM_NAMESPACE.get(md.stem, "portal")
+                )
+                # Parent-child: embed child (pre-Detail); keep parent for hydrate.
+                parts = _PARENT_SPLIT.split(body, maxsplit=1)
+                child_text = parts[0].strip()
+                parent_text = parts[1].strip() if len(parts) > 1 else ""
                 base = INTRO_SLUG if i == 0 else slug(heading)
                 # Repeated headings inside one file get -2, -3, … so ids stay
                 # unique without falling back to a positional index.
@@ -95,11 +147,14 @@ class GuideIndex:
                     {
                         "id": f"{module}:{md.stem}:{key}",
                         "module": module,
+                        "namespace": namespace,
                         "source": source,
                         "heading": heading,
                         "kind": kind,
                         "hash": content_hash(module, source, body),
                         "text": body,
+                        "child_text": child_text,
+                        "parent_text": parent_text,
                     }
                 )
         if not self.chunks:
@@ -125,42 +180,63 @@ class GuideIndex:
         k: int = 4,
         *,
         exclude_kinds: frozenset[str] | set[str] | None = None,
+        namespace: str | None = None,
+        hydrate_parent: bool = True,
     ) -> list[dict]:
         if not self.chunks:
             return []
         blocked = frozenset(exclude_kinds or ())
-        if self._bm25 is not None:
-            scores = self._bm25.get_scores(_tokenize(query))
-            ranked = sorted(zip(scores, self.chunks, strict=True), key=lambda x: -x[0])
+        allowed_modules = (
+            None
+            if module is None
+            else {module, "_shared", "sys_architecture", "portal"}
+        )
+        q_tokens = set(_tokenize(query))
+        hits: list[dict] = []
+        if self._bm25 is not None and q_tokens:
+            scores = self._bm25.get_scores(list(q_tokens))
+            ranked = sorted(
+                zip(scores, self.chunks, strict=True), key=lambda x: -x[0]
+            )
             hits = [
                 c
                 for s, c in ranked
                 if s > 0
-                and (module is None or c["module"] in (module, "_shared"))
+                and (allowed_modules is None or c["module"] in allowed_modules)
                 and c.get("kind", DEFAULT_KIND) not in blocked
+                and (namespace is None or c.get("namespace", "portal") == namespace)
             ]
-        else:
-            q = set(_tokenize(query))
+        # Tiny corpora / rare tokens can yield all-zero BM25 scores — fall back
+        # to lexical overlap so exact symbols still retrieve.
+        if not hits:
             scored: list[tuple[int, dict]] = []
             for c in self.chunks:
-                if module and c["module"] not in (module, "_shared"):
+                if allowed_modules is not None and c["module"] not in allowed_modules:
                     continue
                 if c.get("kind", DEFAULT_KIND) in blocked:
                     continue
-                overlap = len(q & set(_tokenize(c["text"])))
+                if namespace and c.get("namespace", "portal") != namespace:
+                    continue
+                overlap = len(q_tokens & set(_tokenize(c["text"])))
                 if overlap:
                     scored.append((overlap, c))
             hits = [c for _, c in sorted(scored, key=lambda x: -x[0])]
-        return [
-            {
-                "id": c["id"],
-                "module": c["module"],
-                # D7: the originating file, so an answer can say where a
-                # passage came from instead of asserting it unsourced.
-                "source": c.get("source", ""),
-                "heading": c.get("heading", ""),
-                "kind": c.get("kind", DEFAULT_KIND),
-                "text": c["text"][:1500],
-            }
-            for c in hits[:k]
-        ]
+        out = []
+        for c in hits[:k]:
+            text = c.get("child_text") or c["text"]
+            if hydrate_parent and c.get("parent_text"):
+                text = f"{text}\n\n{c['parent_text']}"
+            out.append(
+                {
+                    "id": c["id"],
+                    "module": c["module"],
+                    "namespace": c.get("namespace", "portal"),
+                    # D7: the originating file, so an answer can say where a
+                    # passage came from instead of asserting it unsourced.
+                    "source": c.get("source", ""),
+                    "heading": c.get("heading", ""),
+                    "kind": c.get("kind", DEFAULT_KIND),
+                    "text": text[:1500],
+                }
+            )
+        return out

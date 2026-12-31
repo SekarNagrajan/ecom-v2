@@ -16,6 +16,7 @@ from redis.asyncio import Redis
 from app import __version__
 from app.api import chat, conversations, feedback, health
 from app.config import Settings, get_settings
+from app.knowledge.graph import DependencyMap
 from app.knowledge.index import GuideIndex
 from app.knowledge.retriever import HybridRetriever
 from app.repositories.base import build_repository
@@ -60,7 +61,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 db_path = KNOWLEDGE_ROOT.parent / db_path
             candidate = VectorIndex(db_path)
             vector = candidate if candidate.ready else None
-        app.state.guide = HybridRetriever(bm25, vector)
+        graph_path = KNOWLEDGE_ROOT / "_meta" / "dependency-map.json"
+        if not graph_path.is_file():
+            graph_path = KNOWLEDGE_ROOT.parent / "var" / "dependency-map.json"
+        graph = DependencyMap(graph_path)
+        app.state.guide = HybridRetriever(bm25, vector, graph if graph.ready else None)
+        app.state.dependency_map = graph
 
         fixtures_root = Path(app_settings.fixtures_path)
         if not fixtures_root.is_absolute():
@@ -77,7 +83,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         )
         logger.info(
             "ai-service started version=%s env=%s auth_mode=%s provider=%s "
-            "model=%s guide_chunks=%s vector=%s data_source=%s actions=%s",
+            "model=%s guide_chunks=%s vector=%s graph=%s data_source=%s actions=%s",
             __version__,
             app_settings.env,
             app_settings.auth_mode,
@@ -85,6 +91,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             chat_model,
             len(app.state.guide.chunks),
             "on" if app.state.guide.vector_ready else "off",
+            "on" if app.state.guide.graph_ready else "off",
             app_settings.data_source,
             "server" if app_settings.server_actions_enabled else "browser",
         )

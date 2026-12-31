@@ -1,8 +1,8 @@
 {
- "fingerprint": "260fd058a0276df0de6d3ea57d3226c3b16ecaacb5fc21dc5c943ccfff37bd5e",
- "chunks": 239,
- "upserted": 24,
+ "fingerprint": "7684e4dd6e04133324250331479b654e44d80580faebf8b8bd0542dde75f55bd",
+ "chunks": 4017,
+ "upserted": 0,
  "deleted": 0,
  "embedding_model": "all-MiniLM-L6-v2",
- "built_at": "2026-10-20T17:59:12.022540+00:00"
+ "built_at": "2026-12-31T06:28:52.094783+00:00"
 }

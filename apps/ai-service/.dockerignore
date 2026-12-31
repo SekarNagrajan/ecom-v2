@@ -1,0 +1,14 @@
+.venv
+.env
+.env.*
+!.env.example
+var/
+tests/
+evals/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.git
+CONTRACT.md

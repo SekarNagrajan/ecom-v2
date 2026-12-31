@@ -1,0 +1,106 @@
+# Created by Sekar Nagarajan (2026-12-31)
+# Architecture baseline gate — retrieval evals (no live LLM required).
+# Consumed by scripts/acceptance_gate.py --architecture and tests/test_architecture_rag.py
+#
+# Each case: query must retrieve at least one hit whose text/heading contains expect_any.
+
+cases:
+  - id: arch_stack_struts_ejb
+    query: "What is the production e-com Online stack topology Struts EJB VDS?"
+    expect_any: ["Struts", "EJB", "VDS"]
+
+  - id: arch_ejb_lookup
+    query: "How does EJBLookUp JNDI resolve AppTier beans?"
+    expect_any: ["EJBLookUp", "JNDI"]
+
+  - id: arch_datasources
+    query: "Which datasources does Online use ECOMTXDS ECOMDB?"
+    expect_any: ["ECOMTXDS", "ECOMDB"]
+
+  - id: arch_menu_access
+    query: "How does MenuAccess validate BKG menu entitlements?"
+    expect_any: ["MenuAccess", "BKG"]
+
+  - id: arch_v1_dual
+    query: "What is V1DATAENABLESTATUS dual path?"
+    expect_any: ["V1DATAENABLESTATUS", "V1"]
+
+  - id: arch_booking_owner
+    query: "Which EJB owns Booking module EcomBookingBean?"
+    expect_any: ["EcomBookingBean", "Booking"]
+
+  - id: arch_phase2_owner
+    query: "Which bean owns CRO Invoice Arrival Notice Phase2?"
+    expect_any: ["EcomPhase2Bean", "Phase2"]
+
+  - id: arch_si_owner
+    query: "Shipping Instruction EJB EcomShippingInstructionBean"
+    expect_any: ["Shipping Instruction", "EcomShippingInstructionBean", "SHI"]
+
+  - id: arch_bl_owner
+    query: "Bill of Lading EcomBLBean BOL"
+    expect_any: ["EcomBLBean", "BOL", "Bill of Lading"]
+
+  - id: arch_vgm_owner
+    query: "VGM EcomVGMBean verified gross"
+    expect_any: ["EcomVGMBean", "VGM"]
+
+  - id: arch_carbon_no_ejb
+    query: "Carbon calculator Climatiq no EJB"
+    expect_any: ["Climatiq", "Carbon"]
+
+  - id: arch_config
+    query: "globalconfigproduct GeneralConf client configuration"
+    expect_any: ["globalconfigproduct", "GeneralConf"]
+
+  - id: arch_golden_booking_flow
+    query: "Golden flow Schedule Rate to Booking NewBooking saveToBooking"
+    expect_any: ["NewBooking", "Booking", "saveToBooking"]
+
+  - id: arch_golden_lifecycle
+    query: "Booking to CRO to SI to BL to VGM lifecycle"
+    expect_any: ["CRO", "Shipping Instruction", "VGM"]
+
+  - id: arch_golden_finance
+    query: "Arrival Notice Delivery Order Invoice Customer Statement payment"
+    expect_any: ["Arrival Notice", "Invoice", "Customer Statement"]
+
+  - id: arch_trace_booking_sp
+    query: "usp_getecombookingsummary booking summary stored procedure"
+    expect_any: ["usp_getecombookingsummary"]
+
+  - id: arch_trace_si_sp
+    query: "usp_ecomSISummaryNew shipping instruction"
+    expect_any: ["usp_ecomSISummaryNew", "SI"]
+
+  - id: arch_no_spring
+    query: "Is production Online Spring Boot OpenAPI?"
+    expect_any: ["no Spring", "Struts", "OpenAPI"]
+
+  - id: arch_print_satellites
+    query: "CRO BL print Jasper external EJB"
+    expect_any: ["Jasper", "print"]
+
+  - id: arch_payment_gateways
+    query: "Stripe NGenius EcomOnlinePaymentBean"
+    expect_any: ["Stripe", "NGenius", "Payment"]
+
+  - id: arch_agency_cpanel
+    query: "Agency AGY Cpanel CPN EComCntrlBean"
+    expect_any: ["Agency", "Cpanel"]
+
+  - id: arch_tracking
+    query: "Tracking TRK EcomMaskBean"
+    expect_any: ["Tracking", "TRK"]
+
+  - id: arch_glossary_deo
+    query: "What does DEO menu code mean Delivery Order"
+    expect_any: ["DEO", "Delivery Order"]
+
+  - id: arch_glossary_obl
+    query: "OBL Bill of Lading print alias"
+    expect_any: ["OBL", "Bill of Lading"]
+
+  - id: arch_phase2_folder
+    query: "Phase2 JSP folder CRO ARN Invoice"
+    expect_any: ["Phase2", "CRO"]
